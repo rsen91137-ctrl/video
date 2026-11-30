@@ -1,0 +1,130 @@
+{
+ "ch_realize": [
+  1356,
+  1324
+ ],
+ "ch_sing_closed": [
+  1356,
+  1325
+ ],
+ "ch_front_calm": [
+  1356,
+  1324
+ ],
+ "ch_point": [
+  1687,
+  1326
+ ],
+ "ch_surprised": [
+  1356,
+  1324
+ ],
+ "ch_walk_side": [
+  803,
+  1400
+ ],
+ "ch_proud_smile": [
+  1415,
+  1327
+ ],
+ "ch_peek": [
+  1043,
+  1400
+ ],
+ "ch_bed_sleepy": [
+  1356,
+  1325
+ ],
+ "ch_full_stand": [
+  869,
+  1400
+ ],
+ "ch_present": [
+  1649,
+  1324
+ ],
+ "ch_deadpan_laptop": [
+  1458,
+  1325
+ ],
+ "angels": [
+  548,
+  336
+ ],
+ "bed": [
+  1031,
+  616
+ ],
+ "ship": [
+  615,
+  625
+ ],
+ "suits": [
+  968,
+  517
+ ],
+ "scientist_suit": [
+  513,
+  582
+ ],
+ "icon_coffee": [
+  320,
+  520
+ ],
+ "icon_night": [
+  560,
+  331
+ ],
+ "icon_prompt": [
+  560,
+  367
+ ],
+ "icon_elixir": [
+  458,
+  560
+ ],
+ "icon_cultivate": [
+  560,
+  528
+ ],
+ "icon_summon": [
+  560,
+  560
+ ],
+ "bg_hq": [
+  1920,
+  1080
+ ],
+ "bg_field": [
+  1920,
+  1080
+ ],
+ "bg_earth": [
+  1920,
+  1080
+ ],
+ "bg_pixel_street": [
+  1920,
+  1080
+ ],
+ "bg_sky_cloud": [
+  1920,
+  1080
+ ],
+ "photo_create": [
+  880,
+  660
+ ],
+ "photo_weather": [
+  880,
+  660
+ ],
+ "photo_build": [
+  880,
+  660
+ ],
+ "ref_sheet": [
+  1280,
+  720
+ ]
+}

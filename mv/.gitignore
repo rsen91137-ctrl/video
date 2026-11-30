@@ -5,3 +5,13 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# render outputs / bundles
+build
+out
+
+# Not committed to this public repo: the soundtrack contains the original song's
+# instrumental, and the fonts are fetched by scripts/fetch-fonts.sh
+public/audio
+public/fonts/*.ttf
+public/img/ref_sheet.jpg
