@@ -1,0 +1,52 @@
+{
+ "pose": "back_bust",
+ "canvas": [
+  2048,
+  2048
+ ],
+ "base_expression": "back",
+ "base": "base.png",
+ "base_cut": "base_cut.png",
+ "expressions": {},
+ "anchors": {
+  "head_box": [
+   400,
+   90,
+   1520,
+   1170
+  ],
+  "face_center": [
+   1057,
+   598
+  ],
+  "ear": [
+   1276,
+   740
+  ],
+  "neck": [
+   1260,
+   1169
+  ],
+  "flower": [
+   593,
+   419
+  ],
+  "shoulders": {
+   "image_left": [
+    486,
+    1336
+   ],
+   "image_right": [
+    1498,
+    1300
+   ]
+  }
+ },
+ "bbox": [
+  202,
+  90,
+  1834,
+  2048
+ ],
+ "notes": "Base = ONE google/nano-banana-pro generation (aspect 1:1, 2048x2048; attempt 1 accepted) with references master_bust (identity, style) and the ZipZipPipe turnaround (its back view): back view of head and shoulders, head turned very slightly to image-right (ear and a sliver of cheek on the right), flower + black bow + cream ribbon tails + gold tassel on the image-LEFT (her left side seen from behind), back of the cream capelet with gold piping and orange starburst embroidery; cropped at the canvas bottom (place the bottom edge at or below the frame bottom). face_center = centre of the back of the head (pin face). Meant to be shown heavily blurred in the over-the-shoulder shot. Cut: remover + cutout_clean.py + defringe.py + keyfix.py."
+}

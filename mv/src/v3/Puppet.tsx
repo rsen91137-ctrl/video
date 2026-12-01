@@ -6,6 +6,10 @@ import { Img, staticFile } from "remotion";
 import bustPoint from "./char/bust_point.json";
 import bustSing from "./char/bust_sing.json";
 import fullFront from "./char/full_front.json";
+import fullSmug from "./char/full_smug.json";
+import bedSit from "./char/bed_sit.json";
+import peekPose from "./char/peek.json";
+import backBust from "./char/back_bust.json";
 import {
   AF,
   BEAT,
@@ -47,6 +51,10 @@ export const POSES: Record<string, PoseManifest> = {
   bust_point: bustPoint as unknown as PoseManifest,
   bust_sing: bustSing as unknown as PoseManifest,
   full_front: fullFront as unknown as PoseManifest,
+  full_smug: fullSmug as unknown as PoseManifest,
+  bed_sit: bedSit as unknown as PoseManifest,
+  peek: peekPose as unknown as PoseManifest,
+  back_bust: backBust as unknown as PoseManifest,
 };
 
 const baseName = (p: string) => p.split("/").pop() ?? p;

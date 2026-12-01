@@ -16,6 +16,78 @@
    "h": 500,
    "align_shift_px": 0.2,
    "ok": true
+  },
+  "sing_open": {
+   "patch": "patches/sing_open.png",
+   "x": 818,
+   "y": 440,
+   "w": 200,
+   "h": 138,
+   "align_shift_px": 0.16,
+   "ok": true
+  },
+  "sing_o": {
+   "patch": "patches/sing_o.png",
+   "x": 817,
+   "y": 442,
+   "w": 138,
+   "h": 136,
+   "align_shift_px": 0.18,
+   "ok": true
+  },
+  "puzzled": {
+   "patch": "patches/puzzled.png",
+   "x": 680,
+   "y": 112,
+   "w": 577,
+   "h": 516,
+   "align_shift_px": 0.16,
+   "ok": true
+  },
+  "realize": {
+   "patch": "patches/realize.png",
+   "x": 640,
+   "y": 112,
+   "w": 616,
+   "h": 516,
+   "align_shift_px": 0.2,
+   "ok": true
+  },
+  "blink": {
+   "patch": "patches/blink.png",
+   "x": 708,
+   "y": 282,
+   "w": 363,
+   "h": 197,
+   "align_shift_px": 0.13,
+   "ok": true
+  },
+  "look_l": {
+   "patch": "patches/look_l.png",
+   "x": 708,
+   "y": 282,
+   "w": 365,
+   "h": 196,
+   "align_shift_px": 0.12,
+   "ok": true
+  },
+  "look_r": {
+   "patch": "patches/look_r.png",
+   "x": 709,
+   "y": 282,
+   "w": 363,
+   "h": 196,
+   "align_shift_px": 0.15,
+   "ok": true
+  },
+  "smile_open": {
+   "patch": "patches/smile_open.png",
+   "x": 680,
+   "y": 112,
+   "w": 575,
+   "h": 516,
+   "align_shift_px": 0.19,
+   "ok": true
   }
  },
  "anchors": {
@@ -60,11 +132,23 @@
   1624,
   2496
  ],
- "notes": "Base = ONE nano-banana-2 pose edit of master_full (attempt 1 accepted): full body standing, facing the viewer (very slight 3/4), arms relaxed at the sides, serene face (half-lidded star eyes, small closed smile), whole figure in canvas. center_x = midpoint of the boots; feet_baseline_y = lowest opaque pixel of base_cut. Patch surprised: one nano-banana-2 edit, face_patch.py --region 620,120,1250,620 --alpha base_cut (shift 0.2 px). Blush hatching strokes added by the edit model were removed locally with scripts/poses/dehatch.py (originals in edits/pre_dehatch/).",
+ "notes": "Base = ONE nano-banana-2 pose edit of master_full (attempt 1 accepted): full body standing, facing the viewer (very slight 3/4), arms relaxed at the sides, serene face (half-lidded star eyes, small closed smile), whole figure in canvas. center_x = midpoint of the boots; feet_baseline_y = lowest opaque pixel of base_cut. Patch surprised: one nano-banana-2 edit, face_patch.py --region 620,120,1250,620 --alpha base_cut (shift 0.2 px). Blush hatching strokes added by the edit model were removed locally with scripts/poses/dehatch.py (originals in edits/pre_dehatch/). New faces (assets agent, 2026-12-01): one nano-banana-2 edit of base.png each; face_patch.py --alpha base_cut with region 780,445,1010,570 for sing_open/sing_o (mouth only), 690,290,1090,475 for blink/look_l/look_r (eyes and brows only) and 620,120,1250,620 for puzzled/realize/smile_open; realize and smile_open blush hatching removed with dehatch.py (originals in edits/pre_dehatch/).",
  "patch_region": [
   620,
   120,
   1250,
   620
- ]
+ ],
+ "expr_notes": {
+  "serene": "base: half-lidded star eyes, small closed confident smile",
+  "surprised": "wide star eyes, brows up, small open o mouth",
+  "sing_open": "MOUTH ONLY (patch covers the mouth; eyes stay the base half-lidded): open a-vowel mouth",
+  "sing_o": "MOUTH ONLY (eyes stay the base half-lidded): small round o mouth",
+  "puzzled": "brows raised and tilted, eyes open normally and looking slightly up, tiny pout mouth",
+  "realize": "brows up, wide star eyes, wide open oh mouth, tiny light-blue sweat drop on the forehead (image right) plus a small sweat mark on the cheek",
+  "blink": "EYES ONLY (mouth stays the base smile): gently closed eyes with lashes",
+  "look_l": "EYES ONLY (mouth stays the base smile): eyes open normally, irises shifted to image-left (viewer left)",
+  "look_r": "EYES ONLY (mouth stays the base smile): eyes open normally, irises shifted to image-right (viewer right)",
+  "smile_open": "wide open star eyes, big open happy smile"
+ }
 }

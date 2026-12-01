@@ -1,0 +1,105 @@
+{
+ "pose": "bed_sit",
+ "canvas": [
+  2400,
+  1792
+ ],
+ "base_expression": "sleepy",
+ "base": "base.png",
+ "base_cut": "base_cut.png",
+ "expressions": {
+  "sleepy_open": {
+   "patch": "patches/sleepy_open.png",
+   "x": 1195,
+   "y": 457,
+   "w": 156,
+   "h": 116,
+   "align_shift_px": 0.99,
+   "ok": true
+  },
+  "wake": {
+   "patch": "patches/wake.png",
+   "x": 1022,
+   "y": 213,
+   "w": 513,
+   "h": 405,
+   "align_shift_px": 0.84,
+   "ok": true
+  }
+ },
+ "anchors": {
+  "head_box": [
+   1015,
+   49,
+   1580,
+   585
+  ],
+  "face_center": [
+   1265,
+   460
+  ],
+  "eyes": {
+   "image_left": [
+    1183,
+    422
+   ],
+   "image_right": [
+    1350,
+    412
+   ]
+  },
+  "mouth": [
+   1262,
+   510
+  ],
+  "chin": [
+   1278,
+   582
+  ],
+  "phone_center": [
+   1155,
+   775
+  ],
+  "phone_box": [
+   1060,
+   635,
+   1250,
+   915
+  ],
+  "blanket": {
+   "bottom_y": 1734,
+   "left_x": 72,
+   "right_x": 2328,
+   "top_left_corner": [
+    72,
+    1392
+   ],
+   "top_right_corner": [
+    2328,
+    1475
+   ],
+   "fill": "#BDA6D8",
+   "shadow": "#A383B8"
+  },
+  "feet_baseline_y": 1734,
+  "center_x": 1265
+ },
+ "bbox": [
+  72,
+  49,
+  2328,
+  1735
+ ],
+ "notes": "Base = ONE nano-banana-2 pose edit of full_front/base.png (aspect 4:3, 2400x1792; attempt 1 accepted): sitting up in bed, upper body facing the viewer, phone (pale peach-cream case, back to the viewer) in both hands at the chest; legs under a plain flat lavender blanket (fill about #BDA6D8, one shadow tone about #A383B8, no pattern) with a straight bottom edge and vertical side edges; no bed frame, mattress or pillow (draw those behind/under it). Base face sleepy: the edit drew '=' bars, redrawn locally as three bars per eye ('≡') with assets tri_bars.py (inpaint + antialiased capsules), wavy mouth, blush. feet_baseline_y/center_x = blanket bottom edge / torso centre (pin feet puts the blanket bottom on the mattress line). Faces: sleepy_open (MOUTH ONLY, eyes stay ≡) and wake (star eyes wide open, brows up, small o mouth), one nano-banana-2 edit of base.png each, face_patch.py --alpha base_cut (regions 1195,460,1385,585 and 1030,220,1530,610). Blush hatching removed with dehatch.py (base and wake). Cut: remover + cutout_clean.py + defringe.py + assets keyfix.py.",
+ "patch_region": [
+  1030,
+  220,
+  1530,
+  610
+ ],
+ "expr_notes": {
+  "sleepy": "base: closed eyes drawn as three horizontal bars (≡) per eye, droopy brows, small wavy mouth, blush",
+  "sleepy_open": "MOUTH ONLY (eyes stay ≡): drowsy open singing mouth",
+  "wake": "star eyes wide open, brows raised, small open o mouth"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "pose": "full_smug",
+ "canvas": [
+  2048,
+  2048
+ ],
+ "base_expression": "smug",
+ "base": "base.png",
+ "base_cut": "base_cut.png",
+ "expressions": {},
+ "anchors": {
+  "head_box": [
+   650,
+   44,
+   1170,
+   470
+  ],
+  "face_center": [
+   885,
+   385
+  ],
+  "eyes": {
+   "image_left": [
+    815,
+    348
+   ],
+   "image_right": [
+    952,
+    340
+   ]
+  },
+  "mouth": [
+   885,
+   415
+  ],
+  "chin": [
+   905,
+   462
+  ],
+  "stick_tip": [
+   1814,
+   196
+  ],
+  "stick_dir": [
+   0.671,
+   -0.741
+  ],
+  "stick_width_px": 21,
+  "feet_baseline_y": 2033,
+  "center_x": 917,
+  "feet_x_range": [
+   809,
+   1026
+  ]
+ },
+ "bbox": [
+  377,
+  44,
+  1820,
+  2033
+ ],
+ "notes": "Base = ONE nano-banana-2 pose edit of full_front/base.png (aspect 1:1, 2048x2048; attempt 1 accepted): full body in a slight 3/4 view turned toward image-right, image-right hand raised holding a thin straight wooden stick pointing up-right, image-left hand at the chin, smug half-lidded star eyes and a satisfied closed smile (base expression smug). Nothing hangs from the stick: stick_tip = end of the stick on its centreline (canvas px), stick_dir = unit vector from the hand toward the tip; draw the string from stick_tip. center_x = midpoint of the two boots, feet_baseline_y = lowest opaque pixel (front boot). Cut: 851-labs remover + cutout_clean.py + defringe.py + assets keyfix.py (luma-key edge repair). Blush hatching removed with dehatch.py (raw edit in edits/base_try1.png). The figure is about 0.86x the full_front scale (eye distance 137 px vs 160)."
+}

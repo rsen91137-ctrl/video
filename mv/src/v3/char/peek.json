@@ -1,0 +1,69 @@
+{
+ "pose": "peek",
+ "canvas": [
+  2048,
+  2048
+ ],
+ "base_expression": "curious",
+ "base": "base.png",
+ "base_cut": "base_cut.png",
+ "expressions": {},
+ "anchors": {
+  "head_box": [
+   198,
+   367,
+   1005,
+   1300
+  ],
+  "face_center": [
+   790,
+   1010
+  ],
+  "eyes": {
+   "image_left": [
+    675,
+    1140
+   ],
+   "image_right": [
+    780,
+    860
+   ]
+  },
+  "mouth": [
+   895,
+   1080
+  ],
+  "head_tilt_deg": 69,
+  "hand_grip": [
+   1005,
+   1370
+  ],
+  "cut_edge": {
+   "x": 1005,
+   "y0": 591,
+   "y1": 2013,
+   "side": "right",
+   "p0": [
+    1005,
+    591
+   ],
+   "p1": [
+    1005,
+    2013
+   ]
+  },
+  "fingers_over_edge_box": [
+   1005,
+   1279,
+   1100,
+   1460
+  ]
+ },
+ "bbox": [
+  198,
+  367,
+  1100,
+  2014
+ ],
+ "notes": "Base = ONE nano-banana-2 edit of master_bust (aspect 1:1, 2048x2048; attempt 1 accepted): only her head and one hand, peeking out from behind the left edge of a flat grey wall (base.png still shows the wall). Curious wide star eyes, small o mouth (base expression curious); head tilted ~69 deg counter-clockwise (top of the head toward image-left). OCCLUDER EDGE: the sprite is cut by a straight vertical line at x = cut_edge.x = 1005; the occluder (tree trunk) is on the image-RIGHT side and every pixel at x >= 1005 is transparent, EXCEPT the four fingertips that wrap over the occluder's front face (fingers_over_edge_box). Place the sprite so cut_edge.x lies on the trunk's left edge: rendered behind the trunk the fingertips are hidden (the hand reaches around the trunk); rendered in front of the trunk the fingertips grip its front face. cut_edge.y0..y1 = rows where the sprite touches the edge. Her long hair below y 1470 was bent toward the edge with assets hair_tuck.py (shear, amp 700 px) so it passes behind the trunk before the canvas bottom (no horizontal cut anywhere). Cut: remover + cutout_clean.py --pocket 0 (the default pocket step erased the eye whites) + defringe.py + keyfix.py + peek_cut.py (straight cut, grey-key fingers). Blush hatching removed with dehatch.py."
+}
