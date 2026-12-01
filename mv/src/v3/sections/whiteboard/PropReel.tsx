@@ -1,7 +1,7 @@
 // The three prop slots of part A. Props are flat vector cut-outs (public/gen/whiteboard/*.png, nano-banana-pro).
 // They rise from behind an invisible line (y 965) into their slot and accumulate; later each slot works like a
 // slot-machine reel: the old prop leaves upward through the top of the window (y 350) while the new one rises in.
-// Coffee steam and gourd smoke are separate layers (<file>_puff.png) that breathe.
+// The gourd's smoke is a separate layer (gourd_puff.png) that breathes.
 import React from "react";
 import { Img, staticFile } from "remotion";
 import { cue, easeInCubic, prog } from "../../theme";
@@ -47,14 +47,14 @@ const P = (
 
 /** slot centres measured on the original: 24 / 51.5 / 76.5 % of the width */
 export const SET1: PropDef[] = [
-  P("coffee.png", 550, 760, 600, 468, 963, 0, 0.0, 0.315, 0.66, [0.47, 0.32]), // 咖啡: cup "续命" with a steam puff
-  P("clock.png", 577, 700, 480, 990, 944, -9, 0.37, 0.41, 0.6), // 熬夜: alarm clock at 3:00 under the moon
-  P("prompt.png", 692, 620, 400, 1470, 905, 4, 0.71, 0.5, 0.45), // 提示词: chat bubble "你是一个…"
+  P("takeout.png", 474, 760, 540, 468, 955, -4, 0.0, 0.45, 0.6), // 外卖: takeout bag "干饭" with chopsticks
+  P("parcel.png", 646, 700, 430, 990, 945, -8, 0.37, 0.5, 0.55), // 快递: parcel box "包邮"
+  P("accel.png", 971, 640, 340, 1470, 905, 6, 0.71, 0.52, 0.5), // 加速器: accelerator card with a lightning sticker
 ];
 export const SET2: PropDef[] = [
-  P("gourd.png", 503, 760, 600, 470, 958, 0, 0.18, 0.47, 0.68, [0.6, 0.27]), // 仙丹: gourd "长生" with pills and smoke
-  P("sword.png", 338, 800, 560, 990, 937, -16, 0.55, 0.5, 0.55), // 修仙: flying sword on a cloud
-  P("talisman.png", 408, 700, 500, 1470, 935, 5, 0.9, 0.395, 0.5), // 造物诗: calligraphy scroll
+  P("gourd.png", 503, 760, 600, 470, 958, 0, 0.18, 0.47, 0.68, [0.6, 0.27]), // 丹药: gourd "长生" with pills and smoke
+  P("sword.png", 338, 800, 560, 990, 937, -16, 0.55, 0.5, 0.55), // 飞剑: flying sword on a cloud
+  P("palm.png", 843, 800, 500, 1470, 935, 0, 0.9, 0.5, 0.55), // 神通力: open palm radiating divine rays
 ];
 
 /** rise into the slot: quick ease-out (the original covers ~480 px in ~0.3 s, no overshoot; reel swaps are faster) */
