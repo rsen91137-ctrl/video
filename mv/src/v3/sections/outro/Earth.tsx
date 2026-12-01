@@ -48,21 +48,14 @@ export const CARDS: CardSpec[] = [
     ],
   },
   {
-    at: 125.68,
+    at: 126.4,
     lines: [
       { text: "形象设计", size: 200, top: 308 },
       { text: "@ZipZipPipe（Claude娘）", size: 140, top: 538 },
     ],
   },
   {
-    at: 127.4,
-    lines: [
-      { text: "音色", size: 200, top: 308 },
-      { text: "AI 合成", size: 170, top: 540 },
-    ],
-  },
-  {
-    at: 129.27,
+    at: 128.82,
     lines: [
       { text: "填词 · 动画", size: 200, top: 308 },
       { text: "Claude", size: 170, top: 540 },
