@@ -117,10 +117,7 @@ if 'onset' not in SKIP:
     R_['onset'] = {}; allerr = []
     for sec, a, b in ON:
         sy = S[sec]; units = [x['text'] for x in sy]; lang = 'jpn' if re.search('[a-z]', units[0]) else 'chi'
-        tab = [x['start'] for x in sy]; skip = set()
-        if sec == 'chorusD':   # the original (and so our vocal) sings 本当に here, the table has 絶対に
-            k = units.index('zet'); units = units[:k] + ['hon', 'tou'] + units[k + 3:]
-            tab = tab[:k] + [tab[k], tab[k + 1]] + tab[k + 3:]
+        tab = [x['start'] for x in sy]
         got = align(a, b, units, lang)
         err = np.array([(g[0] - t) * 1000 for g, t in zip(got, tab)])
         allerr += list(err)
@@ -173,6 +170,8 @@ if 'asr' not in SKIP:
         print('asr', ref, '->', h, round(acc, 2), flush=True)
 
 # ------------------------------------------------------------------ mix: clipping + loudness per section
+if args.mix == 'none':
+    json.dump(R_, open(args.out, 'w'), ensure_ascii=False, indent=1); print('wrote', args.out); sys.exit(0)
 import pyloudnorm as pyln
 M, msr = sf.read(args.mix, dtype='float64', always_2d=True)
 OM, _ = sf.read(SP + '/work/audio/orig.wav', dtype='float64', always_2d=True)

@@ -13,7 +13,7 @@ import sys, json, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfiltfilt
 SP = '/tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad'
 V = SP + '/work/full/voice'
-SR = 44100; END = 110.0; N = int(END * SR)
+SR = 44100; END = 131.0; N = int(END * SR)
 S = lambda t: int(round(t * SR))
 def rd(p, n=None):
     y, sr = sf.read(p, dtype='float64', always_2d=True); assert sr == SR, p; y = y.mean(1)
@@ -46,6 +46,21 @@ out += sung * k_tts * win(19.98, 35.95, 0.04, 0.03)
 out += orig * k_orig * win(35.95, 59.245, 0.03, 0.012)
 out += sung * k_tts * win(59.245, 84.0, 0.012, 0.04)
 out += orig * k_orig * win(84.0, 109.7, 0.04, 0.10)
+# chorus D 'pi' (99.56): RVC renders it ~10 dB weak (like the sample's 'bi'/'hi') -> +6 dB in the guide
+_e = np.ones(N); _a, _b, _F = S(99.54), S(99.67), S(0.012); _g = 10 ** (6 / 20)
+_e[_a:_b] = _g; _e[_a - _F:_a] = np.linspace(1, _g, _F); _e[_b:_b + _F] = np.linspace(_g, 1, _F)
+out *= _e
+# bridge 2: the two rap lines whose lyrics are IDENTICAL to the original ('大模大样装得像模像样', '到头来还不是一模一样')
+# come from the original singer (natural rap flow, fewer holes, better ASR); spliced at the 'd' closures of 大/到 and
+# the 'j' closure of 觉; 样 is held into pre2 as in the original (to 72.78)
+for a, b in [(67.125, 68.725), (70.325, 72.785)]:
+    w = win(a, b, 0.012, 0.012)
+    out = out * (1 - w) + orig * k_orig * w
+# outro tags (karaoke-lead based, quiet in the original): each normalised to the chorus guide level
+OUTRO = [(115.40, 117.95), (120.95, 122.85), (124.55, 126.40), (127.65, 129.45)]
+for a, b in OUTRO:
+    g_ = min(10.0, ref_ch / max(1e-9, arms(orig, a, b)))
+    out += orig * g_ * win(a, b, 0.06, 0.08)
 # ---------------------------------------------------------------- alternates after the song
 amap = {}
 ALT = [('p1b_tts', alt * k_tts, 35.85, 39.20), ('shuobaile_tts', alt * k_tts, 58.30, 59.40), ('ding_old', alt * k_tts, 13.45, 14.30)]
@@ -56,6 +71,7 @@ for a, b in [(65.885, 66.05), (68.915, 69.125), (69.775, 69.965), (70.03, 70.325
     loc = arms(orig * k_orig, a - 0.3, b + 0.3) / max(1e-9, arms(sung * k_tts, a, b))
     hyb = hyb * (1 - w) + sung * k_tts * min(2.0, max(0.5, loc)) * w
 ALT.append(('bridge2_hybrid', hyb, 65.80, 72.30))
+ALT.append(('bridge2_tts', sung * k_tts, 65.80, 72.80))
 t = END + 1.0
 segs = []
 for name, sig, a, b in ALT:

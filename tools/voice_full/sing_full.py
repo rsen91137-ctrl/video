@@ -133,7 +133,8 @@ for P in SPEC:
                 if miss * FP > 20: break
             j += 1
         k = last + 1
-        while k < lim and audible[k] and (k - last) * FP < 60: k += 1
+        if i + 1 == len(chars) or (ends[i] is not None and (starts[i + 1] - ends[i]) > 0.1):
+            while k < lim and audible[k] and (k - last) * FP < 60: k += 1   # decay only before real rests
         Ve.append(k if (i + 1 == len(chars) or lim - k > fr(0.03)) else lim)
     # ---------------------------------------------------------------- target landmarks
     Tc, Tv = [], []
@@ -180,6 +181,14 @@ for P in SPEC:
             q = np.where(x < h, x, np.where(x < h + mid_t, h + (x - h) * mid_s / mid_t, Ls - (Lt - x)))
         src[m] = sa + q * 1000 / FP
         isv[m] = kind == 'V'; gap[m] = False
+    # short closures (< 50 ms, e.g. the stop between 叮 and 咚): no silent hole - keep the previous vowel's last
+    # frame voiced through the closure and dip it by up to 20 dB (raised cosine), like a sung legato stop
+    dip = np.zeros(nt)
+    for val, i, j in runs(gap):
+        if val and i > 0 and j < nt and (j - i) * FP < 50 and isv[i - 1]:
+            src[i:j] = src[i - 1]; isv[i:j] = True; gap[i:j] = False
+            ext = fr(0.012); a_, b_ = max(0, i - ext), min(nt, j + ext)
+            dip[a_:b_] = np.maximum(dip[a_:b_], np.sin(np.linspace(0, np.pi, b_ - a_)))
     pre = tgt_t < Tc[0]
     src[pre] = max(0, B[0] - fr(0.03)) + (tgt_t[pre] - T0) * 1000 / FP
     tail = tgt_t >= pend
@@ -204,6 +213,7 @@ for P in SPEC:
     cons = ~isv & ~gap & (tgt_t >= Tc[0]) & (tgt_t < pend)
     sp2[cons] *= 10 ** (3 / 10)
     sp2[gap] *= 1e-6
+    sp2 *= (10 ** (-20 * dip / 10))[:, None]
     f02 = np.where(v2, melody(tgt_t), 0.0)
     if args.debug:
         for k in range(0, nt, 4):

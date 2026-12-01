@@ -27,7 +27,7 @@ None of the sections has had the orchestrator's review against the original yet.
 ## Character poses (mv/public/char, manifests mv/src/v3/char, registry in Puppet.tsx)
 Done: bust_point, bust_sing, full_front (faces: serene, surprised, sing_open, sing_o, puzzled, realize, blink,
 look_l, look_r, smile_open), full_smug, bed_sit (sleepy, sleepy_open, wake), peek, back_bust.
-Not done: pixel_runner.
+pixel_runner: done.
 
 ## Voice
 - The method: chorus = the original lead with reverb removed plus the 'ka mi' / 'ha re ru u ya' patches, then RVC
@@ -36,7 +36,8 @@ Not done: pixel_runner.
 - RVC model (V3): assets/voice/rvc_claude_v3/ (claude_v3.pth plus index). Inference on Replicate:
   pseudoram/rvc-v2 version d18e2e0a6a6d3af183cc09622cebba8555ec9a9e66983261fc64c8b1572b7dce
   (model passed as custom_rvc_model_download_url).
-- When paused, the full-song TTS-sung guide was in progress. No full-song RVC conversion or mix exists yet.
+- DONE (resumed run): full-song V3 vocal and mix in mv/public/audio/full_v3.wav (not in git); 叮咚 re-sung and run
+  through RVC; QA in docs/v3/VOICE_QA.md. Choruses C and D sing 本当に.
 - The preview render out/full_v3_preview.mp4 uses the approved sample mix for 0-19.9 s and the
   instrumental only after that (no new vocals yet). That PREVIEW audio currently sits at
   mv/public/audio/full_v3.wav (not in git); replace it with the real full mix.
@@ -47,7 +48,7 @@ Not done: pixel_runner.
 
 ## User feedback on the full preview (2026-12-01)
 - "动画我看了 做的非常好 … 其他都很不错": the animation is approved overall.
-- MUST FIX: after the landing (StoryB, after the saucer scene), a man's hand looks like it comes out of his belly
+- FIXED (meet 2 now raises the arm from the shoulder): after the landing (StoryB, after the saucer scene), a man's hand looks like it comes out of his belly
   ("有个人手是从肚子里伸出来的"). Most likely meet 2 (85.53-87.73 s, the centre man in black raising his hand for a
   handshake). Check the POV handshake (90.33-94.63 s) too. The hand must attach to a sleeve and arm coming from his
   shoulder (or redraw the gesture) so it never reads as coming out of his torso.
