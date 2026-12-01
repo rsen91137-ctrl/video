@@ -1,6 +1,6 @@
 # 人是神（Claude ver.）
 
-仿照网友根据 DeepSeek 形象制作的《人是猫》短片，用 Claude 拟人形象重新做的同人 MV。
+改编自洛天依《人是猫》的 AI 拟人系列同人 MV，用 Claude 拟人形象重新制作。
 网友常把 Claude 调侃为"神"，所以主题是「人是神」：被称作神的 Claude 下凡调查人类，最后发现——人类才是神。
 
 - 歌词：[`lyrics/人是神.md`](lyrics/人是神.md)（句数、字数、押韵位置与原曲一致）
@@ -36,8 +36,7 @@ npx remotion render RenShiShen out/renshishen.mp4 --codec=h264 --crf=19
 
 ## 致谢
 
-- 原曲：张卡斯《人是猫》
-- 改编参考：星落落_oi（DeepSeek 版翻唱 MV）
+- 原作：洛天依《人是猫》（原曲作者：张卡斯）
 - 形象参考：网友绘制的 Claude 拟人三视图
 - 字体：Dela Gothic One、ZCOOL 庆科黄油体、ZCOOL 快乐体、Noto Sans SC、Oswald（均为 SIL Open Font License）
 - 动画框架：[Remotion](https://www.remotion.dev)（个人使用免费授权）

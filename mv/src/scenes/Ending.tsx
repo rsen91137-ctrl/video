@@ -55,8 +55,8 @@ export const SingerScene: React.FC = () => {
 /* ===================================================================== */
 const CR = at(115.5);
 const CARDS: { t: number; end: number; a: string; b: string; earth?: boolean }[] = [
-  { t: CR(120.6), end: CR(124.0), a: "原曲", b: "张卡斯《人是猫》", earth: true },
-  { t: CR(124.0), end: CR(126.5), a: "改编参考", b: "星落落_oi · DeepSeek 版", earth: false },
+  { t: CR(120.6), end: CR(124.0), a: "原作", b: "洛天依《人是猫》", earth: true },
+  { t: CR(124.0), end: CR(126.5), a: "原曲作者", b: "张卡斯", earth: false },
   { t: CR(126.5), end: CR(129.0), a: "形象 · 音色参考", b: "Claude 拟人设定 · Claude 语音", earth: false },
   { t: CR(129.0), end: CR(131.5), a: "填词 · 动画 · 人声合成", b: "Claude", earth: false },
   { t: CR(131.5), end: CR(134.2), a: "感谢观看", b: "祝您天天好运", earth: false },
