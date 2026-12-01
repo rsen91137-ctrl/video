@@ -94,6 +94,11 @@ out/人是神_Claude_ver_v7.mp4. Audio = scratchpad work/full/voice/full_v8c.wav
 - The extra tag at 115.35-116.7 s and the だらららら tag at 120.85-122.95 s come from the earlier conversions. The tags
   are levelled to the vocal stem -3 dB (mix_full.py --outro-stem).
 
+
+## Delivered v8 (2026-12-01)
+out/人是神_Claude_ver_v8.mp4. User: the outro vocal still sounded bad, so it was removed. There is no vocal after 109.25 s
+(80 ms fade), only the accompaniment. Audio = scratchpad work/full/voice/full_v9.wav (dry vocal vocal_full_v9.wav).
+
 ## To resume
 1. Re-create the scratch tools if the container was reset. The scripts are saved in tools/. The original video
    (user upload) and the separated stems are NOT in git (copyright): ask the user to upload the video again, then
