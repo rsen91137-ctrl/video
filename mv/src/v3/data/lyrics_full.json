@@ -1,5 +1,5 @@
 {
-"note": "our lyrics on the original vocal timing (our vocal follows it); start/end in song seconds",
+"note": "our lyrics on the original vocal timing (our vocal follows it); start/end in song seconds; chorusD 103.8 s corrected to hon tou ni sou (the original sings 本当に there)",
 "sections": [
 {
 "sec": "chorusA",
@@ -2348,7 +2348,7 @@
 "sec": "chorusD",
 "start": 97.4,
 "end": 109.28,
-"text": "hi to wa ka mi da da da da pi ko ba ra ba ba ba bi bo ba ra ba ba ba zet ta i ni sou ha re ru u ya bi do ba ra ba ba ba ni no na na na na na",
+"text": "hi to wa ka mi da da da da pi ko ba ra ba ba ba bi bo ba ra ba ba ba hon tou ni sou ha re ru u ya bi do ba ra ba ba ba ni no na na na na na",
 "syllables": [
 {
 "text": "hi",
@@ -2512,37 +2512,30 @@
 "vowel": "a"
 },
 {
-"text": "zet",
-"orig": "zet",
+"text": "hon",
+"orig": "hon",
 "start": 103.8,
-"end": 103.98,
-"vowel": "e"
+"end": 103.92,
+"vowel": "o"
 },
 {
-"text": "ta",
-"orig": "ta",
-"start": 104.02,
-"end": 104.1,
-"vowel": "a"
-},
-{
-"text": "i",
-"orig": "i",
-"start": 104.2,
-"end": 104.24,
-"vowel": "i"
+"text": "tou",
+"orig": "tou",
+"start": 104.0,
+"end": 104.15,
+"vowel": "u"
 },
 {
 "text": "ni",
 "orig": "ni",
-"start": 104.24,
-"end": 104.3,
+"start": 104.23,
+"end": 104.29,
 "vowel": "i"
 },
 {
 "text": "sou",
 "orig": "sou",
-"start": 104.42,
+"start": 104.41,
 "end": 104.66,
 "vowel": "u"
 },
