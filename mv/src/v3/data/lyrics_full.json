@@ -1287,56 +1287,56 @@
 "sec": "bridge1",
 "start": 59.3,
 "end": 66.18,
-"text": "咖啡熬夜提示词它们本质上就是仙丹修仙造物诗无论装得多务实",
+"text": "外卖快递能量棒它们本质上就是丹药飞剑吸灵气无论装得多务实",
 "syllables": [
 {
-"text": "咖",
+"text": "外",
 "orig": "泡",
 "start": 59.3,
 "end": 59.56,
 "vowel": "a"
 },
 {
-"text": "啡",
+"text": "卖",
 "orig": "面",
 "start": 59.7,
 "end": 59.94,
-"vowel": "e"
+"vowel": "a"
 },
 {
-"text": "熬",
+"text": "快",
 "orig": "辣",
 "start": 60.12,
 "end": 60.2,
 "vowel": "a"
 },
 {
-"text": "夜",
+"text": "递",
 "orig": "条",
 "start": 60.32,
 "end": 60.46,
-"vowel": "e"
+"vowel": "i"
 },
 {
-"text": "提",
+"text": "能",
 "orig": "充",
 "start": 60.5,
 "end": 60.66,
-"vowel": "i"
+"vowel": "n"
 },
 {
-"text": "示",
+"text": "量",
 "orig": "电",
 "start": 60.74,
 "end": 60.92,
-"vowel": "i"
+"vowel": "a"
 },
 {
-"text": "词",
+"text": "棒",
 "orig": "线",
 "start": 61.1,
 "end": 61.4,
-"vowel": "i"
+"vowel": "a"
 },
 {
 "text": "它",
@@ -1388,49 +1388,49 @@
 "vowel": "i"
 },
 {
-"text": "仙",
+"text": "丹",
 "orig": "罐",
 "start": 62.54,
 "end": 62.76,
-"vowel": "i"
+"vowel": "a"
 },
 {
-"text": "丹",
+"text": "药",
 "orig": "头",
 "start": 62.94,
 "end": 63.14,
 "vowel": "a"
 },
 {
-"text": "修",
+"text": "飞",
 "orig": "猫",
 "start": 63.32,
 "end": 63.46,
-"vowel": "o"
+"vowel": "e"
 },
 {
-"text": "仙",
+"text": "剑",
 "orig": "条",
 "start": 63.52,
 "end": 63.66,
-"vowel": "i"
-},
-{
-"text": "造",
-"orig": "毛",
-"start": 63.74,
-"end": 63.86,
 "vowel": "a"
 },
 {
-"text": "物",
+"text": "吸",
+"orig": "毛",
+"start": 63.74,
+"end": 63.86,
+"vowel": "i"
+},
+{
+"text": "灵",
 "orig": "线",
 "start": 63.94,
 "end": 64.16,
-"vowel": "u"
+"vowel": "i"
 },
 {
-"text": "诗",
+"text": "气",
 "orig": "球",
 "start": 64.28,
 "end": 64.5,

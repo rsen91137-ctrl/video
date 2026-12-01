@@ -41,10 +41,10 @@ export const A = {
   /** the border settles from SETTLE_SCALE to 1 over this span */
   settleEnd: 59.3,
   /** syllables 咖 熬 提 */
-  sylIn: [on(B1, 0, "咖"), on(B1, 2, "熬"), on(B1, 4, "提")] as const,
+  sylIn: [on(B1, 0, "外"), on(B1, 2, "快"), on(B1, 4, "能")] as const,
   banner1: on(B1, 7, "它"),
-  /** syllables 仙 修 造 (the reel swaps) */
-  sylSwap: [on(B1, 14, "仙"), on(B1, 16, "修"), on(B1, 18, "造")] as const,
+  /** syllables 丹 飞 吸 (the reel swaps) */
+  sylSwap: [on(B1, 14, "丹"), on(B1, 16, "飞"), on(B1, 18, "吸")] as const,
   banner2: on(B1, 21, "无"),
   fadeFrom: 65.45,
   fadeTo: 65.9,

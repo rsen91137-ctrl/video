@@ -16,13 +16,13 @@ type Label = { at: number; text: string; colors?: (string | undefined)[] };
 const C_ = WB.coral;
 const LABELS: Label[] = [
   { at: cue(A.cut), text: "说白了" },
-  { at: cue(A.sylIn[0] - LABEL_LEAD), text: "咖啡" },
-  { at: cue(A.sylIn[1] - LABEL_LEAD), text: "熬夜" },
-  { at: cue(A.sylIn[2] - LABEL_LEAD), text: "提示词" },
+  { at: cue(A.sylIn[0] - LABEL_LEAD), text: "外卖" },
+  { at: cue(A.sylIn[1] - LABEL_LEAD), text: "快递" },
+  { at: cue(A.sylIn[2] - LABEL_LEAD), text: "能量棒" },
   { at: cue(A.banner1), text: "它们本质上就是", colors: [undefined, undefined, C_, C_, C_] },
-  { at: cue(A.sylSwap[0] + DF), text: "仙丹" },
-  { at: cue(A.sylSwap[1] + DF), text: "修仙" },
-  { at: cue(A.sylSwap[2] + DF), text: "造物诗" },
+  { at: cue(A.sylSwap[0] + DF), text: "丹药" },
+  { at: cue(A.sylSwap[1] + DF), text: "飞剑" },
+  { at: cue(A.sylSwap[2] + DF), text: "吸灵气" },
   { at: cue(A.banner2), text: "无论装得多务实" },
 ];
 
