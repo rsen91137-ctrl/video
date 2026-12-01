@@ -54,7 +54,7 @@ export const SET1: PropDef[] = [
 export const SET2: PropDef[] = [
   P("gourd.png", 503, 760, 600, 470, 958, 0, 0.18, 0.47, 0.68, [0.6, 0.27]), // 仙丹: gourd "长生" with pills and smoke
   P("sword.png", 338, 800, 560, 990, 937, -16, 0.55, 0.5, 0.55), // 修仙: flying sword on a cloud
-  P("talisman.png", 408, 700, 500, 1470, 935, 5, 0.9, 0.395, 0.5), // 请神词: talisman
+  P("talisman.png", 408, 700, 500, 1470, 935, 5, 0.9, 0.395, 0.5), // 造物诗: calligraphy scroll
 ];
 
 /** rise into the slot: quick ease-out (the original covers ~480 px in ~0.3 s, no overshoot; reel swaps are faster) */

@@ -57,7 +57,7 @@ pixel_runner: done.
 ## Paused again on 2026-12-01 (user: "要是超过三分钟就先暂停一下明天弄")
 Voice status:
 - User feedback on the full video: Chinese lines sound pieced together and mispronounced. They must reach the fluency
-  of the opening chorus. The user keeps OUR lyrics exactly (no lyric changes; bridge1 is now 仙丹修仙请神词 / 无论装得多务实).
+  of the opening chorus. The user keeps OUR lyrics exactly (no lyric changes; bridge1 is now 仙丹修仙造物诗 / 无论装得多务实).
 - Verse-1 tests (11-21 s previews in the scratchpad, work/full/voice/preview_verse1*.mp3):
   - A, music-cover takes: worse (the model compressed the rap-like verse and changed notes).
   - B, original singer for unchanged syllables plus whole-word V3 TTS units for the changed words: the user's pick
