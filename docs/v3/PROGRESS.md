@@ -53,6 +53,25 @@ pixel_runner: done.
   handshake). Check the POV handshake (90.33-94.63 s) too. The hand must attach to a sleeve and arm coming from his
   shoulder (or redraw the gesture) so it never reads as coming out of his torso.
 
+
+## Paused again on 2026-12-01 (user: "要是超过三分钟就先暂停一下明天弄")
+Voice status:
+- User feedback on the full video: Chinese lines sound pieced together and mispronounced. They must reach the fluency
+  of the opening chorus. The user keeps OUR lyrics exactly (no lyric changes; bridge1 is now 仙丹修仙请神词 / 无论装得多务实).
+- Verse-1 tests (11-21 s previews in the scratchpad, work/full/voice/preview_verse1*.mp3):
+  - A, music-cover takes: worse (the model compressed the rap-like verse and changed notes).
+  - B, original singer for unchanged syllables plus whole-word V3 TTS units for the changed words: the user's pick
+    ("B明显要更好一些").
+  - C, natural speech-rap: not chosen.
+- DONE in mv/public/audio/full_v3.wav (not yet in a rendered video): the 1:51 fix. The original's scat reprise at
+  109.4-115.4 s and 118-121 s is now converted to V3 (ha re ru u ya). A leak scan finds 0 windows.
+  Known issue: the "ni no na na" tag at about 121 s is about 8 dB quieter than the original.
+- NEXT: apply method B to ALL Chinese lines (it was started and then stopped), RVC, mix, quick QA, then render FullV3
+  and send. The changed words may then be upgraded with sung units from an SVS model: ESPnet VISinger2,
+  espnet/acesinger_opencpop_visinger2_44khz on Hugging Face (CC-BY-4.0). Its prototype (venv_svs) was started and
+  then stopped.
+- Paid usage so far this round: 8 music-cover runs, about 8 RVC runs and 3 hosting calls (see the ledger).
+
 ## To resume
 1. Re-create the scratch tools if the container was reset. The scripts are saved in tools/. The original video
    (user upload) and the separated stems are NOT in git (copyright): ask the user to upload the video again, then

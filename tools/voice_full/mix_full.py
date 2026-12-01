@@ -12,6 +12,7 @@ from scipy.signal import butter, sosfilt, fftconvolve
 SP = '/tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad'
 ap = argparse.ArgumentParser(); ap.add_argument('vocal'); ap.add_argument('out'); ap.add_argument('--json', default='')
 ap.add_argument('--wet', type=float, default=0.12); ap.add_argument('--decay', type=float, default=0.30)
+ap.add_argument('--newverse1', action='store_true')
 args = ap.parse_args()
 SR = 44100
 inst, sr = sf.read(SP + '/work/stems/instrumental.wav', dtype='float64'); assert sr == SR
@@ -52,7 +53,7 @@ SEC_O = [(115.3, 118.05, 115.4, 117.95), (120.85, 122.95, 120.95, 122.85), (124.
 curve = np.zeros(N); rep_g = []
 for a, b, ma, mb in SEC_S:
     gdb = float(np.clip(20 * np.log10(act_rms(ov[S(ma):S(mb)]) / max(1e-9, act_rms(vs[S(ma):S(mb)] * g_s))), -6, 6))
-    if (a, b) == (13.4, 14.5):   # new 叮咚: re-matched with the new vocal
+    if (a, b) == (13.4, 14.5) or (args.newverse1 and a >= 13.4):   # new 叮咚 / new verse 1: re-matched with the new vocal
         gdb = float(np.clip(20 * np.log10(act_rms(ov[S(ma):S(mb)]) / max(1e-9, act_rms(v[S(ma):S(mb)] * g_s))), -6, 6))
     curve[S(a):S(b)] = g_s * 10 ** (gdb / 20); rep_g.append((a, round(20 * np.log10(g_s) + gdb, 2)))
 for a, b, ma, mb in SEC_F:
@@ -62,6 +63,11 @@ for a, b, ma, mb in SEC_F:
 for a, b, ma, mb in SEC_O:
     g = act_rms(kl[S(ma):S(mb)]) / max(1e-9, act_rms(v[S(ma):S(mb)]))
     curve[S(a):S(b)] = g; rep_g.append((a, round(20 * np.log10(g), 2)))
+# outro scat (converted): level-matched to the original vocal stem on the same span
+for a, b, ma, mb in [(109.35, 115.30, 109.5, 115.2), (118.05, 120.85, 118.05, 120.85)]:
+    if act_rms(v[S(ma):S(mb)]) > 10 ** (-45 / 20):
+        g = act_rms(ov[S(ma):S(mb)]) / max(1e-9, act_rms(v[S(ma):S(mb)]))
+        curve[S(a):S(b)] = g; rep_g.append((a, round(20 * np.log10(g), 2)))
 # gaps without a section keep the neighbouring gain (no level jumps in reverb tails)
 idx = np.where(curve > 0)[0]
 curve = np.interp(np.arange(N), idx, curve[idx])
@@ -79,10 +85,7 @@ ov2 = sf.read(SP + '/work/stems/vocals.wav', dtype='float64')[0][:N]
 add(ov2, 16.44, 17.27)                                   # sample: sine tone in the vocal stem
 # outro pad: the vocal stem between the original's sung tags (stem minus the karaoke lead still carries an
 # intelligible ghost of the original tags, incl. 'neko', so the stem is NOT restored inside the tag windows)
-TAGS = [(115.30, 118.05), (120.85, 122.95), (124.45, 126.50), (127.55, 129.60)]
-edges = [109.35] + [x for ab in TAGS for x in ab] + [N / SR]
-for a, b in zip(edges[0::2], edges[1::2]):
-    add(ov2, a, b, 0.08, 0.08)
+# (the outro scat 109.4-115.4 / 118-121 is a VOICE: it is converted to V3 in the vocal, never restored from the stem)
 # ---------------------------------------------------------------- reverb (same as the sample)
 rng = np.random.default_rng(0)
 L = S(1.2); t = np.arange(L) / SR
