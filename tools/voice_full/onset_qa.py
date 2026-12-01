@@ -21,7 +21,10 @@ ON = [('chorusA', 0.0, 12.9), ('verse1', 13.0, 19.95), ('verse2', 19.95, 23.72),
       ('pre1b', 35.9, 38.4), ('chorusB', 39.0, 51.9), ('post', 53.2, 58.3), ('bridge1', 59.15, 65.95), ('bridge2', 65.85, 72.3),
       ('pre2', 72.6, 83.6), ('chorusC', 84.2, 97.5), ('chorusD', 97.3, 109.4)]
 R = {}; allerr = []
+import os
+SECS = [x for x in os.environ.get("ONSET_SECS", "").split(",") if x]
 for sec, a, b in ON:
+    if SECS and sec not in SECS: continue
     sy = S[sec]; units = [x['text'] for x in sy]; lang = 'jpn' if re.search('[a-z]', units[0]) else 'chi'
     # windows of <= 12 syllables (the aligner's C extension corrupts memory on long fast sections)
     got = []
