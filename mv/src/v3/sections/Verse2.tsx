@@ -19,10 +19,10 @@ export const SECTION = { start: 19.9, end: 27.25 };
 
 const XING_SONG = VERSE2.slice(0, 4); // lip-sync only on 惺忪惺忪
 
-/** the opening pan: the room starts ~1400 px to the right and eases in (fit to the original's bed edge, 19.9-21.3) */
+/** the opening pan: the room starts ~1250 px to the right and eases in (fit to the original, 19.9-21.3) */
 const panX = (t: number) => {
   const p = Math.min(1, Math.max(0, (t - 19.9) / 1.4));
-  return 1400 * Math.pow(1 - p, 2.2);
+  return 1250 * Math.pow(1 - p, 2.2);
 };
 
 /** the bedroom leaves to the left, accelerating (the original's phone x, 23.3-23.9, then off frame by 24.2) */

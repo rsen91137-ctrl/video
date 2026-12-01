@@ -1,0 +1,35 @@
+{
+ "frames": 8,
+ "w": 18,
+ "h": 21,
+ "suggested_fps": 12,
+ "display_scale": 4,
+ "files": [
+  "run_0.png",
+  "run_1.png",
+  "run_2.png",
+  "run_3.png",
+  "run_4.png",
+  "run_5.png",
+  "run_6.png",
+  "run_7.png"
+ ],
+ "facing": "right",
+ "ground_y": 21,
+ "notes": "Hand-authored 8-frame pixel run cycle (contact, down, pass, up x2) of Claude-chan: orange hair streaming behind, flower + black bow, cream top, black corset, gold belt, cream skirt with orange panel, cream boots. Character 20 px tall on an 18x21 canvas (1 px bob). ground_y = canvas row under the boots in contact/pass/down frames (up frames float 1 px). Scale by an integer (display_scale) with image-rendering: pixelated. True pixel grid, binary alpha, 13-colour palette.",
+ "palette": [
+  "#2E2224",
+  "#40140E",
+  "#5C220A",
+  "#C2501A",
+  "#D69628",
+  "#D6B28A",
+  "#E2521C",
+  "#F27A24",
+  "#F4A090",
+  "#F7E3C5",
+  "#FCE2CC",
+  "#FFA64A",
+  "#FFCE54"
+ ]
+}

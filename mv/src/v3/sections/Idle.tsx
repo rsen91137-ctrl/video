@@ -21,7 +21,7 @@ const FACE: FaceKey[] = [
 
 // bust framing: head (hair top to chin) ~400 px, centred on x = 960, hair top at y ~190
 const SCALE = 0.87;
-const FACE_X = 960 - (893 - 880) * SCALE; // the nose/mouth line on x = 960
+const FACE_X = 935 - (893 - 880) * SCALE; // nose line just left of centre: the hair flower weighs the right side
 const FACE_Y = 186 + (440 - 50) * SCALE;
 
 export const Idle: React.FC = () => {
@@ -54,7 +54,7 @@ export const Idle: React.FC = () => {
           scale={SCALE}
           face={FACE}
           syls={MOUTH_SYLS}
-          blinks={[36.86, 37.55]}
+          blinks={[36.86]}
         />
       </AbsoluteFill>
       <Bulb t={t} />
