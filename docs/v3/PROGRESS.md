@@ -99,6 +99,24 @@ out/人是神_Claude_ver_v7.mp4. Audio = scratchpad work/full/voice/full_v8c.wav
 out/人是神_Claude_ver_v8.mp4. User: the outro vocal still sounded bad, so it was removed. There is no vocal after 109.25 s
 (80 ms fade), only the accompaniment. Audio = scratchpad work/full/voice/full_v9.wav (dry vocal vocal_full_v9.wav).
 
+
+## v9 (2026-12-01): ending and 神
+User: the vocal should stop at 2:02 with no soft singing after it; 神 should not sound inserted; check the ending yourselves.
+- Ending: the original outro (109.25-122.35 s) is a filtered replay of chorus D at +12.98 s. Ours = our own (improved)
+  chorus-D V3 vocal shifted +12.98 s with the outro EQ (low shelf -6 dB at 350 Hz, high shelf -4 dB at 7 kHz). Where the
+  outro deviates, it is filled from the same voice with the ORIGINAL outro pitch contour:
+  - the held "a~" at 115.55-116.78 s (Whisper on the original: バラバッババッ アッアアア, F1 about 1 kHz);
+  - the "da" extension at 112.08-112.52 s;
+  - the corrected note at 114.20-114.56 s (the outro sings 67, chorus D 63);
+  - the falling tail at 119.25-119.60 s.
+  The vocal fades 122.08-122.33 s, with digital silence after 122.35 s. The instrumental after 2:02 has no vocal bleed.
+- 神: the cover-sourced "ka mi" was much cleaner than its neighbours (HNR 25-27 dB vs 13-22 dB) and carried an aspirated
+  k burst and a level jump. For A-D: mild k softening, same-vowel tilt correction, level balance (at most -4 dB), and
+  breath noise (2.5-8 kHz) until the HNR matches the neighbours. For the post: tilt only. The phrase onset counts were
+  checked and are unchanged.
+  Tools: tools/v10/ (kami_metrics.py, kami_fix2.py, kami_air2.py, build_v10.py, outro_fills.py).
+- Audio: scratchpad work/full/v10/final/full_v10c.wav (dry vocal_v10c.wav); mix flags --outro-stem.
+
 ## To resume
 1. Re-create the scratch tools if the container was reset. The scripts are saved in tools/. The original video
    (user upload) and the separated stems are NOT in git (copyright): ask the user to upload the video again, then
