@@ -38,7 +38,9 @@ Not done: pixel_runner.
   (model passed as custom_rvc_model_download_url).
 - When paused, the full-song TTS-sung guide was in progress. No full-song RVC conversion or mix exists yet.
 - The preview render out/full_v3_preview.mp4 uses the approved sample mix for 0-19.9 s and the
-  instrumental only after that (no new vocals yet).
+  instrumental only after that (no new vocals yet). That PREVIEW audio currently sits at
+  mv/public/audio/full_v3.wav (not in git); replace it with the real full mix.
+- Preview contact sheet: every section rendered with real content (no stubs left); the game runner is a stand-in.
 
 ## Paid usage this round (from the ledger)
 28 image generations (13 nano-banana-2, 15 nano-banana-pro) and 10 background removals.
