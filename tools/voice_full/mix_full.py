@@ -13,6 +13,7 @@ SP = '/tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratc
 ap = argparse.ArgumentParser(); ap.add_argument('vocal'); ap.add_argument('out'); ap.add_argument('--json', default='')
 ap.add_argument('--wet', type=float, default=0.12); ap.add_argument('--decay', type=float, default=0.30)
 ap.add_argument('--newverse1', action='store_true')
+ap.add_argument('--outro-stem', action='store_true', help='level the first two outro tags to the vocal stem (-3 dB) instead of the karaoke lead')
 args = ap.parse_args()
 SR = 44100
 inst, sr = sf.read(SP + '/work/stems/instrumental.wav', dtype='float64'); assert sr == SR
@@ -62,6 +63,8 @@ for a, b, ma, mb in SEC_F:
     curve[S(a):S(b)] = g; rep_g.append((a, round(20 * np.log10(g), 2)))
 for a, b, ma, mb in SEC_O:
     g = act_rms(kl[S(ma):S(mb)]) / max(1e-9, act_rms(v[S(ma):S(mb)]))
+    if args.outro_stem and a < 123:
+        g = act_rms(ov[S(ma):S(mb)]) * 10 ** (-3 / 20) / max(1e-9, act_rms(v[S(ma):S(mb)]))
     curve[S(a):S(b)] = g; rep_g.append((a, round(20 * np.log10(g), 2)))
 # outro scat (converted): level-matched to the original vocal stem on the same span
 for a, b, ma, mb in [(109.35, 115.30, 109.5, 115.2), (118.05, 120.85, 118.05, 120.85)]:
