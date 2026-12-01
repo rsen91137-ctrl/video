@@ -45,6 +45,13 @@ Not done: pixel_runner.
 ## Paid usage this round (from the ledger)
 28 image generations (13 nano-banana-2, 15 nano-banana-pro) and 10 background removals.
 
+## User feedback on the full preview (2026-12-01)
+- "动画我看了 做的非常好 … 其他都很不错": the animation is approved overall.
+- MUST FIX: after the landing (StoryB, after the saucer scene), a man's hand looks like it comes out of his belly
+  ("有个人手是从肚子里伸出来的"). Most likely meet 2 (85.53-87.73 s, the centre man in black raising his hand for a
+  handshake). Check the POV handshake (90.33-94.63 s) too. The hand must attach to a sleeve and arm coming from his
+  shoulder (or redraw the gesture) so it never reads as coming out of his torso.
+
 ## To resume
 1. Re-create the scratch tools if the container was reset. The scripts are saved in tools/. The original video
    (user upload) and the separated stems are NOT in git (copyright): ask the user to upload the video again, then
