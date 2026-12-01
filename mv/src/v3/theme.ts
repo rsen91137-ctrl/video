@@ -62,6 +62,18 @@ export const animTime = (frame: number) => animFrame(frame) / ANIM_FPS;
 export const useSongTime = (offsetFrames = 0) => animTime(useCurrentFrame() + offsetFrames);
 /** one animation frame in seconds */
 export const AF = 1 / ANIM_FPS;
+/**
+ * A discrete cue measured on the original's 30 fps display (song s) -> the 24 fps anim time shown on that display
+ * frame. animTime() lags frame/30 by up to 0.8 AF, so `t >= s` fires one or two display frames late; `t >= cue(s)`
+ * fires on display frame round(s*30) (or the next one when that frame repeats the previous anim frame), as in the
+ * original, which uses the same floor pulldown (its duplicate pairs are 5m, 5m+1).
+ * Use it for appearances, cuts, face/pose swaps and beat snaps; continuous motion keeps plain anim time.
+ */
+export const cue = (s: number) => {
+  const n = Math.round(s * FPS - 1e-6);
+  // display frames 5m and 5m+1 show the same anim frame: a cue on 5m+1 lands on 5m+2 (never a frame early)
+  return animFrame(n - 1) < animFrame(n) ? animTime(n) : animTime(n + 1);
+};
 /** seconds -> 30 fps frame */
 export const sf = (s: number) => Math.round(s * FPS);
 
@@ -83,6 +95,7 @@ export const lerp = (a: number, b: number, p: number) => a + (b - a) * p;
 export const easeOutCubic = (p: number) => 1 - Math.pow(1 - p, 3);
 export const easeInCubic = (p: number) => p * p * p;
 export const easeOutQuad = (p: number) => 1 - (1 - p) * (1 - p);
+export const easeInOutCubic = (p: number) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2);
 export const easeInOutQuad = (p: number) => (p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2);
 /** ease-out with a small overshoot (s=1.1 -> ~4.5 %) */
 export const easeOutBack = (p: number, s = 1.1) => 1 + (s + 1) * Math.pow(p - 1, 3) + s * Math.pow(p - 1, 2);

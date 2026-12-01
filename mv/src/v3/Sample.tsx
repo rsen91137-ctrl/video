@@ -3,7 +3,7 @@ import React from "react";
 import { AbsoluteFill, Sequence, getStaticFiles, staticFile } from "remotion";
 import { Audio } from "@remotion/media";
 import { ChorusA } from "./ChorusA";
-import { PhoneScene } from "./PhoneStub"; // TEMP during build; final: ./phone/PhoneScene
+import { PhoneScene } from "./phone/PhoneScene";
 import { C, F } from "./theme";
 
 const AUDIO = "audio/sample_v3.wav";

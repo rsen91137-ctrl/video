@@ -66,7 +66,8 @@ export const GlyphDrop: React.FC<GlyphStyle & { t: number; at: number; ch: strin
   ...g
 }) => {
   if (t < at - 1e-6) return null;
-  const q = prog(t, at, dur);
+  // the first visible anim frame is already one frame into the drop (otherwise it is spent fully above the frame)
+  const q = prog(t, at - AF, dur);
   const dy = from * (1 - easeOutBack(q, 1.4));
   return <Glyph {...g} y={g.y + dy} />;
 };
@@ -149,9 +150,10 @@ export const TypedTag: React.FC<{
   const q = easeOutCubic(prog(t, showAt, 4 * AF));
   const sx = slide[0] * (1 - q);
   const sy = slide[1] * (1 - q);
+  // each chunk starts at its syllable and types one character per anim frame
   const text = chunks
     .filter((c) => t >= c.at - 1e-6)
-    .map((c) => c.text)
+    .map((c) => c.text.slice(0, Math.floor((t - c.at) / AF + 1e-6) + 1))
     .join("");
   const inner = (
     <div
@@ -223,6 +225,8 @@ export const OutlineGhost: React.FC<{
 // ---------------------------------------------------------------- cut Latin glyph fragments
 export type CutGlyphProps = {
   ch: string;
+  /** draw a custom shape instead of the text glyph (same masks / shadow / cuts) */
+  shape?: (fill: string) => React.ReactNode;
   /** em box top-left */
   x: number;
   y: number;
@@ -237,6 +241,8 @@ export type CutGlyphProps = {
   gap?: number;
   /** per-piece displacement px (pieces = cuts.length + 1) */
   shifts?: [number, number][];
+  /** pieces to leave out (cut away) */
+  drop?: number[];
   shadow?: [number, number] | null;
   color?: string;
   shadowColor?: string;
@@ -256,6 +262,7 @@ const pieceMasks = (cuts: number[], gap: number, angle: number) => {
 
 export const CutGlyph: React.FC<CutGlyphProps> = ({
   ch,
+  shape,
   x,
   y,
   size,
@@ -266,6 +273,7 @@ export const CutGlyph: React.FC<CutGlyphProps> = ({
   angle = 120,
   gap = 5,
   shifts,
+  drop = [],
   shadow = [-30, 30],
   color = C.white,
   shadowColor = C.grey,
@@ -273,7 +281,7 @@ export const CutGlyph: React.FC<CutGlyphProps> = ({
   font = F.latin,
   weight = 900,
 }) => {
-  const masks = cuts.length ? pieceMasks(cuts, gap, angle) : [null];
+  const masks = (cuts.length ? pieceMasks(cuts, gap, angle) : [null]).map((mk, i) => (drop.includes(i) ? "hide" : mk));
   const glyph = (fill: string, mask: string | null, d: [number, number], key: string) => (
     <div
       key={key}
@@ -292,14 +300,39 @@ export const CutGlyph: React.FC<CutGlyphProps> = ({
         transform: mirror ? "scaleX(-1)" : undefined,
       }}
     >
-      {ch}
+      {shape ? shape(fill) : ch}
     </div>
   );
   return (
     <div style={{ ...abs, left: x, top: y, transformOrigin: `${size * 0.4}px ${size * 0.5}px`, transform: `rotate(${rotate}deg) scale(${scale})`, opacity }}>
-      {shadow ? masks.map((mk, i) => glyph(shadowColor, mk, [shadow[0] + (shifts?.[i]?.[0] ?? 0), shadow[1] + (shifts?.[i]?.[1] ?? 0)], `s${i}`)) : null}
-      {masks.map((mk, i) => glyph(color, mk, [shifts?.[i]?.[0] ?? 0, shifts?.[i]?.[1] ?? 0], `g${i}`))}
+      {shadow
+        ? masks.map((mk, i) =>
+            mk === "hide" ? null : glyph(shadowColor, mk, [shadow[0] + (shifts?.[i]?.[0] ?? 0), shadow[1] + (shifts?.[i]?.[1] ?? 0)], `s${i}`),
+          )
+        : null}
+      {masks.map((mk, i) => (mk === "hide" ? null : glyph(color, mk, [shifts?.[i]?.[0] ?? 0, shifts?.[i]?.[1] ?? 0], `g${i}`)))}
     </div>
+  );
+};
+
+/** outlined triangle 'Δ' (the A of ΔIO) as an SVG shape for CutGlyph: w x h box, stroke px */
+export const deltaShape = (w: number, h: number, stroke: number) => (fill: string) => {
+  const side = Math.hypot(w / 2, h);
+  const r = (w * h) / (w + 2 * side); // inradius
+  const cx = w / 2;
+  const cy = h - r;
+  const k = (r - stroke) / r;
+  const v: [number, number][] = [
+    [0, h],
+    [w / 2, 0],
+    [w, h],
+  ];
+  const inner = v.map(([px, py]) => [cx + k * (px - cx), cy + k * (py - cy)]);
+  const d = `M${v.map((p) => p.join(" ")).join(" L")} Z M${inner.map((p) => p.join(" ")).join(" L")} Z`;
+  return (
+    <svg width={w} height={h} style={{ display: "block" }}>
+      <path d={d} fill={fill} fillRule="evenodd" />
+    </svg>
   );
 };
 
