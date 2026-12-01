@@ -40,13 +40,16 @@ const parseMeta = (raw: Record<string, unknown>, files: string[]): Meta => {
     .filter((n) => new RegExp(`^${DIR}/run_\\d+\\.png$`).test(n))
     .sort((a, b) => Number(a.match(/(\d+)\.png$/)?.[1]) - Number(b.match(/(\d+)\.png$/)?.[1]))
     .map((n) => n.slice(DIR.length + 1));
-  const listedFrames = Array.isArray(raw.frames)
-    ? (raw.frames as unknown[]).map((f) => (typeof f === "string" ? f : typeof f === "object" && f ? String((f as Record<string, unknown>).file ?? "") : "")).filter(Boolean)
-    : [];
+  const list = Array.isArray(raw.files) ? raw.files : Array.isArray(raw.frames) ? raw.frames : [];
+  const listedFrames = (list as unknown[])
+    .map((f) => (typeof f === "string" ? f : typeof f === "object" && f ? String((f as Record<string, unknown>).file ?? "") : ""))
+    .filter(Boolean);
   const frames = (listedFrames.length ? listedFrames : runFiles).map((f) => f.split("/").pop() ?? f);
   const size = (raw.size ?? raw.native_size ?? raw.frame_size ?? raw.canvas) as number[] | undefined;
   const anchor = (raw.anchor ?? raw.feet_anchor) as number[] | Record<string, number> | undefined;
-  let feet: number | undefined = num(raw.feet_y) ?? num(raw.feet);
+  // feet = last row of the boots; ground_y (the asset agent's field) = the row under them
+  const ground = num(raw.ground_y);
+  let feet: number | undefined = num(raw.feet_y) ?? num(raw.feet) ?? (ground !== undefined ? ground - 1 : undefined);
   let cx: number | undefined = num(raw.center_x) ?? num(raw.cx);
   if (Array.isArray(anchor)) {
     cx = cx ?? num(anchor[0]);
@@ -59,7 +62,7 @@ const parseMeta = (raw: Record<string, unknown>, files: string[]): Meta => {
   return {
     frames,
     jump,
-    fps: num(raw.fps) ?? 12,
+    fps: num(raw.fps) ?? num(raw.suggested_fps) ?? 12,
     w: num(raw.width) ?? num(raw.w) ?? size?.[0],
     h: num(raw.height) ?? num(raw.h) ?? size?.[1],
     feet,
