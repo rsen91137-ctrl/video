@@ -8,3 +8,4 @@ curl -fL -o ZCOOLQingKeHuangYou-Regular.ttf "$base/zcoolqingkehuangyou/ZCOOLQing
 curl -fL -o ZCOOLKuaiLe-Regular.ttf "$base/zcoolkuaile/ZCOOLKuaiLe-Regular.ttf"
 curl -fL -o NotoSansSC.ttf "$base/notosanssc/NotoSansSC%5Bwght%5D.ttf"
 curl -fL -o Oswald.ttf "$base/oswald/Oswald%5Bwght%5D.ttf"
+curl -fL -o Montserrat.ttf "$base/montserrat/Montserrat%5Bwght%5D.ttf"

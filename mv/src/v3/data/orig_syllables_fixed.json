@@ -1,0 +1,2949 @@
+[
+{
+"sec": "chorusA",
+"idx": 0,
+"text": "hi",
+"start": 0.28,
+"end": 0.36,
+"score": -1.77
+},
+{
+"sec": "chorusA",
+"idx": 1,
+"text": "to",
+"start": 0.48,
+"end": 0.58,
+"score": -0.89
+},
+{
+"sec": "chorusA",
+"idx": 2,
+"text": "wa",
+"start": 0.72,
+"end": 0.8,
+"score": -1.23
+},
+{
+"sec": "chorusA",
+"idx": 3,
+"text": "ne",
+"start": 0.92,
+"end": 1.0,
+"score": -0.98
+},
+{
+"sec": "chorusA",
+"idx": 4,
+"text": "ko",
+"start": 1.12,
+"end": 1.2,
+"score": -0.28
+},
+{
+"sec": "chorusA",
+"idx": 5,
+"text": "da",
+"start": 1.52,
+"end": 1.58,
+"score": -1.11
+},
+{
+"sec": "chorusA",
+"idx": 6,
+"text": "da",
+"start": 1.64,
+"end": 1.68,
+"score": -2.6
+},
+{
+"sec": "chorusA",
+"idx": 7,
+"text": "da",
+"start": 1.74,
+"end": 1.8,
+"score": -1.91
+},
+{
+"sec": "chorusA",
+"idx": 8,
+"text": "da",
+"start": 2.14,
+"end": 2.22,
+"score": -0.82
+},
+{
+"sec": "chorusA",
+"idx": 9,
+"text": "pi",
+"start": 2.52,
+"end": 2.6,
+"score": -0.72
+},
+{
+"sec": "chorusA",
+"idx": 10,
+"text": "ko",
+"start": 2.72,
+"end": 2.8,
+"score": -1.37
+},
+{
+"sec": "chorusA",
+"idx": 11,
+"text": "ba",
+"start": 3.14,
+"end": 3.2,
+"score": -4.12
+},
+{
+"sec": "chorusA",
+"idx": 12,
+"text": "ra",
+"start": 3.26,
+"end": 3.3,
+"score": -4.92
+},
+{
+"sec": "chorusA",
+"idx": 13,
+"text": "ba",
+"start": 3.36,
+"end": 3.4,
+"score": -0.77
+},
+{
+"sec": "chorusA",
+"idx": 14,
+"text": "ba",
+"start": 3.46,
+"end": 3.62,
+"score": -3.42
+},
+{
+"sec": "chorusA",
+"idx": 15,
+"text": "ba",
+"start": 3.74,
+"end": 3.8,
+"score": -4.37
+},
+{
+"sec": "chorusA",
+"idx": 16,
+"text": "bi",
+"start": 4.14,
+"end": 4.22,
+"score": -1.23
+},
+{
+"sec": "chorusA",
+"idx": 17,
+"text": "bo",
+"start": 4.34,
+"end": 4.42,
+"score": -3.41
+},
+{
+"sec": "chorusA",
+"idx": 18,
+"text": "ba",
+"start": 4.76,
+"end": 4.8,
+"score": -4.72
+},
+{
+"sec": "chorusA",
+"idx": 19,
+"text": "ra",
+"start": 4.86,
+"end": 4.9,
+"score": -4.29
+},
+{
+"sec": "chorusA",
+"idx": 20,
+"text": "ba",
+"start": 4.96,
+"end": 5.02,
+"score": -0.7
+},
+{
+"sec": "chorusA",
+"idx": 21,
+"text": "ba",
+"start": 5.08,
+"end": 5.22,
+"score": -2.36
+},
+{
+"sec": "chorusA",
+"idx": 22,
+"text": "ba",
+"start": 5.36,
+"end": 5.42,
+"score": -4.09
+},
+{
+"sec": "chorusA",
+"idx": 23,
+"text": "zet",
+"start": 6.74,
+"end": 6.88,
+"score": -6.68
+},
+{
+"sec": "chorusA",
+"idx": 25,
+"text": "ta",
+"start": 6.94,
+"end": 7.02,
+"score": -0.22
+},
+{
+"sec": "chorusA",
+"idx": 26,
+"text": "i",
+"start": 7.1,
+"end": 7.18,
+"score": 0.0
+},
+{
+"sec": "chorusA",
+"idx": 27,
+"text": "ni",
+"start": 7.18,
+"end": 7.24,
+"score": -6.08
+},
+{
+"sec": "chorusA",
+"idx": 28,
+"text": "sou",
+"start": 7.34,
+"end": 7.62,
+"score": -0.21
+},
+{
+"sec": "chorusA",
+"idx": 30,
+"text": "ni",
+"start": 7.96,
+"end": 8.0,
+"score": -0.53
+},
+{
+"sec": "chorusA",
+"idx": 31,
+"text": "ni",
+"start": 8.08,
+"end": 8.12,
+"score": -0.31
+},
+{
+"sec": "chorusA",
+"idx": 32,
+"text": "nya",
+"start": 8.2,
+"end": 8.26,
+"score": -1.28
+},
+{
+"sec": "chorusA",
+"idx": 33,
+"text": "nya",
+"start": 8.38,
+"end": 8.46,
+"score": -1.83
+},
+{
+"sec": "chorusA",
+"idx": 34,
+"text": "nya",
+"start": 8.58,
+"end": 8.66,
+"score": -2.42
+},
+{
+"sec": "chorusA",
+"idx": 35,
+"text": "bi",
+"start": 8.98,
+"end": 9.06,
+"score": -6.66
+},
+{
+"sec": "chorusA",
+"idx": 36,
+"text": "do",
+"start": 9.18,
+"end": 9.26,
+"score": -0.35
+},
+{
+"sec": "chorusA",
+"idx": 37,
+"text": "ba",
+"start": 9.58,
+"end": 9.64,
+"score": -4.11
+},
+{
+"sec": "chorusA",
+"idx": 38,
+"text": "ra",
+"start": 9.7,
+"end": 9.74,
+"score": -3.84
+},
+{
+"sec": "chorusA",
+"idx": 39,
+"text": "ba",
+"start": 9.8,
+"end": 9.84,
+"score": -0.34
+},
+{
+"sec": "chorusA",
+"idx": 40,
+"text": "ba",
+"start": 9.98,
+"end": 10.06,
+"score": -3.85
+},
+{
+"sec": "chorusA",
+"idx": 41,
+"text": "ba",
+"start": 10.18,
+"end": 10.24,
+"score": -4.08
+},
+{
+"sec": "chorusA",
+"idx": 42,
+"text": "ni",
+"start": 10.58,
+"end": 10.66,
+"score": -0.68
+},
+{
+"sec": "chorusA",
+"idx": 43,
+"text": "no",
+"start": 10.8,
+"end": 10.88,
+"score": -0.19
+},
+{
+"sec": "chorusA",
+"idx": 44,
+"text": "na",
+"start": 11.2,
+"end": 11.26,
+"score": -1.29
+},
+{
+"sec": "chorusA",
+"idx": 45,
+"text": "na",
+"start": 11.32,
+"end": 11.36,
+"score": -3.65
+},
+{
+"sec": "chorusA",
+"idx": 46,
+"text": "na",
+"start": 11.42,
+"end": 11.48,
+"score": -1.93
+},
+{
+"sec": "chorusA",
+"idx": 47,
+"text": "na",
+"start": 11.62,
+"end": 11.68,
+"score": -1.67
+},
+{
+"sec": "chorusA",
+"idx": 48,
+"text": "na",
+"start": 11.82,
+"end": 12.6,
+"score": -3.52
+},
+{
+"sec": "verse1",
+"idx": 0,
+"text": "叮",
+"start": 13.64,
+"end": 13.8,
+"score": -2.18
+},
+{
+"sec": "verse1",
+"idx": 1,
+"text": "咚",
+"start": 13.86,
+"end": 14.02,
+"score": -2.1
+},
+{
+"sec": "verse1",
+"idx": 2,
+"text": "收",
+"start": 15.02,
+"end": 15.2,
+"score": -4.06
+},
+{
+"sec": "verse1",
+"idx": 3,
+"text": "到",
+"start": 15.26,
+"end": 15.4,
+"score": -0.07
+},
+{
+"sec": "verse1",
+"idx": 4,
+"text": "总",
+"start": 15.46,
+"end": 15.6,
+"score": -0.58
+},
+{
+"sec": "verse1",
+"idx": 5,
+"text": "部",
+"start": 15.66,
+"end": 15.72,
+"score": -0.04
+},
+{
+"sec": "verse1",
+"idx": 6,
+"text": "命",
+"start": 15.84,
+"end": 16.02,
+"score": -0.38
+},
+{
+"sec": "verse1",
+"idx": 7,
+"text": "令",
+"start": 16.08,
+"end": 16.26,
+"score": -0.55
+},
+{
+"sec": "verse1",
+"idx": 8,
+"text": "前",
+"start": 17.24,
+"end": 17.4,
+"score": -0.82
+},
+{
+"sec": "verse1",
+"idx": 9,
+"text": "往",
+"start": 17.5,
+"end": 17.64,
+"score": -0.29
+},
+{
+"sec": "verse1",
+"idx": 10,
+"text": "蓝",
+"start": 17.68,
+"end": 17.8,
+"score": -1.81
+},
+{
+"sec": "verse1",
+"idx": 11,
+"text": "星",
+"start": 17.88,
+"end": 18.08,
+"score": -0.41
+},
+{
+"sec": "verse1",
+"idx": 12,
+"text": "调",
+"start": 18.3,
+"end": 18.4,
+"score": -0.96
+},
+{
+"sec": "verse1",
+"idx": 13,
+"text": "查",
+"start": 18.5,
+"end": 18.58,
+"score": -0.88
+},
+{
+"sec": "verse1",
+"idx": 14,
+"text": "人",
+"start": 18.72,
+"end": 18.84,
+"score": -0.34
+},
+{
+"sec": "verse1",
+"idx": 15,
+"text": "类",
+"start": 18.92,
+"end": 19.0,
+"score": -1.73
+},
+{
+"sec": "verse1",
+"idx": 16,
+"text": "习",
+"start": 19.1,
+"end": 19.18,
+"score": -1.13
+},
+{
+"sec": "verse1",
+"idx": 17,
+"text": "性",
+"start": 19.3,
+"end": 19.88,
+"score": -2.14
+},
+{
+"sec": "verse2",
+"idx": 0,
+"text": "惺",
+"start": 20.1,
+"end": 20.28,
+"score": -1.99
+},
+{
+"sec": "verse2",
+"idx": 1,
+"text": "忪",
+"start": 20.32,
+"end": 20.54,
+"score": -1.06
+},
+{
+"sec": "verse2",
+"idx": 2,
+"text": "惺",
+"start": 20.7,
+"end": 20.88,
+"score": -1.6
+},
+{
+"sec": "verse2",
+"idx": 3,
+"text": "忪",
+"start": 20.92,
+"end": 21.08,
+"score": -8.93
+},
+{
+"sec": "verse2",
+"idx": 4,
+"text": "困",
+"start": 21.52,
+"end": 21.68,
+"score": -6.89
+},
+{
+"sec": "verse2",
+"idx": 5,
+"text": "倦",
+"start": 21.74,
+"end": 21.88,
+"score": -3.73
+},
+{
+"sec": "verse2",
+"idx": 6,
+"text": "还",
+"start": 21.96,
+"end": 22.08,
+"score": -0.58
+},
+{
+"sec": "verse2",
+"idx": 7,
+"text": "未",
+"start": 22.16,
+"end": 22.26,
+"score": -1.19
+},
+{
+"sec": "verse2",
+"idx": 8,
+"text": "清",
+"start": 22.32,
+"end": 22.52,
+"score": -8.18
+},
+{
+"sec": "verse2",
+"idx": 9,
+"text": "零",
+"start": 23.0,
+"end": 23.88,
+"score": -13.34,
+"fixed": true
+},
+{
+"sec": "verse3",
+"idx": 0,
+"text": "披",
+"start": 23.74,
+"end": 23.84,
+"score": -0.73
+},
+{
+"sec": "verse3",
+"idx": 1,
+"text": "上",
+"start": 23.96,
+"end": 24.14,
+"score": -1.24
+},
+{
+"sec": "verse3",
+"idx": 2,
+"text": "伪",
+"start": 24.22,
+"end": 24.32,
+"score": -0.47
+},
+{
+"sec": "verse3",
+"idx": 3,
+"text": "装",
+"start": 24.38,
+"end": 24.7,
+"score": -3.1
+},
+{
+"sec": "verse3",
+"idx": 4,
+"text": "开",
+"start": 24.78,
+"end": 24.92,
+"score": -0.92
+},
+{
+"sec": "verse3",
+"idx": 5,
+"text": "始",
+"start": 25.0,
+"end": 25.08,
+"score": -2.08
+},
+{
+"sec": "verse3",
+"idx": 6,
+"text": "秘",
+"start": 25.2,
+"end": 25.28,
+"score": -0.72
+},
+{
+"sec": "verse3",
+"idx": 7,
+"text": "密",
+"start": 25.4,
+"end": 25.46,
+"score": -0.42
+},
+{
+"sec": "verse3",
+"idx": 8,
+"text": "潜",
+"start": 25.58,
+"end": 25.72,
+"score": -5.76
+},
+{
+"sec": "verse3",
+"idx": 9,
+"text": "行",
+"start": 25.82,
+"end": 26.88,
+"score": -12.96
+},
+{
+"sec": "pre1",
+"idx": 0,
+"text": "这",
+"start": 26.84,
+"end": 26.88,
+"score": -9.47
+},
+{
+"sec": "pre1",
+"idx": 1,
+"text": "独",
+"start": 26.92,
+"end": 26.94,
+"score": -8.61
+},
+{
+"sec": "pre1",
+"idx": 2,
+"text": "来",
+"start": 27.84,
+"end": 28.02,
+"score": -0.47
+},
+{
+"sec": "pre1",
+"idx": 3,
+"text": "独",
+"start": 28.06,
+"end": 28.14,
+"score": -1.17
+},
+{
+"sec": "pre1",
+"idx": 4,
+"text": "往",
+"start": 28.28,
+"end": 28.6,
+"score": -2.21
+},
+{
+"sec": "pre1",
+"idx": 5,
+"text": "的",
+"start": 28.66,
+"end": 28.72,
+"score": -0.62
+},
+{
+"sec": "pre1",
+"idx": 6,
+"text": "身",
+"start": 28.82,
+"end": 29.0,
+"score": -4.05
+},
+{
+"sec": "pre1",
+"idx": 7,
+"text": "影",
+"start": 29.04,
+"end": 29.26,
+"score": -4.05
+},
+{
+"sec": "pre1",
+"idx": 8,
+"text": "和",
+"start": 29.68,
+"end": 29.76,
+"score": -2.49
+},
+{
+"sec": "pre1",
+"idx": 9,
+"text": "那",
+"start": 29.88,
+"end": 29.96,
+"score": -0.45
+},
+{
+"sec": "pre1",
+"idx": 10,
+"text": "目",
+"start": 30.1,
+"end": 30.62,
+"score": -1.36
+},
+{
+"sec": "pre1",
+"idx": 11,
+"text": "中",
+"start": 31.1,
+"end": 31.26,
+"score": -2.65
+},
+{
+"sec": "pre1",
+"idx": 12,
+"text": "无",
+"start": 31.32,
+"end": 31.4,
+"score": -0.6
+},
+{
+"sec": "pre1",
+"idx": 13,
+"text": "人",
+"start": 31.5,
+"end": 31.66,
+"score": -6.22
+},
+{
+"sec": "pre1",
+"idx": 14,
+"text": "的",
+"start": 31.7,
+"end": 31.76,
+"score": -0.6
+},
+{
+"sec": "pre1",
+"idx": 15,
+"text": "神",
+"start": 31.86,
+"end": 32.14,
+"score": -3.05
+},
+{
+"sec": "pre1",
+"idx": 16,
+"text": "情",
+"start": 32.28,
+"end": 32.76,
+"score": -5.09
+},
+{
+"sec": "pre1",
+"idx": 17,
+"text": "这",
+"start": 33.12,
+"end": 33.2,
+"score": -3.44
+},
+{
+"sec": "pre1",
+"idx": 18,
+"text": "无",
+"start": 33.4,
+"end": 33.52,
+"score": -1.9
+},
+{
+"sec": "pre1",
+"idx": 19,
+"text": "法",
+"start": 34.3,
+"end": 34.42,
+"score": -0.77
+},
+{
+"sec": "pre1",
+"idx": 20,
+"text": "无",
+"start": 34.58,
+"end": 34.64,
+"score": -1.56
+},
+{
+"sec": "pre1",
+"idx": 21,
+"text": "天",
+"start": 34.92,
+"end": 35.12,
+"score": -2.04
+},
+{
+"sec": "pre1",
+"idx": 22,
+"text": "的",
+"start": 35.16,
+"end": 35.22,
+"score": -0.54
+},
+{
+"sec": "pre1",
+"idx": 23,
+"text": "行",
+"start": 35.32,
+"end": 35.5,
+"score": -0.79
+},
+{
+"sec": "pre1",
+"idx": 24,
+"text": "径",
+"start": 35.56,
+"end": 36.18,
+"score": -10.49
+},
+{
+"sec": "pre1b",
+"idx": 0,
+"text": "似",
+"start": 36.06,
+"end": 36.1,
+"score": -10.4
+},
+{
+"sec": "pre1b",
+"idx": 1,
+"text": "曾",
+"start": 36.14,
+"end": 36.28,
+"score": -5.23
+},
+{
+"sec": "pre1b",
+"idx": 2,
+"text": "相",
+"start": 36.34,
+"end": 36.5,
+"score": -9.43
+},
+{
+"sec": "pre1b",
+"idx": 3,
+"text": "识",
+"start": 36.58,
+"end": 36.7,
+"score": -2.04
+},
+{
+"sec": "pre1b",
+"idx": 4,
+"text": "难",
+"start": 37.22,
+"end": 37.34,
+"score": -5.94
+},
+{
+"sec": "pre1b",
+"idx": 5,
+"text": "道",
+"start": 37.38,
+"end": 37.5,
+"score": -1.71
+},
+{
+"sec": "pre1b",
+"idx": 6,
+"text": "说",
+"start": 37.72,
+"end": 39.28,
+"score": -16.8,
+"fixed": true
+},
+{
+"sec": "chorusB",
+"idx": 0,
+"text": "hi",
+"start": 39.22,
+"end": 39.26,
+"score": -2.14
+},
+{
+"sec": "chorusB",
+"idx": 1,
+"text": "to",
+"start": 39.4,
+"end": 39.48,
+"score": -0.38
+},
+{
+"sec": "chorusB",
+"idx": 2,
+"text": "wa",
+"start": 39.6,
+"end": 39.66,
+"score": -0.18
+},
+{
+"sec": "chorusB",
+"idx": 3,
+"text": "ne",
+"start": 39.72,
+"end": 39.76,
+"score": -0.56
+},
+{
+"sec": "chorusB",
+"idx": 4,
+"text": "ko",
+"start": 40.0,
+"end": 40.06,
+"score": -0.18
+},
+{
+"sec": "chorusB",
+"idx": 5,
+"text": "da",
+"start": 40.4,
+"end": 40.46,
+"score": -3.06
+},
+{
+"sec": "chorusB",
+"idx": 6,
+"text": "da",
+"start": 40.62,
+"end": 40.68,
+"score": -1.61
+},
+{
+"sec": "chorusB",
+"idx": 7,
+"text": "da",
+"start": 40.82,
+"end": 40.9,
+"score": -0.97
+},
+{
+"sec": "chorusB",
+"idx": 8,
+"text": "da",
+"start": 41.04,
+"end": 41.1,
+"score": -1.81
+},
+{
+"sec": "chorusB",
+"idx": 9,
+"text": "pi",
+"start": 41.4,
+"end": 41.48,
+"score": -0.17
+},
+{
+"sec": "chorusB",
+"idx": 10,
+"text": "ko",
+"start": 41.62,
+"end": 41.68,
+"score": -0.26
+},
+{
+"sec": "chorusB",
+"idx": 11,
+"text": "ba",
+"start": 42.02,
+"end": 42.08,
+"score": -4.43
+},
+{
+"sec": "chorusB",
+"idx": 12,
+"text": "ra",
+"start": 42.16,
+"end": 42.2,
+"score": -7.21
+},
+{
+"sec": "chorusB",
+"idx": 13,
+"text": "ba",
+"start": 42.24,
+"end": 42.3,
+"score": -0.07
+},
+{
+"sec": "chorusB",
+"idx": 14,
+"text": "ba",
+"start": 42.44,
+"end": 42.52,
+"score": -1.2
+},
+{
+"sec": "chorusB",
+"idx": 15,
+"text": "ba",
+"start": 42.64,
+"end": 42.72,
+"score": -0.06
+},
+{
+"sec": "chorusB",
+"idx": 16,
+"text": "bi",
+"start": 43.04,
+"end": 43.12,
+"score": -0.86
+},
+{
+"sec": "chorusB",
+"idx": 17,
+"text": "bo",
+"start": 43.26,
+"end": 43.32,
+"score": -0.26
+},
+{
+"sec": "chorusB",
+"idx": 18,
+"text": "ba",
+"start": 43.64,
+"end": 43.7,
+"score": -4.28
+},
+{
+"sec": "chorusB",
+"idx": 19,
+"text": "ra",
+"start": 43.76,
+"end": 43.8,
+"score": -7.52
+},
+{
+"sec": "chorusB",
+"idx": 20,
+"text": "ba",
+"start": 43.86,
+"end": 43.92,
+"score": -0.12
+},
+{
+"sec": "chorusB",
+"idx": 21,
+"text": "ba",
+"start": 44.06,
+"end": 44.12,
+"score": -0.53
+},
+{
+"sec": "chorusB",
+"idx": 22,
+"text": "ba",
+"start": 44.28,
+"end": 44.34,
+"score": -0.06
+},
+{
+"sec": "chorusB",
+"idx": 23,
+"text": "zet",
+"start": 45.68,
+"end": 45.82,
+"score": -2.2
+},
+{
+"sec": "chorusB",
+"idx": 25,
+"text": "ta",
+"start": 45.88,
+"end": 45.94,
+"score": -1.04
+},
+{
+"sec": "chorusB",
+"idx": 26,
+"text": "i",
+"start": 46.04,
+"end": 46.08,
+"score": 0.0
+},
+{
+"sec": "chorusB",
+"idx": 27,
+"text": "ni",
+"start": 46.08,
+"end": 46.16,
+"score": -2.81
+},
+{
+"sec": "chorusB",
+"idx": 28,
+"text": "sou",
+"start": 46.26,
+"end": 46.58,
+"score": -0.1
+},
+{
+"sec": "chorusB",
+"idx": 30,
+"text": "ni",
+"start": 46.88,
+"end": 46.94,
+"score": -0.23
+},
+{
+"sec": "chorusB",
+"idx": 31,
+"text": "ni",
+"start": 47.02,
+"end": 47.06,
+"score": -0.8
+},
+{
+"sec": "chorusB",
+"idx": 32,
+"text": "nya",
+"start": 47.12,
+"end": 47.18,
+"score": -2.63
+},
+{
+"sec": "chorusB",
+"idx": 33,
+"text": "nya",
+"start": 47.28,
+"end": 47.38,
+"score": -3.56
+},
+{
+"sec": "chorusB",
+"idx": 34,
+"text": "nya",
+"start": 47.5,
+"end": 47.6,
+"score": -3.36
+},
+{
+"sec": "chorusB",
+"idx": 35,
+"text": "bi",
+"start": 47.92,
+"end": 48.0,
+"score": -1.02
+},
+{
+"sec": "chorusB",
+"idx": 36,
+"text": "do",
+"start": 48.12,
+"end": 48.18,
+"score": -0.21
+},
+{
+"sec": "chorusB",
+"idx": 37,
+"text": "ba",
+"start": 48.52,
+"end": 48.56,
+"score": -3.93
+},
+{
+"sec": "chorusB",
+"idx": 38,
+"text": "ra",
+"start": 48.64,
+"end": 48.68,
+"score": -7.52
+},
+{
+"sec": "chorusB",
+"idx": 39,
+"text": "ba",
+"start": 48.74,
+"end": 48.78,
+"score": -0.12
+},
+{
+"sec": "chorusB",
+"idx": 40,
+"text": "ba",
+"start": 48.94,
+"end": 49.0,
+"score": -0.66
+},
+{
+"sec": "chorusB",
+"idx": 41,
+"text": "ba",
+"start": 49.14,
+"end": 49.22,
+"score": -0.13
+},
+{
+"sec": "chorusB",
+"idx": 42,
+"text": "ni",
+"start": 49.54,
+"end": 49.62,
+"score": -0.08
+},
+{
+"sec": "chorusB",
+"idx": 43,
+"text": "no",
+"start": 49.74,
+"end": 49.8,
+"score": -0.1
+},
+{
+"sec": "chorusB",
+"idx": 44,
+"text": "na",
+"start": 50.14,
+"end": 50.18,
+"score": -0.17
+},
+{
+"sec": "chorusB",
+"idx": 45,
+"text": "na",
+"start": 50.26,
+"end": 50.3,
+"score": -0.37
+},
+{
+"sec": "chorusB",
+"idx": 46,
+"text": "na",
+"start": 50.54,
+"end": 50.6,
+"score": -0.32
+},
+{
+"sec": "chorusB",
+"idx": 47,
+"text": "na",
+"start": 50.76,
+"end": 50.84,
+"score": -0.16
+},
+{
+"sec": "chorusB",
+"idx": 48,
+"text": "na",
+"start": 51.2,
+"end": 51.68,
+"score": -4.75
+},
+{
+"sec": "post",
+"idx": 0,
+"text": "hi",
+"start": 53.38,
+"end": 53.46,
+"score": -5.55
+},
+{
+"sec": "post",
+"idx": 1,
+"text": "to",
+"start": 53.58,
+"end": 53.68,
+"score": -0.93
+},
+{
+"sec": "post",
+"idx": 2,
+"text": "wa",
+"start": 53.8,
+"end": 53.88,
+"score": -1.39
+},
+{
+"sec": "post",
+"idx": 3,
+"text": "ne",
+"start": 54.0,
+"end": 54.1,
+"score": -1.48
+},
+{
+"sec": "post",
+"idx": 4,
+"text": "ko",
+"start": 54.24,
+"end": 54.34,
+"score": -0.97
+},
+{
+"sec": "post",
+"idx": 5,
+"text": "zet",
+"start": 56.46,
+"end": 56.64,
+"score": -2.89
+},
+{
+"sec": "post",
+"idx": 7,
+"text": "ta",
+"start": 56.74,
+"end": 56.84,
+"score": -1.08
+},
+{
+"sec": "post",
+"idx": 8,
+"text": "i",
+"start": 57.0,
+"end": 57.1,
+"score": 0.0
+},
+{
+"sec": "post",
+"idx": 9,
+"text": "ni",
+"start": 57.1,
+"end": 57.22,
+"score": -2.01
+},
+{
+"sec": "post",
+"idx": 10,
+"text": "sou",
+"start": 57.34,
+"end": 58.98,
+"score": -1.39
+},
+{
+"sec": "bridge1",
+"idx": 0,
+"text": "泡",
+"start": 59.3,
+"end": 59.56,
+"score": -0.11
+},
+{
+"sec": "bridge1",
+"idx": 1,
+"text": "面",
+"start": 59.7,
+"end": 59.94,
+"score": -0.76
+},
+{
+"sec": "bridge1",
+"idx": 2,
+"text": "辣",
+"start": 60.12,
+"end": 60.2,
+"score": -0.05
+},
+{
+"sec": "bridge1",
+"idx": 3,
+"text": "条",
+"start": 60.32,
+"end": 60.46,
+"score": -0.11
+},
+{
+"sec": "bridge1",
+"idx": 4,
+"text": "充",
+"start": 60.5,
+"end": 60.66,
+"score": -1.0
+},
+{
+"sec": "bridge1",
+"idx": 5,
+"text": "电",
+"start": 60.74,
+"end": 60.92,
+"score": -0.35
+},
+{
+"sec": "bridge1",
+"idx": 6,
+"text": "线",
+"start": 61.1,
+"end": 61.4,
+"score": -0.7
+},
+{
+"sec": "bridge1",
+"idx": 7,
+"text": "它",
+"start": 61.54,
+"end": 61.58,
+"score": -0.01
+},
+{
+"sec": "bridge1",
+"idx": 8,
+"text": "们",
+"start": 61.64,
+"end": 61.7,
+"score": -0.02
+},
+{
+"sec": "bridge1",
+"idx": 9,
+"text": "本",
+"start": 61.76,
+"end": 61.86,
+"score": -0.07
+},
+{
+"sec": "bridge1",
+"idx": 10,
+"text": "质",
+"start": 61.92,
+"end": 61.98,
+"score": -0.67
+},
+{
+"sec": "bridge1",
+"idx": 11,
+"text": "上",
+"start": 62.02,
+"end": 62.1,
+"score": -3.59
+},
+{
+"sec": "bridge1",
+"idx": 12,
+"text": "就",
+"start": 62.14,
+"end": 62.24,
+"score": -1.57
+},
+{
+"sec": "bridge1",
+"idx": 13,
+"text": "是",
+"start": 62.32,
+"end": 62.4,
+"score": -0.14
+},
+{
+"sec": "bridge1",
+"idx": 14,
+"text": "罐",
+"start": 62.54,
+"end": 62.76,
+"score": -1.55
+},
+{
+"sec": "bridge1",
+"idx": 15,
+"text": "头",
+"start": 62.94,
+"end": 63.14,
+"score": -0.23
+},
+{
+"sec": "bridge1",
+"idx": 16,
+"text": "猫",
+"start": 63.32,
+"end": 63.46,
+"score": -0.06
+},
+{
+"sec": "bridge1",
+"idx": 17,
+"text": "条",
+"start": 63.52,
+"end": 63.66,
+"score": -0.19
+},
+{
+"sec": "bridge1",
+"idx": 18,
+"text": "毛",
+"start": 63.74,
+"end": 63.86,
+"score": -0.07
+},
+{
+"sec": "bridge1",
+"idx": 19,
+"text": "线",
+"start": 63.94,
+"end": 64.16,
+"score": -0.07
+},
+{
+"sec": "bridge1",
+"idx": 20,
+"text": "球",
+"start": 64.28,
+"end": 64.5,
+"score": -0.51
+},
+{
+"sec": "bridge1",
+"idx": 21,
+"text": "无",
+"start": 64.74,
+"end": 64.76,
+"score": -1.36
+},
+{
+"sec": "bridge1",
+"idx": 22,
+"text": "论",
+"start": 64.82,
+"end": 64.9,
+"score": -0.45
+},
+{
+"sec": "bridge1",
+"idx": 23,
+"text": "说",
+"start": 64.94,
+"end": 65.02,
+"score": -0.9
+},
+{
+"sec": "bridge1",
+"idx": 24,
+"text": "得",
+"start": 65.12,
+"end": 65.16,
+"score": -0.09
+},
+{
+"sec": "bridge1",
+"idx": 25,
+"text": "多",
+"start": 65.22,
+"end": 65.28,
+"score": -0.57
+},
+{
+"sec": "bridge1",
+"idx": 26,
+"text": "上",
+"start": 65.36,
+"end": 65.48,
+"score": -0.43
+},
+{
+"sec": "bridge1",
+"idx": 27,
+"text": "流",
+"start": 65.78,
+"end": 66.18,
+"score": -15.42,
+"fixed": true
+},
+{
+"sec": "bridge2",
+"idx": 0,
+"text": "猫",
+"start": 65.92,
+"end": 65.96,
+"score": -14.47
+},
+{
+"sec": "bridge2",
+"idx": 1,
+"text": "咪",
+"start": 66.0,
+"end": 66.02,
+"score": -9.25
+},
+{
+"sec": "bridge2",
+"idx": 2,
+"text": "就",
+"start": 66.06,
+"end": 66.1,
+"score": -10.37
+},
+{
+"sec": "bridge2",
+"idx": 3,
+"text": "是",
+"start": 66.14,
+"end": 66.2,
+"score": -7.97
+},
+{
+"sec": "bridge2",
+"idx": 4,
+"text": "喜",
+"start": 66.24,
+"end": 66.26,
+"score": -9.45
+},
+{
+"sec": "bridge2",
+"idx": 5,
+"text": "欢",
+"start": 66.32,
+"end": 66.46,
+"score": -0.18
+},
+{
+"sec": "bridge2",
+"idx": 6,
+"text": "装",
+"start": 66.54,
+"end": 66.64,
+"score": -10.31
+},
+{
+"sec": "bridge2",
+"idx": 7,
+"text": "模",
+"start": 66.68,
+"end": 66.7,
+"score": -6.72
+},
+{
+"sec": "bridge2",
+"idx": 8,
+"text": "作",
+"start": 66.74,
+"end": 66.82,
+"score": -0.42
+},
+{
+"sec": "bridge2",
+"idx": 9,
+"text": "样",
+"start": 66.94,
+"end": 67.06,
+"score": -0.16
+},
+{
+"sec": "bridge2",
+"idx": 10,
+"text": "大",
+"start": 67.14,
+"end": 67.18,
+"score": -0.77
+},
+{
+"sec": "bridge2",
+"idx": 11,
+"text": "模",
+"start": 67.26,
+"end": 67.28,
+"score": -1.17
+},
+{
+"sec": "bridge2",
+"idx": 12,
+"text": "大",
+"start": 67.34,
+"end": 67.4,
+"score": -0.09
+},
+{
+"sec": "bridge2",
+"idx": 13,
+"text": "样",
+"start": 67.54,
+"end": 67.68,
+"score": -0.29
+},
+{
+"sec": "bridge2",
+"idx": 14,
+"text": "装",
+"start": 67.74,
+"end": 67.84,
+"score": -12.49
+},
+{
+"sec": "bridge2",
+"idx": 15,
+"text": "得",
+"start": 67.88,
+"end": 67.9,
+"score": -9.39
+},
+{
+"sec": "bridge2",
+"idx": 16,
+"text": "像",
+"start": 67.94,
+"end": 68.06,
+"score": -3.9
+},
+{
+"sec": "bridge2",
+"idx": 17,
+"text": "模",
+"start": 68.14,
+"end": 68.18,
+"score": -2.15
+},
+{
+"sec": "bridge2",
+"idx": 18,
+"text": "像",
+"start": 68.3,
+"end": 68.46,
+"score": -0.79
+},
+{
+"sec": "bridge2",
+"idx": 19,
+"text": "样",
+"start": 68.54,
+"end": 68.68,
+"score": -0.5
+},
+{
+"sec": "bridge2",
+"idx": 20,
+"text": "觉",
+"start": 68.74,
+"end": 68.8,
+"score": -0.33
+},
+{
+"sec": "bridge2",
+"idx": 21,
+"text": "得",
+"start": 68.84,
+"end": 68.88,
+"score": -0.24
+},
+{
+"sec": "bridge2",
+"idx": 22,
+"text": "我",
+"start": 68.94,
+"end": 68.98,
+"score": -0.05
+},
+{
+"sec": "bridge2",
+"idx": 23,
+"text": "们",
+"start": 69.04,
+"end": 69.1,
+"score": -0.03
+},
+{
+"sec": "bridge2",
+"idx": 24,
+"text": "多",
+"start": 69.14,
+"end": 69.18,
+"score": -5.35
+},
+{
+"sec": "bridge2",
+"idx": 25,
+"text": "高",
+"start": 69.34,
+"end": 69.48,
+"score": -1.48
+},
+{
+"sec": "bridge2",
+"idx": 26,
+"text": "尚",
+"start": 69.52,
+"end": 69.62,
+"score": -1.6
+},
+{
+"sec": "bridge2",
+"idx": 27,
+"text": "觉",
+"start": 69.66,
+"end": 69.7,
+"score": -10.84
+},
+{
+"sec": "bridge2",
+"idx": 28,
+"text": "得",
+"start": 69.74,
+"end": 69.76,
+"score": -0.56
+},
+{
+"sec": "bridge2",
+"idx": 29,
+"text": "他",
+"start": 69.8,
+"end": 69.82,
+"score": -8.62
+},
+{
+"sec": "bridge2",
+"idx": 30,
+"text": "们",
+"start": 69.86,
+"end": 69.92,
+"score": -12.12
+},
+{
+"sec": "bridge2",
+"idx": 31,
+"text": "多",
+"start": 69.98,
+"end": 70.02,
+"score": -9.58
+},
+{
+"sec": "bridge2",
+"idx": 32,
+"text": "低",
+"start": 70.06,
+"end": 70.08,
+"score": -5.36
+},
+{
+"sec": "bridge2",
+"idx": 33,
+"text": "档",
+"start": 70.12,
+"end": 70.26,
+"score": -0.37
+},
+{
+"sec": "bridge2",
+"idx": 34,
+"text": "到",
+"start": 70.34,
+"end": 70.4,
+"score": -0.65
+},
+{
+"sec": "bridge2",
+"idx": 35,
+"text": "头",
+"start": 70.44,
+"end": 70.5,
+"score": -1.37
+},
+{
+"sec": "bridge2",
+"idx": 36,
+"text": "来",
+"start": 70.54,
+"end": 70.66,
+"score": -0.34
+},
+{
+"sec": "bridge2",
+"idx": 37,
+"text": "还",
+"start": 70.72,
+"end": 70.84,
+"score": -0.22
+},
+{
+"sec": "bridge2",
+"idx": 38,
+"text": "不",
+"start": 70.94,
+"end": 70.98,
+"score": -0.15
+},
+{
+"sec": "bridge2",
+"idx": 39,
+"text": "是",
+"start": 71.12,
+"end": 71.2,
+"score": -1.14
+},
+{
+"sec": "bridge2",
+"idx": 40,
+"text": "一",
+"start": 71.32,
+"end": 71.34,
+"score": -1.88
+},
+{
+"sec": "bridge2",
+"idx": 41,
+"text": "模",
+"start": 71.52,
+"end": 71.58,
+"score": -0.95
+},
+{
+"sec": "bridge2",
+"idx": 42,
+"text": "一",
+"start": 71.66,
+"end": 71.68,
+"score": -2.45
+},
+{
+"sec": "bridge2",
+"idx": 43,
+"text": "样",
+"start": 71.74,
+"end": 72.48,
+"score": -13.31
+},
+{
+"sec": "pre2",
+"idx": 0,
+"text": "这",
+"start": 72.8,
+"end": 72.86,
+"score": -14.03
+},
+{
+"sec": "pre2",
+"idx": 1,
+"text": "独",
+"start": 72.98,
+"end": 73.02,
+"score": -6.77
+},
+{
+"sec": "pre2",
+"idx": 2,
+"text": "来",
+"start": 73.16,
+"end": 73.3,
+"score": -0.27
+},
+{
+"sec": "pre2",
+"idx": 3,
+"text": "独",
+"start": 73.36,
+"end": 73.42,
+"score": -0.31
+},
+{
+"sec": "pre2",
+"idx": 4,
+"text": "往",
+"start": 73.56,
+"end": 73.84,
+"score": -0.37
+},
+{
+"sec": "pre2",
+"idx": 5,
+"text": "的",
+"start": 73.94,
+"end": 74.0,
+"score": -0.12
+},
+{
+"sec": "pre2",
+"idx": 6,
+"text": "身",
+"start": 74.1,
+"end": 74.3,
+"score": -0.87
+},
+{
+"sec": "pre2",
+"idx": 7,
+"text": "影",
+"start": 74.38,
+"end": 74.6,
+"score": -2.53
+},
+{
+"sec": "pre2",
+"idx": 8,
+"text": "和",
+"start": 74.76,
+"end": 74.82,
+"score": -0.3
+},
+{
+"sec": "pre2",
+"idx": 9,
+"text": "那",
+"start": 75.16,
+"end": 75.24,
+"score": -0.31
+},
+{
+"sec": "pre2",
+"idx": 10,
+"text": "目",
+"start": 75.36,
+"end": 75.82,
+"score": -3.24
+},
+{
+"sec": "pre2",
+"idx": 11,
+"text": "中",
+"start": 76.16,
+"end": 76.42,
+"score": -4.65
+},
+{
+"sec": "pre2",
+"idx": 12,
+"text": "无",
+"start": 76.48,
+"end": 76.52,
+"score": -2.28
+},
+{
+"sec": "pre2",
+"idx": 13,
+"text": "人",
+"start": 76.76,
+"end": 76.9,
+"score": -0.27
+},
+{
+"sec": "pre2",
+"idx": 14,
+"text": "的",
+"start": 76.98,
+"end": 77.02,
+"score": -0.06
+},
+{
+"sec": "pre2",
+"idx": 15,
+"text": "神",
+"start": 77.14,
+"end": 77.42,
+"score": -4.0
+},
+{
+"sec": "pre2",
+"idx": 16,
+"text": "情",
+"start": 77.54,
+"end": 77.92,
+"score": -2.0
+},
+{
+"sec": "pre2",
+"idx": 17,
+"text": "这",
+"start": 78.34,
+"end": 78.44,
+"score": -0.54
+},
+{
+"sec": "pre2",
+"idx": 18,
+"text": "无",
+"start": 78.66,
+"end": 78.8,
+"score": -2.37
+},
+{
+"sec": "pre2",
+"idx": 19,
+"text": "法",
+"start": 79.58,
+"end": 79.66,
+"score": -0.18
+},
+{
+"sec": "pre2",
+"idx": 20,
+"text": "无",
+"start": 79.86,
+"end": 79.92,
+"score": -1.01
+},
+{
+"sec": "pre2",
+"idx": 21,
+"text": "天",
+"start": 80.16,
+"end": 80.34,
+"score": -0.28
+},
+{
+"sec": "pre2",
+"idx": 22,
+"text": "的",
+"start": 80.38,
+"end": 80.46,
+"score": -0.1
+},
+{
+"sec": "pre2",
+"idx": 23,
+"text": "行",
+"start": 80.56,
+"end": 80.72,
+"score": -6.25
+},
+{
+"sec": "pre2",
+"idx": 24,
+"text": "径",
+"start": 80.76,
+"end": 81.0,
+"score": -0.45
+},
+{
+"sec": "pre2",
+"idx": 25,
+"text": "似",
+"start": 81.14,
+"end": 81.24,
+"score": -3.36
+},
+{
+"sec": "pre2",
+"idx": 26,
+"text": "曾",
+"start": 81.38,
+"end": 81.54,
+"score": -6.74
+},
+{
+"sec": "pre2",
+"idx": 27,
+"text": "相",
+"start": 81.62,
+"end": 81.96,
+"score": -4.09
+},
+{
+"sec": "pre2",
+"idx": 28,
+"text": "识",
+"start": 82.48,
+"end": 84.18,
+"score": -2.37
+},
+{
+"sec": "chorusC",
+"idx": 0,
+"text": "hi",
+"start": 84.36,
+"end": 84.42,
+"score": -3.17
+},
+{
+"sec": "chorusC",
+"idx": 1,
+"text": "to",
+"start": 84.58,
+"end": 84.66,
+"score": -0.58
+},
+{
+"sec": "chorusC",
+"idx": 2,
+"text": "wa",
+"start": 84.8,
+"end": 84.86,
+"score": -1.35
+},
+{
+"sec": "chorusC",
+"idx": 3,
+"text": "ne",
+"start": 84.92,
+"end": 85.06,
+"score": -3.06
+},
+{
+"sec": "chorusC",
+"idx": 4,
+"text": "ko",
+"start": 85.2,
+"end": 85.26,
+"score": -0.79
+},
+{
+"sec": "chorusC",
+"idx": 5,
+"text": "da",
+"start": 85.6,
+"end": 85.66,
+"score": -0.87
+},
+{
+"sec": "chorusC",
+"idx": 6,
+"text": "da",
+"start": 85.82,
+"end": 85.88,
+"score": -0.57
+},
+{
+"sec": "chorusC",
+"idx": 7,
+"text": "da",
+"start": 86.02,
+"end": 86.08,
+"score": -0.61
+},
+{
+"sec": "chorusC",
+"idx": 8,
+"text": "da",
+"start": 86.22,
+"end": 86.3,
+"score": -0.41
+},
+{
+"sec": "chorusC",
+"idx": 9,
+"text": "pi",
+"start": 86.62,
+"end": 86.68,
+"score": -1.09
+},
+{
+"sec": "chorusC",
+"idx": 10,
+"text": "ko",
+"start": 86.82,
+"end": 86.88,
+"score": -0.72
+},
+{
+"sec": "chorusC",
+"idx": 11,
+"text": "ba",
+"start": 87.22,
+"end": 87.26,
+"score": -2.0
+},
+{
+"sec": "chorusC",
+"idx": 12,
+"text": "ra",
+"start": 87.34,
+"end": 87.38,
+"score": -1.01
+},
+{
+"sec": "chorusC",
+"idx": 13,
+"text": "ba",
+"start": 87.44,
+"end": 87.48,
+"score": -3.04
+},
+{
+"sec": "chorusC",
+"idx": 14,
+"text": "ba",
+"start": 87.62,
+"end": 87.68,
+"score": -3.02
+},
+{
+"sec": "chorusC",
+"idx": 15,
+"text": "ba",
+"start": 87.82,
+"end": 87.9,
+"score": -2.67
+},
+{
+"sec": "chorusC",
+"idx": 16,
+"text": "bi",
+"start": 88.22,
+"end": 88.3,
+"score": -0.57
+},
+{
+"sec": "chorusC",
+"idx": 17,
+"text": "bo",
+"start": 88.42,
+"end": 88.48,
+"score": -0.47
+},
+{
+"sec": "chorusC",
+"idx": 18,
+"text": "ba",
+"start": 88.82,
+"end": 88.86,
+"score": -0.4
+},
+{
+"sec": "chorusC",
+"idx": 19,
+"text": "ra",
+"start": 88.94,
+"end": 88.98,
+"score": -0.93
+},
+{
+"sec": "chorusC",
+"idx": 20,
+"text": "ba",
+"start": 89.04,
+"end": 89.1,
+"score": -1.32
+},
+{
+"sec": "chorusC",
+"idx": 21,
+"text": "ba",
+"start": 89.22,
+"end": 89.3,
+"score": -1.71
+},
+{
+"sec": "chorusC",
+"idx": 22,
+"text": "ba",
+"start": 89.44,
+"end": 89.52,
+"score": -0.96
+},
+{
+"sec": "chorusC",
+"idx": 23,
+"text": "hon",
+"start": 90.84,
+"end": 90.96,
+"score": -3.52
+},
+{
+"sec": "chorusC",
+"idx": 25,
+"text": "tou",
+"start": 91.04,
+"end": 91.18,
+"score": -3.22
+},
+{
+"sec": "chorusC",
+"idx": 27,
+"text": "ni",
+"start": 91.26,
+"end": 91.32,
+"score": -1.22
+},
+{
+"sec": "chorusC",
+"idx": 28,
+"text": "sou",
+"start": 91.44,
+"end": 91.68,
+"score": -0.66
+},
+{
+"sec": "chorusC",
+"idx": 30,
+"text": "ni",
+"start": 92.04,
+"end": 92.1,
+"score": -1.94
+},
+{
+"sec": "chorusC",
+"idx": 31,
+"text": "ni",
+"start": 92.18,
+"end": 92.2,
+"score": -1.75
+},
+{
+"sec": "chorusC",
+"idx": 32,
+"text": "nya",
+"start": 92.28,
+"end": 92.34,
+"score": -3.44
+},
+{
+"sec": "chorusC",
+"idx": 33,
+"text": "nya",
+"start": 92.48,
+"end": 92.56,
+"score": -3.79
+},
+{
+"sec": "chorusC",
+"idx": 34,
+"text": "nya",
+"start": 92.68,
+"end": 92.8,
+"score": -3.38
+},
+{
+"sec": "chorusC",
+"idx": 35,
+"text": "bi",
+"start": 93.08,
+"end": 93.16,
+"score": -1.68
+},
+{
+"sec": "chorusC",
+"idx": 36,
+"text": "do",
+"start": 93.28,
+"end": 93.36,
+"score": -0.51
+},
+{
+"sec": "chorusC",
+"idx": 37,
+"text": "ba",
+"start": 93.7,
+"end": 93.74,
+"score": -1.85
+},
+{
+"sec": "chorusC",
+"idx": 38,
+"text": "ra",
+"start": 93.8,
+"end": 93.84,
+"score": -1.64
+},
+{
+"sec": "chorusC",
+"idx": 39,
+"text": "ba",
+"start": 93.9,
+"end": 93.96,
+"score": -2.48
+},
+{
+"sec": "chorusC",
+"idx": 40,
+"text": "ba",
+"start": 94.1,
+"end": 94.16,
+"score": -1.47
+},
+{
+"sec": "chorusC",
+"idx": 41,
+"text": "ba",
+"start": 94.3,
+"end": 94.38,
+"score": -1.41
+},
+{
+"sec": "chorusC",
+"idx": 42,
+"text": "ni",
+"start": 94.72,
+"end": 94.78,
+"score": -0.78
+},
+{
+"sec": "chorusC",
+"idx": 43,
+"text": "no",
+"start": 94.92,
+"end": 94.98,
+"score": -0.59
+},
+{
+"sec": "chorusC",
+"idx": 44,
+"text": "na",
+"start": 95.3,
+"end": 95.36,
+"score": -2.46
+},
+{
+"sec": "chorusC",
+"idx": 45,
+"text": "na",
+"start": 95.42,
+"end": 95.46,
+"score": -4.56
+},
+{
+"sec": "chorusC",
+"idx": 46,
+"text": "na",
+"start": 95.54,
+"end": 95.58,
+"score": -2.54
+},
+{
+"sec": "chorusC",
+"idx": 47,
+"text": "na",
+"start": 95.72,
+"end": 95.78,
+"score": -2.27
+},
+{
+"sec": "chorusC",
+"idx": 48,
+"text": "na",
+"start": 95.94,
+"end": 97.6,
+"score": -5.59
+},
+{
+"sec": "chorusD",
+"idx": 0,
+"text": "hi",
+"start": 97.4,
+"end": 97.46,
+"score": -3.75
+},
+{
+"sec": "chorusD",
+"idx": 1,
+"text": "to",
+"start": 97.54,
+"end": 97.62,
+"score": -3.37
+},
+{
+"sec": "chorusD",
+"idx": 2,
+"text": "wa",
+"start": 97.76,
+"end": 97.84,
+"score": -1.56
+},
+{
+"sec": "chorusD",
+"idx": 3,
+"text": "ne",
+"start": 97.94,
+"end": 98.0,
+"score": -2.54
+},
+{
+"sec": "chorusD",
+"idx": 4,
+"text": "ko",
+"start": 98.16,
+"end": 98.22,
+"score": -3.74
+},
+{
+"sec": "chorusD",
+"idx": 5,
+"text": "da",
+"start": 98.56,
+"end": 98.62,
+"score": -2.55
+},
+{
+"sec": "chorusD",
+"idx": 6,
+"text": "da",
+"start": 98.78,
+"end": 98.84,
+"score": -1.25
+},
+{
+"sec": "chorusD",
+"idx": 7,
+"text": "da",
+"start": 98.98,
+"end": 99.04,
+"score": -1.19
+},
+{
+"sec": "chorusD",
+"idx": 8,
+"text": "da",
+"start": 99.18,
+"end": 99.24,
+"score": -1.37
+},
+{
+"sec": "chorusD",
+"idx": 9,
+"text": "pi",
+"start": 99.56,
+"end": 99.62,
+"score": -3.89
+},
+{
+"sec": "chorusD",
+"idx": 10,
+"text": "ko",
+"start": 99.76,
+"end": 99.84,
+"score": -2.67
+},
+{
+"sec": "chorusD",
+"idx": 11,
+"text": "ba",
+"start": 100.18,
+"end": 100.22,
+"score": -1.67
+},
+{
+"sec": "chorusD",
+"idx": 12,
+"text": "ra",
+"start": 100.3,
+"end": 100.34,
+"score": -3.53
+},
+{
+"sec": "chorusD",
+"idx": 13,
+"text": "ba",
+"start": 100.4,
+"end": 100.46,
+"score": -3.11
+},
+{
+"sec": "chorusD",
+"idx": 14,
+"text": "ba",
+"start": 100.6,
+"end": 100.66,
+"score": -2.15
+},
+{
+"sec": "chorusD",
+"idx": 15,
+"text": "ba",
+"start": 100.8,
+"end": 100.86,
+"score": -1.86
+},
+{
+"sec": "chorusD",
+"idx": 16,
+"text": "bi",
+"start": 101.2,
+"end": 101.26,
+"score": -2.33
+},
+{
+"sec": "chorusD",
+"idx": 17,
+"text": "bo",
+"start": 101.4,
+"end": 101.46,
+"score": -2.65
+},
+{
+"sec": "chorusD",
+"idx": 18,
+"text": "ba",
+"start": 101.8,
+"end": 101.84,
+"score": -1.33
+},
+{
+"sec": "chorusD",
+"idx": 19,
+"text": "ra",
+"start": 101.92,
+"end": 101.96,
+"score": -3.27
+},
+{
+"sec": "chorusD",
+"idx": 20,
+"text": "ba",
+"start": 102.02,
+"end": 102.08,
+"score": -2.9
+},
+{
+"sec": "chorusD",
+"idx": 21,
+"text": "ba",
+"start": 102.22,
+"end": 102.28,
+"score": -1.36
+},
+{
+"sec": "chorusD",
+"idx": 22,
+"text": "ba",
+"start": 102.42,
+"end": 102.48,
+"score": -1.3
+},
+{
+"sec": "chorusD",
+"idx": 23,
+"text": "zet",
+"start": 103.8,
+"end": 103.98,
+"score": -6.44
+},
+{
+"sec": "chorusD",
+"idx": 25,
+"text": "ta",
+"start": 104.02,
+"end": 104.1,
+"score": -2.72
+},
+{
+"sec": "chorusD",
+"idx": 26,
+"text": "i",
+"start": 104.2,
+"end": 104.24,
+"score": 0.0
+},
+{
+"sec": "chorusD",
+"idx": 27,
+"text": "ni",
+"start": 104.24,
+"end": 104.3,
+"score": -1.05
+},
+{
+"sec": "chorusD",
+"idx": 28,
+"text": "sou",
+"start": 104.42,
+"end": 104.66,
+"score": -0.96
+},
+{
+"sec": "chorusD",
+"idx": 30,
+"text": "ni",
+"start": 105.04,
+"end": 105.1,
+"score": -2.05
+},
+{
+"sec": "chorusD",
+"idx": 31,
+"text": "ni",
+"start": 105.16,
+"end": 105.2,
+"score": -1.43
+},
+{
+"sec": "chorusD",
+"idx": 32,
+"text": "nya",
+"start": 105.26,
+"end": 105.34,
+"score": -6.0
+},
+{
+"sec": "chorusD",
+"idx": 33,
+"text": "nya",
+"start": 105.46,
+"end": 105.54,
+"score": -5.37
+},
+{
+"sec": "chorusD",
+"idx": 34,
+"text": "nya",
+"start": 105.66,
+"end": 105.74,
+"score": -6.81
+},
+{
+"sec": "chorusD",
+"idx": 35,
+"text": "bi",
+"start": 106.06,
+"end": 106.14,
+"score": -2.28
+},
+{
+"sec": "chorusD",
+"idx": 36,
+"text": "do",
+"start": 106.26,
+"end": 106.32,
+"score": -1.49
+},
+{
+"sec": "chorusD",
+"idx": 37,
+"text": "ba",
+"start": 106.66,
+"end": 106.72,
+"score": -3.09
+},
+{
+"sec": "chorusD",
+"idx": 38,
+"text": "ra",
+"start": 106.78,
+"end": 106.82,
+"score": -2.21
+},
+{
+"sec": "chorusD",
+"idx": 39,
+"text": "ba",
+"start": 106.88,
+"end": 106.96,
+"score": -5.93
+},
+{
+"sec": "chorusD",
+"idx": 40,
+"text": "ba",
+"start": 107.08,
+"end": 107.14,
+"score": -3.34
+},
+{
+"sec": "chorusD",
+"idx": 41,
+"text": "ba",
+"start": 107.28,
+"end": 107.34,
+"score": -1.49
+},
+{
+"sec": "chorusD",
+"idx": 42,
+"text": "ni",
+"start": 107.68,
+"end": 107.76,
+"score": -1.28
+},
+{
+"sec": "chorusD",
+"idx": 43,
+"text": "no",
+"start": 107.88,
+"end": 107.94,
+"score": -0.81
+},
+{
+"sec": "chorusD",
+"idx": 44,
+"text": "na",
+"start": 108.28,
+"end": 108.34,
+"score": -2.02
+},
+{
+"sec": "chorusD",
+"idx": 45,
+"text": "na",
+"start": 108.4,
+"end": 108.46,
+"score": -3.36
+},
+{
+"sec": "chorusD",
+"idx": 46,
+"text": "na",
+"start": 108.52,
+"end": 108.58,
+"score": -1.8
+},
+{
+"sec": "chorusD",
+"idx": 47,
+"text": "na",
+"start": 108.7,
+"end": 108.78,
+"score": -1.86
+},
+{
+"sec": "chorusD",
+"idx": 48,
+"text": "na",
+"start": 108.9,
+"end": 109.28,
+"score": -4.02
+}
+]

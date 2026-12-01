@@ -1,0 +1,112 @@
+{
+ "pose": "bust_point",
+ "canvas": [
+  1792,
+  2400
+ ],
+ "base_expression": "shout",
+ "base": "base.png",
+ "base_cut": "base_cut.png",
+ "expressions": {
+  "serene": {
+   "patch": "patches/serene.png",
+   "x": 732,
+   "y": 188,
+   "w": 736,
+   "h": 639,
+   "align_shift_px": 0.21,
+   "ok": true
+  },
+  "sing_o": {
+   "patch": "patches/sing_o.png",
+   "x": 732,
+   "y": 196,
+   "w": 736,
+   "h": 632,
+   "align_shift_px": 0.2,
+   "ok": true
+  },
+  "sing_m": {
+   "patch": "patches/sing_m.png",
+   "x": 741,
+   "y": 201,
+   "w": 727,
+   "h": 627,
+   "align_shift_px": 0.19,
+   "ok": true
+  },
+  "pout": {
+   "patch": "patches/pout.png",
+   "x": 762,
+   "y": 211,
+   "w": 705,
+   "h": 617,
+   "align_shift_px": 0.18,
+   "ok": true
+  },
+  "blink": {
+   "patch": "patches/blink.png",
+   "x": 750,
+   "y": 194,
+   "w": 718,
+   "h": 634,
+   "align_shift_px": 0.19,
+   "ok": true
+  }
+ },
+ "anchors": {
+  "head_box": [
+   770,
+   154,
+   1440,
+   760
+  ],
+  "face_center": [
+   1072,
+   600
+  ],
+  "eyes": {
+   "image_left": [
+    972,
+    572
+   ],
+   "image_right": [
+    1174,
+    531
+   ]
+  },
+  "mouth": [
+   1077,
+   676
+  ],
+  "chin": [
+   1101,
+   749
+  ],
+  "fingertip": [
+   45,
+   582
+  ],
+  "shoulder": [
+   800,
+   860
+  ],
+  "shoulder_image_right": [
+   1360,
+   880
+  ]
+ },
+ "bbox": [
+  44,
+  154,
+  1792,
+  2400
+ ],
+ "notes": "Base = master_bust (cand_B_try1 + hair recolour + hand/wrist/cuff/brooch fix), identical to master/master_bust.png. Base expression shout = open happy singing with star eyes. Patches: one nano-banana-2 edit of the base each, face_patch.py --region 740,150,1460,820 --alpha base_cut (alignment shift ~0.2 px); overlay patch RGBA at (x,y) on base_cut. shoulder = pointing-arm shoulder joint (image left), approximate. serene and pout eyes have a round highlight instead of the 4-point star. Blush hatching strokes added by the edit model were removed locally with scripts/poses/dehatch.py (originals in edits/pre_dehatch/).",
+ "patch_region": [
+  740,
+  150,
+  1460,
+  820
+ ]
+}

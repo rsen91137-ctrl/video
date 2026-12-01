@@ -1,0 +1,70 @@
+{
+ "pose": "full_front",
+ "canvas": [
+  1696,
+  2528
+ ],
+ "base_expression": "serene",
+ "base": "base.png",
+ "base_cut": "base_cut.png",
+ "expressions": {
+  "surprised": {
+   "patch": "patches/surprised.png",
+   "x": 679,
+   "y": 128,
+   "w": 570,
+   "h": 500,
+   "align_shift_px": 0.2,
+   "ok": true
+  }
+ },
+ "anchors": {
+  "head_box": [
+   635,
+   50,
+   1235,
+   535
+  ],
+  "face_center": [
+   880,
+   440
+  ],
+  "eyes": {
+   "image_left": [
+    800,
+    400
+   ],
+   "image_right": [
+    960,
+    393
+   ]
+  },
+  "mouth": [
+   893,
+   480
+  ],
+  "chin": [
+   900,
+   527
+  ],
+  "feet_baseline_y": 2495,
+  "center_x": 906,
+  "feet_x_range": [
+   779,
+   1033
+  ]
+ },
+ "bbox": [
+  268,
+  50,
+  1624,
+  2496
+ ],
+ "notes": "Base = ONE nano-banana-2 pose edit of master_full (attempt 1 accepted): full body standing, facing the viewer (very slight 3/4), arms relaxed at the sides, serene face (half-lidded star eyes, small closed smile), whole figure in canvas. center_x = midpoint of the boots; feet_baseline_y = lowest opaque pixel of base_cut. Patch surprised: one nano-banana-2 edit, face_patch.py --region 620,120,1250,620 --alpha base_cut (shift 0.2 px). Blush hatching strokes added by the edit model were removed locally with scripts/poses/dehatch.py (originals in edits/pre_dehatch/).",
+ "patch_region": [
+  620,
+  120,
+  1250,
+  620
+ ]
+}

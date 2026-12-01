@@ -1,0 +1,83 @@
+{
+ "pose": "bust_sing",
+ "canvas": [
+  1792,
+  2400
+ ],
+ "base_expression": "sing_closed",
+ "base": "base.png",
+ "base_cut": "base_cut.png",
+ "expressions": {
+  "closed_m": {
+   "patch": "patches/closed_m.png",
+   "x": 761,
+   "y": 160,
+   "w": 707,
+   "h": 658,
+   "align_shift_px": 0.18,
+   "ok": true
+  },
+  "happy": {
+   "patch": "patches/happy.png",
+   "x": 761,
+   "y": 179,
+   "w": 707,
+   "h": 639,
+   "align_shift_px": 0.16,
+   "ok": true
+  }
+ },
+ "anchors": {
+  "head_box": [
+   783,
+   154,
+   1430,
+   745
+  ],
+  "face_center": [
+   1068,
+   600
+  ],
+  "eyes": {
+   "image_left": [
+    957,
+    567
+   ],
+   "image_right": [
+    1179,
+    539
+   ]
+  },
+  "mouth": [
+   1068,
+   664
+  ],
+  "chin": [
+   1068,
+   740
+  ],
+  "fists": {
+   "image_left": [
+    891,
+    997
+   ],
+   "image_right": [
+    1193,
+    1011
+   ]
+  }
+ },
+ "bbox": [
+  205,
+  154,
+  1792,
+  2400
+ ],
+ "notes": "Base = ONE nano-banana-2 pose edit of master_bust (attempt 1 accepted, no arm reference needed): facing the viewer, both fists at the chest, eyes closed in happy arcs with lashes, mouth open singing (sing_closed). Bust to mid-thigh, cropped at the bottom; figure is centred and the head is slightly smaller than in master_bust. Patches: one nano-banana-2 edit of the base each, face_patch.py --region 740,150,1460,810 --alpha base_cut (shift ~0.2 px). Blush hatching strokes added by the edit model were removed locally with scripts/poses/dehatch.py (originals in edits/pre_dehatch/).",
+ "patch_region": [
+  740,
+  150,
+  1460,
+  810
+ ]
+}
