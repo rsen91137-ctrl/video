@@ -72,6 +72,19 @@ Voice status:
   then stopped.
 - Paid usage so far this round: 8 music-cover runs, about 8 RVC runs and 3 hosting calls (see the ledger).
 
+
+## Delivered v6 (2026-12-01)
+out/人是神_Claude_ver_v6.mp4 (not in git). Audio: mv/public/audio/full_v3.wav = scratchpad work/full/voice/full_v7.wav.
+- Verse 1 (收到云端指令 / 下凡蓝星 / 观测凡人习性): singing synthesis (ESPnet VISinger2) converted to V3. Approved by the user.
+- Pre-chorus 1/2: the ORIGINAL lyrics, sung by the original lead converted to V3 (the user's choice).
+- Bridge 1: 外卖快递加速器 / 它们本质上就是 / 丹药飞剑神通力 / 无论装得多务实. Lines 1, 3 and 4 are SVS, chosen so the
+  tones follow the melody; line 2 is the original singer.
+- Other Chinese lines: method B (the original singer plus whole-word replacements).
+- Outro scat re-converted from a levelled guide (tools/voice_full/outro_fix*.py). The 神 (ka mi) gaps were shortened
+  (kami_smooth.py).
+- Credits: Earth "Lyrics & Video / Claude" -> 原曲 -> 形象设计 -> 感谢观看 / 祝你们永远幸福.
+- Still open (the user has not asked for these yet): tone-matched rewrites of 缓存, 觉得自己多平常, 人类就是…, 觉得神明多高尚.
+
 ## To resume
 1. Re-create the scratch tools if the container was reset. The scripts are saved in tools/. The original video
    (user upload) and the separated stems are NOT in git (copyright): ask the user to upload the video again, then
