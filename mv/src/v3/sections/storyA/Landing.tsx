@@ -97,7 +97,7 @@ export const Landing: React.FC<{ t: number }> = ({ t }) => {
       <Layer style={{ transformOrigin: `${CAM.ox}px ${CAM.oy}px`, transform: `scale(${push})` }}>
         <Layer>
           <Art src={BG} style={{ left: BX, top: BY, width: 2752 * S, height: 1536 * S }} fallback="#6E9C6A" />
-          <Subtitle t={t} text="这开天辟地的行径" at={79.0} until={81.38} />
+          <Subtitle t={t} text="这无法无天的行径" at={79.0} until={81.38} />
           <Subtitle t={t} text="似曾相识" at={81.45} />
           {/* the honour guard stands in front of the subtitle's lower edge only (the painting below still shows them
               behind the glyphs), so the line stays readable */}

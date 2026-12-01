@@ -632,7 +632,7 @@
 "sec": "pre1",
 "start": 26.84,
 "end": 36.18,
-"text": "这无中生有的本领和那呼风唤雨的神情这开天辟地的行径",
+"text": "这独来独往的身影和那目中无人的神情这无法无天的行径",
 "syllables": [
 {
 "text": "这",
@@ -642,32 +642,32 @@
 "vowel": "e"
 },
 {
-"text": "无",
+"text": "独",
 "orig": "独",
 "start": 26.92,
 "end": 26.94,
 "vowel": "u"
 },
 {
-"text": "中",
+"text": "来",
 "orig": "来",
 "start": 27.84,
 "end": 28.02,
-"vowel": "o"
+"vowel": "a"
 },
 {
-"text": "生",
+"text": "独",
 "orig": "独",
 "start": 28.06,
 "end": 28.14,
-"vowel": "n"
+"vowel": "u"
 },
 {
-"text": "有",
+"text": "往",
 "orig": "往",
 "start": 28.28,
 "end": 28.6,
-"vowel": "o"
+"vowel": "a"
 },
 {
 "text": "的",
@@ -677,14 +677,14 @@
 "vowel": "e"
 },
 {
-"text": "本",
+"text": "身",
 "orig": "身",
 "start": 28.82,
 "end": 29.0,
 "vowel": "n"
 },
 {
-"text": "领",
+"text": "影",
 "orig": "影",
 "start": 29.04,
 "end": 29.26,
@@ -705,32 +705,32 @@
 "vowel": "a"
 },
 {
-"text": "呼",
+"text": "目",
 "orig": "目",
 "start": 30.1,
 "end": 30.62,
 "vowel": "u"
 },
 {
-"text": "风",
+"text": "中",
 "orig": "中",
 "start": 31.1,
 "end": 31.26,
-"vowel": "n"
+"vowel": "o"
 },
 {
-"text": "唤",
+"text": "无",
 "orig": "无",
 "start": 31.32,
 "end": 31.4,
-"vowel": "a"
+"vowel": "u"
 },
 {
-"text": "雨",
+"text": "人",
 "orig": "人",
 "start": 31.5,
 "end": 31.66,
-"vowel": "u"
+"vowel": "n"
 },
 {
 "text": "的",
@@ -761,28 +761,28 @@
 "vowel": "e"
 },
 {
-"text": "开",
+"text": "无",
 "orig": "无",
 "start": 33.4,
 "end": 33.52,
-"vowel": "a"
+"vowel": "u"
 },
 {
-"text": "天",
+"text": "法",
 "orig": "法",
 "start": 34.3,
 "end": 34.42,
-"vowel": "i"
+"vowel": "a"
 },
 {
-"text": "辟",
+"text": "无",
 "orig": "无",
 "start": 34.58,
 "end": 34.64,
-"vowel": "i"
+"vowel": "u"
 },
 {
-"text": "地",
+"text": "天",
 "orig": "天",
 "start": 34.92,
 "end": 35.12,
@@ -1807,7 +1807,7 @@
 "sec": "pre2",
 "start": 72.8,
 "end": 84.18,
-"text": "这无中生有的本领和那呼风唤雨的神情这开天辟地的行径似曾相识",
+"text": "这独来独往的身影和那目中无人的神情这无法无天的行径似曾相识",
 "syllables": [
 {
 "text": "这",
@@ -1817,32 +1817,32 @@
 "vowel": "e"
 },
 {
-"text": "无",
+"text": "独",
 "orig": "独",
 "start": 72.98,
 "end": 73.02,
 "vowel": "u"
 },
 {
-"text": "中",
+"text": "来",
 "orig": "来",
 "start": 73.16,
 "end": 73.3,
-"vowel": "o"
+"vowel": "a"
 },
 {
-"text": "生",
+"text": "独",
 "orig": "独",
 "start": 73.36,
 "end": 73.42,
-"vowel": "n"
+"vowel": "u"
 },
 {
-"text": "有",
+"text": "往",
 "orig": "往",
 "start": 73.56,
 "end": 73.84,
-"vowel": "o"
+"vowel": "a"
 },
 {
 "text": "的",
@@ -1852,14 +1852,14 @@
 "vowel": "e"
 },
 {
-"text": "本",
+"text": "身",
 "orig": "身",
 "start": 74.1,
 "end": 74.3,
 "vowel": "n"
 },
 {
-"text": "领",
+"text": "影",
 "orig": "影",
 "start": 74.38,
 "end": 74.6,
@@ -1880,32 +1880,32 @@
 "vowel": "a"
 },
 {
-"text": "呼",
+"text": "目",
 "orig": "目",
 "start": 75.36,
 "end": 75.82,
 "vowel": "u"
 },
 {
-"text": "风",
+"text": "中",
 "orig": "中",
 "start": 76.16,
 "end": 76.42,
-"vowel": "n"
+"vowel": "o"
 },
 {
-"text": "唤",
+"text": "无",
 "orig": "无",
 "start": 76.48,
 "end": 76.52,
-"vowel": "a"
+"vowel": "u"
 },
 {
-"text": "雨",
+"text": "人",
 "orig": "人",
 "start": 76.76,
 "end": 76.9,
-"vowel": "u"
+"vowel": "n"
 },
 {
 "text": "的",
@@ -1936,28 +1936,28 @@
 "vowel": "e"
 },
 {
-"text": "开",
+"text": "无",
 "orig": "无",
 "start": 78.66,
 "end": 78.8,
-"vowel": "a"
+"vowel": "u"
 },
 {
-"text": "天",
+"text": "法",
 "orig": "法",
 "start": 79.58,
 "end": 79.66,
-"vowel": "i"
+"vowel": "a"
 },
 {
-"text": "辟",
+"text": "无",
 "orig": "无",
 "start": 79.86,
 "end": 79.92,
-"vowel": "i"
+"vowel": "u"
 },
 {
-"text": "地",
+"text": "天",
 "orig": "天",
 "start": 80.16,
 "end": 80.34,

@@ -124,8 +124,8 @@ const Table: React.FC = () => (
 );
 
 // ---------------------------------------------------------------- lyric in the room
-const LINE1 = "这无中生有";
-const LINE2 = "的本领";
+const LINE1 = "这独来独往";
+const LINE2 = "的身影";
 const Lyric: React.FC<{ t: number }> = ({ t }) => {
   if (t >= 75.5) return null;
   // stepped fade during the glitch-out (75.1-75.5)

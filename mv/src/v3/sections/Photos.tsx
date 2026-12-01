@@ -48,9 +48,9 @@ export const Photos: React.FC = () => {
           <Vignette3 t={t} riseAt={cue(33.4)} />
         </Snapshot>
       </AbsoluteFill>
-      <PhotoLyric t={t} text="这无中生有的本领" inAt={27.03} outAt={29.72} />
-      <PhotoLyric t={t} text="和那呼风唤雨的神情" inAt={29.9} outAt={32.58} />
-      <PhotoLyric t={t} text="这开天辟地的行径" inAt={33.18} outAt={36.2} />
+      <PhotoLyric t={t} text="这独来独往的身影" inAt={27.03} outAt={29.72} />
+      <PhotoLyric t={t} text="和那目中无人的神情" inAt={29.9} outAt={32.58} />
+      <PhotoLyric t={t} text="这无法无天的行径" inAt={33.18} outAt={36.2} />
       <RedString t={t} />
     </AbsoluteFill>
   );
