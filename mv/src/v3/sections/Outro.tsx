@@ -1,6 +1,6 @@
 // Outro (song 109.50-134.10), rebuilt from the original's ending (storyboard gap_98-134):
 // wave-warp reveal of the war room -> 'Singer' / "Claude" typed and backspaced -> green scanner lasers ->
-// vintage film transition -> painterly Earth with the typed credit "Lyrics & Video" / "Claude" -> backspace,
+// vintage film transition -> painterly Earth with the typed title 人是神 -> backspace,
 // fade, 0.5 s black -> hard-cut black credit cards -> 感谢观看 / 祝你们永远幸福.
 // Motion runs on the 24 fps anim clock (t); the one-display-frame events (film frames, typed characters,
 // lasers, card cuts) are keyed to the display frame (ts), because several of them last a single 30 fps frame
@@ -107,40 +107,18 @@ const RoomText: React.FC<{ ts: number }> = ({ ts }) => {
 };
 
 // ---------------------------------------------------------------- Earth credit
-const CREDIT: [number, string][] = [
-  [116.5, "Lyr"], [116.567, "Lyrics"], [116.633, "Lyrics &"], [116.7, "Lyrics & Vi"], [116.767, "Lyrics & Vide"], [116.833, "Lyrics & Video"],
-  [122.967, "Lyrics & Vide"], [123.0, "Lyrics & Vid"], [123.033, "Lyrics & Vi"], [123.067, "Lyrics &"], [123.167, "Lyrics"],
-  [123.233, "Lyr"], [123.3, "Ly"], [123.333, "L"], [123.367, ""],
-];
-const CREDIT_US: [number, number][] = [
-  [116.5, 116.867],
-  [123.0, 123.267],
-  [123.3, 123.367],
-];
+// The Earth credit shows only the title (the user asked for no "Lyrics & Video" / AI credit here).
 const NAME: [number, string][] = [
-  [117.1, "Cl"], [117.167, "Clau"], [117.233, "Claude"], [123.233, "Cla"], [123.3, "Cl"], [123.333, "C"], [123.4, ""],
+  [117.1, "人"], [117.167, "人是"], [117.233, "人是神"], [123.233, "人是"], [123.3, "人"], [123.367, ""],
 ];
 
 const EarthCredit: React.FC<{ ts: number }> = ({ ts }) => {
-  const line = pick(ts, CREDIT, "");
   const name = pick(ts, NAME, "");
   const fresh = within(ts, 117.233, 117.267);
   return (
     <div style={full}>
-      {line ? (
-        <SmallLine
-          text={line}
-          full="Lyrics & Video"
-          cx={960}
-          baseline={430}
-          size={86}
-          color="#E3EBF3"
-          underscore={CREDIT_US.some(([a, b]) => within(ts, a, b))}
-        />
-      ) : null}
-      {within(ts, 116.9, 117.0) ? <BlockCursor x={330} y={668} w={110} h={40} /> : null}
       {name ? (
-        <BlockName text={name} full="Claude" cx={960} top={415} size={320} fresh={fresh} cursor={within(ts, 123.067, 123.2) || within(ts, 123.333, 123.4)} />
+        <BlockName text={name} full="人是神" cx={960} top={380} size={320} fresh={fresh} cursor={within(ts, 123.067, 123.2) || within(ts, 123.333, 123.4)} />
       ) : null}
     </div>
   );
