@@ -67,10 +67,14 @@ const coinsAt = (times: number[], kind: Coin["kind"] = "coin"): Coin[] =>
 const row = (a: number, n: number, dt: number) => Array.from({ length: n }, (_, i) => a + i * dt);
 const arc = (j: Jump, n: number) => Array.from({ length: n }, (_, i) => j.at + (j.dur * (i + 0.5)) / n);
 
+/** the shield pickup and how long its bubble lasts (it pops just before the hit) */
+export const SHIELD_T = 53.56;
+export const SHIELD_END = 54.42;
+
 export const COINS: Coin[] = [
   ...coinsAt(row(52.2, 6, 0.1)),
   ...coinsAt(arc(JUMPS[0], 5)),
-  ...coinsAt([53.56], "shield"),
+  ...coinsAt([SHIELD_T], "shield"),
   ...coinsAt(row(53.66, 3, 0.09)),
   ...coinsAt(arc(JUMPS[1], 5)),
   ...coinsAt(row(54.48, 2, 0.08)),
@@ -116,9 +120,6 @@ export const TREES = [150, 352, 548, 760, 948, 1150, 1352, 1560, 1745].map((x) =
   for (const s of SHOPS) if (Math.abs(x - s) < 66) return x < s ? s - 70 : s + 70;
   return x;
 });
-/** the shield bubble lasts until just before the hit */
-export const SHIELD_T = 53.56;
-export const SHIELD_END = 54.42;
 export const LAMPS = [70, 250, 452, 655, 858, 1052, 1250, 1455, 1655];
 /** a parked white car on the road, passing at the end (as in the original) */
 export const CARS = [Math.round(camX(59.0) + 165)];

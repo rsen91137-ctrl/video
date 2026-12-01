@@ -27,8 +27,8 @@ const panX = (t: number) => {
 
 /** the bedroom leaves to the left, accelerating (the original's phone x, 23.3-23.9, then off frame by 24.2) */
 const EXIT_X: ReadonlyArray<readonly [number, number]> = [
-  [23.3, 0], [23.4, -30], [23.5, -73], [23.6, -142], [23.7, -205], [23.8, -384], [23.9, -591], [24.0, -900],
-  [24.1, -1300], [24.2, -1750],
+  [23.3, 0], [23.4, -30], [23.5, -73], [23.6, -142], [23.7, -205], [23.8, -384], [23.9, -600], [24.0, -960],
+  [24.1, -1500], [24.2, -2100],
 ];
 const exitX = (t: number) => table(t, EXIT_X);
 
@@ -43,7 +43,7 @@ const treeCam = (t: number) => {
     return { x: -52 * q, y: 22 * q, r: 0, s: 1 };
   }
   const q = easeInOutQuad(ramp(t, 25.8, 26.5));
-  return { x: -52 - 473 * q, y: 22 - 162 * q, r: 2.4 * q, s: 1 };
+  return { x: -52 - 418 * q, y: 22 - 162 * q, r: 2.4 * q, s: 1 };
 };
 
 const BG_T = [22.96, 23.0, 23.1, 23.2, 23.3, 23.4];
@@ -56,7 +56,7 @@ export const Verse2: React.FC = () => {
 
   const roomX = panX(t) + exitX(t);
   const roomS = 1 - 0.03 * ramp(t, 23.3, 24.1);
-  const roomO = ramp(t, 24.04, 24.2, 1, 0);
+  const roomO = ramp(t, 24.0, 24.15, 1, 0);
 
   const treeO = ramp(t, 23.6, 24.0);
   const cam = treeCam(t);

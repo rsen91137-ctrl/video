@@ -1,0 +1,299 @@
+{
+ "label": "gap:0-27",
+ "phase": "Gap analysis",
+ "result": {
+  "shots": [
+   {
+    "time_range": "0.00–0.40  (intro breath)",
+    "original_elements": "Plain flat orange #EA9A20, completely empty for 12 frames. Pixel std is about 0.2 (one solid fill, no texture). Only the uploader watermark sits top-right. This silent beat comes before the 'hi' syllable (0.28) and the first glyph drop at 0.40.",
+    "ours": "The orange is duller and browner (#E0903A). A permanent <Decor/> layer (Chorus.tsx) stays for the whole chorus: a giant drifting outline 'CLAUDE' across the top, an outline '神' lower-right, two thin white circles and a wavy white line. The '✳ 人是神 · Claude ver.' watermark is also on screen.",
+    "missing_or_wrong": [
+     "Background hue is off: #E0903A instead of #EA9A20 (less saturated, browner).",
+     "The outline CLAUDE/神 text, circles and wave do not exist in the original. They put thin-line clutter on every chorus frame and compete with the giant type.",
+     "The empty breath before the first drop is lost: ours is busy from frame 0."
+    ],
+    "fix_recommendation": "Set C.orange = '#EA9A20'. Delete <Decor/> from Chorus so the background is one flat colour. Outline ghost words should only appear tied to each scat word (see 2.57–5.70). Keep only the small watermark. Keep the frame empty until 0.40.",
+    "severity": "med",
+    "style_differences": "The original background is one flat colour. Ours adds 2 px white line art at 15–35% opacity plus a slow drift."
+   },
+   {
+    "time_range": "0.40–1.07  (人は drop-in + girl pops up)",
+    "original_elements": "Glyphs drop in one at a time, synced to syllables (hi 0.28 / to 0.48 / wa 0.72). '人' drops from above at 0.40 and lands by 0.47; 'は' drops in at 0.60 and lands about 0.73 (ease-out). The font is Dela Gothic One (glyphs match exactly), flat white #F4F3FC, with NO shadow. The glyphs are huge: 人 is about 640×520 px against the left edge; は is about 510×470 px, partly cropped at the top and partly behind the girl. The girl rises from the bottom edge from 0.60 to 0.77 (about 5 frames, ease-out, slight drift to the right). At 0.767 her arm snaps out to point at the text: a hard pose swap with a small settle, no tween. Her expression is a closed ':3' smile with star eyes and blush. A solid charcoal (#242428) silhouette copy of the girl sits behind her, offset about (−50…−60 px, +15 px). It is layered above the text (the black hand silhouette overlaps は) and below the girl.",
+    "ours": "The girl slides up at 0.467 (about 4 frames early), already pointing and shouting with her mouth wide open. '人は' appears as one block at 0.45 with a 1.5→1 scale slam and a 3-frame fade, so it shows as semi-transparent beige for 2 frames. It is about 540×220 px (about 0.45× the original) with a 16-step grey stepped extrusion. Nothing touches the frame edges. The only motion is a 5 px sine bob.",
+    "missing_or_wrong": [
+     "Per-glyph drop-in from the top edge (人 at 0.40, は at 0.60) is missing; ours fades/scales the whole word at once.",
+     "Text is too small (about 0.45×) and never cropped by the frame. In the original the type fills about half the frame and bleeds off the edges.",
+     "Original 人は has no shadow; ours adds a grey extrusion.",
+     "Wrong expression: it should be a closed-mouth smile until 猫/神 lands. Ours shouts from frame 1.",
+     "Arm-out pose snap on the beat is missing (ours enters already pointing).",
+     "The charcoal offset silhouette behind the character is missing; this is a signature graphic element of the original.",
+     "Entrance is 4 frames early, and the text fade passes through a washed-out beige."
+    ],
+    "fix_recommendation": "BigText per glyph: translateY −600→0 over 4 frames (easeOutBack 1.4) at 0.40 and 0.60; fontSize about 560–600; 人 at x≈−20, y≈420; は at x≈650, y≈380; shadow 'none'; opacity 1 from the first frame. Build the character as layers (torso, arm-down, arm-point, head, mouth set, eyes). Rise at 0.60 over 5 frames (easeOutCubic), swap to the pointing arm at 0.767 with a 2-frame overshoot, closed-smile mouth. Add a silhouette layer: the same sprite with CSS filter brightness(0) tinted #242428 at translate(−55px, 15px), z-ordered between the text and the character.",
+    "severity": "high",
+    "style_differences": "Original type is flat and has no shadow on this line. Ours uses a heavy bevelled extrusion and an opacity fade, which looks soft and dated next to the original's instant hard cut-in."
+   },
+   {
+    "time_range": "1.07–2.57  (猫 slam / DALA DA DA)",
+    "original_elements": "At 1.067 the 人は block slides down and out. 猫 slams in at 1.10 ('ko' 1.12) in Dela Gothic, about 950×670 px (about 70% of frame height), cropped by the left and top edges. Its shadow is one flat grey copy (#8F8F96) offset about (−75, +40) px: a separate grey layer, not a bevel. The girl's mouth opens to a shout, and thin white zig-zag 'shock' strokes flicker beside her head and hand from 1.10 to 1.40. At about 1.5 a tall charcoal tag (about 150×330 px at 1080p, condensed light white sans) reading 'DALA DA DA' slides in at the top-right of 猫, overlaps it, and types out (da 1.52 / 1.64 / 1.74 / 2.14). She keeps pointing and hops on every beat: up 16–20 px in about 2 frames, eased fall over about 6 frames, 0.4 s period = 150 BPM. Her mouth shape changes per syllable. The animation cadence is 24 fps (every 5th frame of the 30 fps file is a duplicate).",
+    "ours": "神 fades/slams in at 0.95 (Dela Gothic, about 430 px tall, about 0.6× the original) and is semi-transparent for its first 3 frames. 人は just disappears, leaving one empty frame at 0.967. The DALA tag appears at 1.30–2.15, which is fine. The girl is the same sprite with her mouth open the whole time: no shock lines and no hop on the beat. A global camera punch (whole frame scaled 1.035) is applied on the beat.",
+    "missing_or_wrong": [
+     "The old text has no exit motion (slide down); ours blinks out and leaves an empty frame.",
+     "神 is too small and not cropped by the frame. Its 16-step extrusion should be a single flat offset copy (about 8% of the font size).",
+     "Shock zig-zag lines are missing.",
+     "No lip-sync: there should be 3–4 mouth shapes switched per syllable.",
+     "No hop on the beat (0.4 s period). Ours uses an unsynced sine bob, plus a whole-frame punch-in the original doesn't use.",
+     "Ours renders at 30 fps smooth; the original's 24 fps 'animated' feel is missing."
+    ],
+    "fix_recommendation": "Start 神 at 1.10: fontSize about 820, x≈−60, y≈−60 (bleeding off the top), opacity 1 immediately, scale 1.25→1 over 3 frames, shadow = one copy rgba(143,143,150) at (−75px, 40px). At 1.067 translate the old text +300 px and remove it within 3 frames. Add 3–4 white 4 px SVG zig-zags around the head that redraw every 2 frames from 1.10 to 1.40. Hop on the beat: y = −18·(snap up over 2 frames, easeOutQuad back over 6) on each beat at 150 BPM, anchored at 0.28 s. Drive the mouth layer from orig_syllables_fixed.json. Quantise the character layer to 24 fps (frame → Math.floor(frame·24/30)). Remove the global 'cam' punch-in.",
+    "severity": "high",
+    "style_differences": "Original shadow is a hard flat duplicate that reads as paper cut-out. Ours is a stepped 3D bevel, which looks like a 2000s WordArt extrusion."
+   },
+   {
+    "time_range": "2.57–4.07  (PIKO glyph shot + BALA tag)",
+    "original_elements": "The scat word is NOT a tidy word. It is 2–3 giant Latin glyph fragments: 'P', a ':'-like pair of diagonal cut notches, and 'O', about 600 px tall, in a geometric heavy sans (perfectly round O; Montserrat/Poppins Black-like, not Dela's Latin). The letters are cut by diagonal gaps, carry a flat grey offset shadow down-left (about −30, +30 px), and have a small black glitch bar. A large thin white OUTLINE ghost word ('BIB…') sits behind at the top. The glyphs bleed off the frame and run under the girl's arm and her black silhouette. A charcoal 'BALA BA BA BA' tag types in at bottom-left from 3.0 to 3.75 (ba 3.14–3.74). At 4.0 the letters rearrange (P drops to lower-left, O jumps up): motion per glyph. Her mouth opens on syllables and closes to a smile at 4.0.",
+    "ours": "The literal word 'PIKO' in Dela Gothic One's Latin (slab-serif-like), about 260 px tall, laid out horizontally on the left. Three horizontal slice strips jitter every 3 frames and leave visible 1 px hairline seams (GlitchWord inset clipPaths). An outline 'PIKO' ghost is offset behind it. The tag is fine. The word starts at 2.20, about 0.37 s before 'pi' (2.52) and the original cut (2.57).",
+    "missing_or_wrong": [
+     "Wrong Latin face: slab-like Dela Latin vs a geometric heavy sans.",
+     "Wrong scale (about 0.45×) and wrong composition (tidy centred word vs cropped giant fragments).",
+     "The diagonal-cut slicing look is missing. Ours uses horizontal strip jitter with hairline seams, which read as a rendering bug.",
+     "Per-glyph rearrangement motion at 4.0 is missing.",
+     "No mouth flaps.",
+     "Starts about 0.35 s early."
+    ],
+    "fix_recommendation": "Write a GlyphFragments component: each glyph is its own div (Montserrat 900 or Poppins 900 from Google Fonts, 600–750 px) with its own x/y/rotate keyframes and a polygon clipPath that cuts 2–3 diagonal 30–40 px gaps. Shadow = one flat copy #8F8F96 at (−28, +28) px. Outline ghost word: 3 px white stroke at 55% opacity across the top, slow drift. If strips must stay, overlap them by 2 px so no seams show. Start at 2.55.",
+    "severity": "high",
+    "style_differences": "Original Latin is a clean geometric sans; ours is a heavy slab. The original treats the letters as graphic shapes, while ours reads like a caption."
+   },
+   {
+    "time_range": "4.07–5.70  (BIBO glyph shot, cursor easter egg)",
+    "original_elements": "New fragments at three different scales: 'Δ' (an outlined-triangle A, about 330 px), 'I' (about 450 px) and a giant 'O' (about 750 px). They move like a slow dolly from 4.1 to 5.6 (O grows and drifts up-right, Δ sinks). The outline ghost 'BIB…' stays in the background. The 'BALA BA BA BA' tag types in again (ba 4.76–5.36). The girl swaps to an angry-cute shout with a single fang. At about 5.6 a tiny white mouse-cursor arrow appears beside the O. She stays on screen continuously.",
+    "ours": "A static literal 'BIBO' (starts at 3.90). At 5.35 the chorus layer cuts: from about 5.36 to 5.45 the frame is EMPTY orange (the character is gone). Then the wide shot pops in through an opacity ramp.",
+    "missing_or_wrong": [
+     "No per-letter scale or drift.",
+     "No fang-shout expression swap.",
+     "Cursor easter egg is missing.",
+     "Dead empty frames at about 5.36–5.45 break continuity; in the original the girl never leaves before 6.0."
+    ],
+    "fix_recommendation": "Keep the pointing bust mounted until 6.2 (overlap the Sequences, no gap). Per glyph: scale 1→1.15 plus translate over the hold. Add a 'fang' mouth/expression variant. Add a 40 px white cursor SVG at 5.6 for 0.2 s. Start BIBO at 4.10.",
+    "severity": "high",
+    "style_differences": "Original is a continuous camera move; ours is a hard cut through an empty frame."
+   },
+   {
+    "time_range": "5.70–6.00  (in-shot morph: humans appear)",
+    "original_elements": "In-shot morph with no cut. The letters break up and fade at 5.7. Two primitive 'humans' fade and scale in at bottom-left: flat silhouettes with a round head, two dot eyes, two antennae and a ghost-like body with stub arms, in semi-transparent tan/khaki. The bust is still pointing at them, and her mouth changes to a closed smile from 5.8 to 5.9.",
+    "ours": "No equivalent: ours is already in a separate wide shot.",
+    "missing_or_wrong": [
+     "The 'she points at the humans' gag is lost, along with the morph continuity."
+    ],
+    "fix_recommendation": "Dissolve the glyphs (opacity plus scale 1→0.9 over 4 frames). Fade/scale in the figure layer (0.6→1, about 60% opacity, warm tint) while the bust stays and its mouth switches to a smile.",
+    "severity": "med",
+    "style_differences": "—"
+   },
+   {
+    "time_range": "6.00–6.75  (zoom-out wide shot: bubble with alien glyphs)",
+    "original_elements": "Zoom-out reveal. The bust slides down out of frame at bottom-right (6.0–6.2) while the wide shot scales from about 1.15 to 1. The figures turn light bluish-grey #B9BCC7 with a flat darker offset shadow on their left side (paper cut-out look, no outlines). The speech bubble ramps from translucent cream (#F0CE92 over the bg) to opaque white, with its tail pointing right at the girl. One glyph appears per beat in dark grey: Δ (6.25), a dot cluster (6.5), a spiral (6.75). The full-body chibi (about 3.4 heads tall, whale tail, hands at her sides, open-mouth surprise, star eyes, soft darker-orange offset shadow) stands right of centre.",
+    "ours": "Hard cut at 5.4 to grey 'mochi' angels with halos and wings: thick black outlines plus a visible light sticker fringe from background removal. The bubble is opaque cream from the start, with ✳ at 5.7 and '∴ ◎' together at 6.1. The full-body Claude has less chibi proportions, holds a book, smiles, and does not move. The CLAUDE/circle decor is still behind.",
+    "missing_or_wrong": [
+     "No bust exit and no zoom-out reveal.",
+     "Bubble opacity ramp is missing; glyphs are not revealed one per beat.",
+     "The figures are in a different art style (black-outlined sticker with white fringe) from the flat, outline-free cut-out language.",
+     "The chibi is less deformed than the original (about 3.4 heads) and has no idle motion; the expression (calm smile vs surprised) loses the beat."
+    ],
+    "fix_recommendation": "Bust: translateY 0→+700 over 6 frames (easeInCubic) at 6.0. Wrap the wide shot in a container scaled 1.15→1 over 8 frames. Redraw the figures as flat SVG (#B9BCC7 fill, #8E93A3 offset shadow on the left, dot eyes; add tiny flat halos if 'angels' is kept), not raster stickers. Bubble opacity 0.5→1 from 6.0 to 6.4. Glyphs at 6.25 (✳ Claude spark), 6.5 (∴) and 6.75 (◎). Use a flat-style full-body chibi with a surprised face and a beat bounce.",
+    "severity": "high",
+    "style_differences": "Original props have no outlines and use offset shadows. Ours mixes a black-outlined sticker style, a glossy anime girl and line-art decor."
+   },
+   {
+    "time_range": "6.75–7.40  (絶対に + singing bust rises)",
+    "original_elements": "'絶対に' builds one character per syllable (絶 6.75, 対 7.0, に 7.2) in white Dela Gothic, about 230 px, in the middle of the frame over the wide shot. The singing bust (eyes closed, mouth open, BOTH fists clenched at her chest) rises from the bottom-left from 7.0 to 7.33. The wide shot behind is dimmed (about 40% brown) and fades as the foreground takes over; the bubble turns amber and translucent.",
+    "ours": "6.75–6.85 is a dead frame: empty orange with only a sliver of hair at the left edge. Then the singing bust slides in from the LEFT at 6.85 (a sprite with one fist raised). '絶対に' appears all at once on the right at 190 px. The wide shot is removed instead of dimmed.",
+    "missing_or_wrong": [
+     "Per-character build is missing.",
+     "Previous-scene dim and overlap layering is missing.",
+     "She should enter from the bottom, not the side.",
+     "Two-fist pose is missing (ours has one raised fist).",
+     "Dead frame at 6.75–6.85."
+    ],
+    "fix_recommendation": "Keep WideAngels mounted until 7.4 with a dim overlay rgba(60,30,0,0.4) ramped 7.0–7.3, then fade it out. Bust: translateY 600→0 over 8 frames (easeOutCubic) starting at 7.0. Three BigTexts at 6.75 / 7.0 / 7.2 (about 230 px, centred near x 960, y 420). Use a two-fists singing sprite.",
+    "severity": "high",
+    "style_differences": "—"
+   },
+   {
+    "time_range": "7.40–9.00  (そう + black bar + NYA tag)",
+    "original_elements": "'そう' ('sou' 7.34) is giant, about 1030×410 px, white Dela Gothic with NO grey shadow, over a solid charcoal rectangle (#35343B, about 640×120 px) behind its lower half. Thin white line-art doodles (rounded-rectangle and ribbon outlines, about 3 px) sit behind the girl at lower-left. A vertical charcoal tag 'NYA NYA NYA' types in above-left of そう from 7.96 to 8.58. The girl sings with eyes closed and both fists up; a solid charcoal silhouette is offset about 80 px to her left. Her head bob is locked to the beat (dips about 28 px and snaps back every 0.4 s) and her mouth opens on each syllable. The text block drifts slowly to the right.",
+    "ours": "'そう' at 380 px (about 750×300 px) with a grey stepped extrusion. No black bar and no doodles. A vertical tag 'HALLELUJAH' runs 7.55–8.65 (a fine lyric adaptation). The sprite is static with an unsynced sine bob (period about 0.84 s, about 16 px) and its mouth is always open. At 8.65 it already switches to 'BIDO', about 0.33 s before 'bi' (8.98).",
+    "missing_or_wrong": [
+     "Charcoal block behind そう is missing.",
+     "White line-art doodles are missing.",
+     "Character silhouette shadow is missing.",
+     "No head bob on the beat and no lip-sync.",
+     "Type is about 0.73× size and carries an extrusion it shouldn't have.",
+     "Switches to the next word about 0.3 s early."
+    ],
+    "fix_recommendation": "そう: fontSize about 520, x≈820, y≈230, shadow none. Add a charcoal div #35343B (640×120) under the lower half. Add 2–3 white 3 px rounded-rect/ribbon SVG doodles behind the bust. Tag at 7.96. Beat bob: snap −28 px, then ease down over 0.27 s on each beat. Key the mouth to syllables. Start BIDO at 8.98.",
+    "severity": "high",
+    "style_differences": "The original layers graphic blocks (white type over a black block, line doodles). Ours is a single extruded word on an empty background."
+   },
+   {
+    "time_range": "9.00–10.57  (BIDO glyph shot + BALA tag)",
+    "original_elements": "Glyph fragments: 'O' plus a mirrored/cut 'ꟼ', giant, with grey offset shadows, and large outline ghosts ('8'/'B' shapes) behind. The 'BALA BA BA BA' tag types in from 9.5 to 10.25 (ba 9.58–10.18). The girl keeps her singing bob.",
+    "ours": "The literal 'BIDO' runs 8.65–10.15, with the BALA tag from 9.20 (about 0.4 s early).",
+    "missing_or_wrong": [
+     "Literal tidy word instead of abstract fragments.",
+     "Timing about 0.35–0.4 s early."
+    ],
+    "fix_recommendation": "Reuse GlyphFragments (shot 4). BIDO at 8.98; tag at 9.55.",
+    "severity": "med",
+    "style_differences": "—"
+   },
+   {
+    "time_range": "10.57–12.17  (NINO glyph shot + NALA tag + exit)",
+    "original_elements": "Fragments 'X' and a cut 'M' (huge, shadowed) plus an outline 'O' ghost. The 'NALA NA NA NA' tag types in from 11.0 to 11.75 (na 11.20–11.82). From 12.0 to 12.1 the glyphs zoom and slide out (X up-left, M scales).",
+    "ours": "'NINO' at 10.15 (about 0.42 s early) and NALA at 10.85 (about 0.35 s early). At 11.9 a new invented shot starts.",
+    "missing_or_wrong": [
+     "Fragment style is missing.",
+     "Glyph exit animation is missing.",
+     "Timing is early."
+    ],
+    "fix_recommendation": "NINO at 10.58, tag at 11.15, exit tween 12.0–12.15 (translate plus scale).",
+    "severity": "med",
+    "style_differences": "—"
+   },
+   {
+    "time_range": "12.17–13.00  (happy beat, orange→purple, girl sinks out)",
+    "original_elements": "The text is gone. The same singing bust swaps to a happy face (star eyes open, big open smile) and keeps the fists pose. Only the BACKGROUND crossfades from orange to purple #6C3C97 over about 10 frames (12.23–12.6); the girl stays fully saturated. She then sinks out of frame downward (12.63–12.9, ease-in). 12.9–13.0 is empty purple.",
+    "ours": "An invented outro: a brown overlay with a small chibi holding a phone (11.9), then a big surprised sprite with phone and sparkle, then a purple CIRCLE WIPE from the bottom (12.03–12.33). The phone rises at 12.5, about 0.5 s early.",
+    "missing_or_wrong": [
+     "Happy-face beat is missing.",
+     "Background-only colour crossfade is replaced by a circle wipe and a dark overlay.",
+     "Sink-out exit is missing.",
+     "Ours adds a shot and props that aren't in the original.",
+     "Phone timing is early."
+    ],
+    "fix_recommendation": "Remove <Outro>. Swap the expression to 'happy' at 12.17. Interpolate the bg layer colour #EA9A20→#6C3C97 over 12.23–12.6 (interpolateColors) without overlaying the character. Bust translateY 0→+900 over 12.63–12.9 (easeInCubic). Start the phone at 13.0.",
+    "severity": "high",
+    "style_differences": "Original transitions are colour morphs that keep the character intact. Ours uses a geometric wipe that covers everything."
+   },
+   {
+    "time_range": "13.00–14.90  (phone rises, 叮咚 fly-in, notification 1, echo pairs)",
+    "original_elements": "The phone is about 670 px wide (x≈620–1290): cream #FBE8E1 frame with side buttons on BOTH sides, an inner grey bezel line, a flat mint #B4E1E0 screen and a dynamic island. The date is the gag 'Sun Feb 30'; '07:01' is a wide rounded bold sans; '通知中心' sits above the cards. It rises from bottom centre (13.0–13.5) to a rest top at about y=310. Giant white '叮咚' (each glyph about 500 px, a wide heavy gothic; Noto Sans SC Black is the closest bundled match) flies in from the top-left corner with a perspective tilt and outline-only echo trails (thin white copies stepping down-left): 咚 at 13.5 and 叮 at 13.8 (sung 13.64 / 13.86). It settles cropped by the top and left edges. Notification 1 ('总部 叮咚', green #A5ED8B app icon) blurs in from 14.0 to 14.2. Deep-purple #551A7C echo '叮/咚' pairs pop in symmetrically on both sides of the phone (left about (370, 240)/(370, 700), right about (1365, 240)/(1365, 700)) from 14.5 to 15.0.",
+    "ours": "The phone is 460 px wide and lower (top y=430), with no side buttons, a gradient screen, and Oswald condensed 'Mon Nov 30' and '07:01'; it rises at 12.5. '叮'/'咚' are ZCOOL QingKe HuangYou (condensed, tall, rounded) at 300 px, upright, with a 16-step grey extrusion, popping in place at 13.3 / 13.7. Faint giant outline '叮咚' and '云端' sit in the lower background. The first notification is already up at 13.45. Single small echo glyphs appear at arbitrary spots at 13.9 / 14.1.",
+    "missing_or_wrong": [
+     "Fly-in path, 3D tilt and outline echo trails are missing.",
+     "叮咚 is 0.6× size in the wrong font (condensed vs wide heavy).",
+     "Phone proportions, side buttons and the flat screen are off.",
+     "Lock-screen typography is wrong (condensed vs rounded wide).",
+     "The impossible-date gag is dropped.",
+     "Echoes should be symmetric pairs, not singles.",
+     "The notification blur-in arrives early.",
+     "Background outline words are not in the original."
+    ],
+    "fix_recommendation": "Phone: 680×1000 px at x=620, rest top 310; add side-button nubs; flat #B4E1E0 screen; lock screen in Nunito 800 or 'M PLUS Rounded 1c' 800; keep a joke date (e.g. 'Feb 30', or 'Nov 31' for a Claude-era joke). 叮咚: NotoSansSC weight 900, 480–520 px, rotate −10° plus a slight skew, fly from (−400, −500) over 6 frames, with 4–5 stroke-only copies (2 px, rgba(255,255,255,0.5)) trailing down-left. Echo pairs in #551A7C at the four positions at 14.5 / 14.75, fading by 15.5. Remove the OutlineDecor 叮咚/云端. Notification 1 at 14.0 with a 4-frame blur→sharp.",
+    "severity": "high",
+    "style_differences": "Original type is chunky and wide, shown in perspective. Ours is condensed and upright with a bevel, like a static poster."
+   },
+   {
+    "time_range": "14.90–17.25  (命令 / 收到总部 vertical lyrics, notification 2)",
+    "original_elements": "Vertical lavender text (#DCCEEA, a heavy font): a large column '收到总部' plus a smaller, offset column '命令' beside the phone (x≈1480–1740). It fades in one character per syllable from 15.02 to 16.08. Notification 2 ('收到总部命令') stacks on top at about 15.2. The echo pairs fade by 15.5. The big 叮咚 fades out at about 17.0.",
+    "ours": "Vertical white '收到云端' at the far-right edge (x≈1710–1790) plus a '指令' column, in ZCOOL QingKe HuangYou, starting at 14.0. That is about 1.0 s EARLY against 收 at 15.02, at 9 frames per character. Notification 2 lands at 14.6 (about 0.6 s early). 叮/咚 vanish at 16.2 without a fade.",
+    "missing_or_wrong": [
+     "SYNC: the whole line is about 1 s ahead of the sung syllables.",
+     "Colour should be lavender, not white.",
+     "Font is condensed instead of heavy.",
+     "Position is too far right; it should sit close to the phone.",
+     "No fade on 叮咚."
+    ],
+    "fix_recommendation": "VLyric with explicit per-character times from orig_syllables_fixed.json: 收 15.02, 到 15.26, 云 15.46, 端 15.66, 指 15.84, 令 16.08. Colour #DCCEEA, x≈1740, NotoSansSC 900. Notification 2 at 15.2. 叮咚 fade 16.9–17.1.",
+    "severity": "high",
+    "style_differences": "—"
+   },
+   {
+    "time_range": "17.25–18.40  (前往蓝星 behind the phone, notification 3)",
+    "original_elements": "'前往蓝星' (sung 17.24–17.88) appears at 17.25 as one line across the top with wide letter spacing (about 1 em gaps), heavy white type. It sits BEHIND the phone: the phone covers the bottom of the glyphs (depth layering). Older texts fade out. Notification 3 ('前往蓝星') slides in at the top of the stack at about 17.4 and pushes the older cards down.",
+    "ours": "'下凡蓝星' reveals one character at a time from 16.3 (about 0.95 s EARLY), centred at the top, in ZCOOL QingKe. The phone does not overlap it. Notification 3 lands at 16.4.",
+    "missing_or_wrong": [
+     "SYNC about 1 s early.",
+     "Depth overlap (text under the phone) is missing.",
+     "Wide letter spacing is missing.",
+     "Font is wrong."
+    ],
+    "fix_recommendation": "Start at 17.24, revealing per syllable (17.24 / 17.50 / 17.68 / 17.88) or fading the whole line in as the original does. z-index the text under the phone, letterSpacing about 0.6 em, placed so the phone top hides about 25% of the glyph height. Notification 3 at 17.4.",
+    "severity": "high",
+    "style_differences": "—"
+   },
+   {
+    "time_range": "18.40–19.90  (调查人类习性, big hand grabs and yanks the phone)",
+    "original_elements": "'调查人类习性' (sung 18.30–19.30) fades in at about 18.4 behind the phone. Notification 4 pushes in with motion blur (18.25–18.4). At 19.2 a LARGE flat cream hand (about 45% of frame height, four fingers plus thumb, soft tone shading, no outline) slides in from the left along the bottom. It grabs the phone with the thumb over the screen (19.4–19.5); the text fades (19.6); then the hand yanks the phone down-left out of frame with a tilt and directional motion blur (19.7–19.9).",
+    "ours": "'观测凡人习性' reveals one character at a time from 18.05 to 19.05 (slightly early; its last character lands before 性 at 19.30). The hand is a small paddle-shaped SVG (760×380) with a visible beige stroke at mid-height. It enters at 19.4 and only pushes the phone sideways with a rotation: no grip, no blur.",
+    "missing_or_wrong": [
+     "Hand scale and shape are crude (rectangle plus finger bumps, with a stroke).",
+     "No grip and no thumb overlap.",
+     "No motion blur.",
+     "Text does not fade before the yank."
+    ],
+    "fix_recommendation": "Redraw the hand as a large flat shape (about 1100×500 px) with a proper thumb layer drawn over the phone, no stroke, and one shade tone. Animate: in 19.2–19.4; grip 19.45; yank translate(−1200, +300) with rotate −20° over 19.7–19.9, plus a 3–4 frame horizontal blur (SVG feGaussianBlur stdDeviation='20 0'). Text opacity →0 over 19.55–19.65. Reveal the text per syllable from 18.30.",
+    "severity": "med",
+    "style_differences": "Original hand is drawn in the same flat vector language as the phone. Ours looks like a placeholder."
+   },
+   {
+    "time_range": "19.90–22.75  (bedroom: pan, 惺忪, sleepy girl)",
+    "original_elements": "Hard cut at 19.9 into the bedroom. A lavender flat-drawn bed (blanket, pillow, mattress) and a nightstand with a drawer, drawn with soft darker-lavender lines (no black). The camera pans right→left (20.0–20.6) to reveal the girl centre-right: FULL BODY sitting up in bed, legs under the blanket, whale tail and one foot sticking out on the right. She holds a salmon phone in both hands, with sleepy '≡' striped eyes, a wavy mouth and blush. Giant '惺忪' (each glyph about 600 px; sung 20.10 / 20.32, repeated 20.70 / 20.92) slides in from the left with outline echo trails, and the girl overlaps 忪 (text BEHIND the character). Semi-transparent deep-purple echo 惺/忪 form a 2×2 grid around her (20.75–21.5). Vertical lavender staggered columns '困倦 / 还未清零' run 21.52–23.00. A slow push-in and a head bob continue throughout.",
+    "ours": "A static frame. A bust-only girl, cut at the chest, sits behind a big lavender SVG blob 'blanket'. The bed sprite is grey/white isometric clip-art with black outlines and a white sticker fringe, which clashes with the palette. She has '>_<' crying eyes with tears. '惺忪' is ZCOOL QingKe at 330 px with a grey extrusion, top-left, not overlapped by her. Echo glyphs are single and small. Extra outline '惺忪惺忪' ghosts sit in the background. Vertical white '缓存 / 还未清零' (a good lyric) hugs the far-right edge from 21.3.",
+    "missing_or_wrong": [
+     "No camera pan.",
+     "Full-body sitting pose with tail and foot is missing; ours is a cropped bust.",
+     "The bed is not in the flat palette style (grey, outlined, fringed).",
+     "Depth layering (girl in front of the giant text) is missing.",
+     "2×2 echo grid is missing.",
+     "Wrong 'sleepy' read: ours reads as crying.",
+     "Text is about 0.55× size, in the wrong font and colour (white vs lavender)."
+    ],
+    "fix_recommendation": "Redraw the bed and nightstand as flat lavender SVG (#9C8BC4 / #B9A8E0 / #D8CCEF, line #7C6AA8) with no outline or fringe. New sprite: full-body chibi sitting in bed holding the phone, '≡' sleepy eyes, wavy mouth. Camera: container translateX +400→0 over 20.0–20.6 (easeOut), then scale 1→1.06 until 22.7. 惺忪: NotoSansSC 900, about 580 px, slides in from the left with outline trails, z-indexed under the character. Echoes as a 2×2 grid in #551A7C at 60% at 20.75 / 20.95 / 21.2 / 21.4. VLyric in #DCCEEA, staggered columns, per syllable 21.52…23.00.",
+    "severity": "high",
+    "style_differences": "The original room is one flat, harmonious lavender illustration. Ours combines a glossy anime bust, an SVG blob and a grey 3D-ish clip-art bed: three styles in one frame."
+   },
+   {
+    "time_range": "22.75–23.60  (wakes up, background shifts to teal)",
+    "original_elements": "At 22.8 her eyes snap open (star eyes, small open mouth) and a small white puff cloud appears by her head. From 23.0 to 23.5 only the BACKGROUND shifts hue: purple → slate blue → teal #57AEB1. The bed and the girl keep their colours, the camera zooms out (girl and bed shrink), and the text stays.",
+    "ours": "At 22.85 the surprised sprite swaps in with '!', a sparkle and a horizontal shake (good). Then from 23.3 to 23.9 a full-frame teal overlay ramps 0→1 and washes the character and bed into a flat teal frame.",
+    "missing_or_wrong": [
+     "Puff cloud is missing.",
+     "Background-only colour shift is replaced by an overlay that desaturates everything.",
+     "Zoom-out is missing."
+    ],
+    "fix_recommendation": "Animate the bg fill colour (interpolateColors purple→#57AEB1 over 23.0–23.5) instead of an overlay. Add a white puff SVG at 22.8. Scale the container 1.06→0.8 over 23.0–23.9 so the bedroom shrinks toward the bottom-left.",
+    "severity": "med",
+    "style_differences": "—"
+   },
+   {
+    "time_range": "23.60–25.75  (dissolve into the flat tree scene: 披上伪装 / 开始秘密潜行)",
+    "original_elements": "Cross-dissolve while the zoom-out continues (the bed exits bottom-left by 24.0) into a flat-vector tree scene. Teal sky #57AEB6. Olive canopy #838740 with a scalloped edge and 2–3 dark-olive tapered squiggle marks. Brown trunk #875039 with tapered dark-brown bark strokes and an oval knothole. No outlines, no gradients. The lyric '披上伪装' (23.74–24.38) appears during the dissolve at 23.8, centred on the canopy, heavy white type with about 1 em letter spacing. '开始秘密潜行' replaces it at 25.0 (sung 24.78–25.82) and fades at 25.75. The girl is hidden: the 'disguise' gag. Slow pan.",
+    "ours": "Hard cut at 23.9 to a painterly, photo-like sky bitmap (bg_sky_cloud.jpg) with soft-gradient cumulus. The Claude bust presents with a raised hand. '收起光环' reveals one character at a time top-left from 24.0 to 24.6. The halo pops off and falls at 24.45, a good persona-specific gag worth keeping. The bust slides out left 25.05–25.6. '开始微服私行' reveals per character from 25.05 to 26.05.",
+    "missing_or_wrong": [
+     "Dissolve plus zoom transition is missing (hard cut from a flat teal frame).",
+     "Background is a painterly gradient bitmap instead of flat vector.",
+     "Centred wide-spaced lyric layout is missing.",
+     "The halo is drawn with a glow and bloom, which is off-style."
+    ],
+    "fix_recommendation": "Build the scene as flat SVG in the original palette: either a tree or a flat-shape cloud bank used as the hiding object. Keep the halo-removal gag on the word 光环, but draw the halo as a flat ring with no glow. Crossfade plus scale from 23.6 to 24.0. Lyrics centred, letterSpacing 0.8 em, NotoSansSC 900, white, per syllable (收起光环 from 23.74, 开始微服私行 from 24.78).",
+    "severity": "high",
+    "style_differences": "The original is flat shapes with hand-drawn tapered strokes. Ours is a soft painted bitmap with a glossy character on top."
+   },
+   {
+    "time_range": "25.75–27.00  (camera roll, peek from behind the trunk, polaroid slide-in)",
+    "original_elements": "The camera pans along the trunk while rolling toward about 90° (25.75–26.4). At 26.5 the chibi's head (ears, star eyes, a tiny hand gripping the bark) peeks out sideways from behind the trunk. At 26.8 a white-bordered polaroid (pink city blocks with silhouetted people) slides in from the right with a light-green ribbon, while the tree scene fades into the next section (26.84).",
+    "ours": "The girl peeks from behind a cloud bank built from flat circles, which doesn't match the painterly bg clouds; only her eyes show. No camera roll. Hard cut at 26.9 to the photos scene with no polaroid slide-in.",
+    "missing_or_wrong": [
+     "Camera pan and roll are missing.",
+     "Peek pose is missing (sideways head plus hand on the hiding object).",
+     "Polaroid slide-in transition is missing."
+    ],
+    "fix_recommendation": "Rotate the scene container 0→75° while translating it over 25.75–26.4. Peek sprite (head plus a gripping hand) rotated 90°, popping out at 26.5 with a 3-frame overshoot. At 26.8 slide the first polaroid in from the right (translateX +900→0 over 8 frames, rotate 6°) over the fading scene, then hand off to PhotosScene.",
+    "severity": "med",
+    "style_differences": "—"
+   }
+  ],
+  "global_style_notes": "A. ORIGINAL CHARACTER RENDERING (studied at full resolution)\n• Proportions: a chibi about 3.4 heads tall. In the full-body shot the head is about 215 px of about 740 px at 1080p. Bust shots show the head at 410–470 px. The face is round and wide (about 1:1) with a tiny chin.\n• Eyes: large, set low (eye line at about 55–60% of head height) and wide apart. Round iris in two flat tones, with a darker band at the top. The pupil highlight is a big yellow 4-point STAR plus one small white dot. Thick dark upper lash with a small flick; almost no lower lash.\n• Face details: the nose is one dot. The mouth is tiny, with 3–4 swappable shapes: ':3' smile, small 'o', open with a single fang, wide open happy. Blush is two large, hard-edged, flat salmon ovals (about #EFC0B8), never hatched or gradient.\n• Lines: thin and coloured. Dark navy (about #1F2550) for hair, clothes and eyes; warm brown-pink for skin and mouth. About 1.5–2 px at 1080p for contours and hair strands, 3–4 px for lash lines. No heavy black outline.\n• Shading: flat cel, one base plus one shadow tone, and an occasional single lighter strand. No gradients, gloss, specular highlights or rim light. The palette is slightly pastel and tuned to the background.\n• Hair: flowing wavy masses with a few strand lines. A light cyan tint at the hair tips is the only gradient.\n• Graphic shadow: bust shots carry a solid charcoal silhouette copy (#242428), offset about 50–80 px left and 15–25 px down. It sits above the background and text and below the character. Full-body shots get a soft offset shadow in a darker shade of the background.\n• Props and backgrounds: the same flat language. Flat shapes with no outlines; tapered hand-drawn strokes in a darker shade of the fill (bark, canopy squiggles, bed lines); flat offset shadows on figures (paper cut-out look). Backgrounds are perfectly flat: orange #EA9A20, purple #6C3C97, teal #57AEB1 (measured pixel std about 0).\n\nB. ORIGINAL MOTION GRAMMAR\n• It is not full Live2D deformation. It is a Live2D/After Effects puppet look at 24 fps: one duplicated frame in every 5 of the 30 fps file.\n• Head bob or hop locked to the 150 BPM beat (0.4 s): snaps up or down 16–28 px within about 2 frames, then eases back over about 6–8 frames. Measured: pointing bust −20 px hops at 1.73 s and 2.13 s; singing bust +28 px dips every 0.4 s.\n• Mouth shapes change per sung syllable. Expressions swap on lyric beats: smile → shout → fang → eyes-closed singing → happy → sleepy '≡' → surprised.\n• Poses swap hard (the arm snaps out at 0.767) with small overshoot settles. There is no body squash-and-stretch.\n• Entrances and exits are vertical slides from or to the bottom edge: 5–8 frames, ease-out coming in, ease-in going out. Characters stay on screen while the scene morphs around them.\n• Text drops in per glyph from the top, slams in with a flat grey offset shadow, drifts or zooms slowly while held, and leaves by sliding or zooming. Other recurring elements: per-syllable reveals, outline ghost words, outline echo trails, deep-purple echo pairs, and charcoal tag labels that type out.\n• Transitions: in-shot morphs, zoom-out reveals, colour crossfades on the background only, cross-dissolves while the camera keeps moving, a hand-grab whip, and camera pans and rolls. The original never shows an empty dead frame.\n\nC. ORIGINAL TYPE AND GRAPHIC SYSTEM\n• Japanese lines (人は/猫/絶対に/そう) use Dela Gothic One. I verified the glyphs are identical, so our font choice is right; the problems are scale, shadow and animation.\n• Latin scat words use a geometric heavy sans (Montserrat/Poppins Black-like), shown as giant cropped fragments. They are not literal words: the original shows P:O, ΔIO, Oꟼ, XM.\n• Chinese lines use a wide heavy gothic. Noto Sans SC 900 is already bundled (variable) and is a far closer match than ZCOOL QingKe HuangYou. Dela Gothic One has no glyphs for 咚忪还总蓝调查类习伪缓观测.\n• Narrative lyrics are lavender #DCCEEA; text white is #F4F3FC.\n• Shadow is one flat copy (#8F8F96) offset about 8% of the font size down-left, never a stepped bevel.\n• Type size is 45–75% of frame height and bleeds off the frame edges.\n• Tags are charcoal #2F2F33–#35343B boxes with a condensed light white sans. The black block behind そう is #35343B. Echo glyphs are #551A7C.\n\nD. WHY OURS READS AS 'CRUDE' (global)\n1. Character sprites are AI 'moe/gacha' bitmaps: glossy hair highlights, gradient skin, heavy dark-brown 4–5 px outlines, multi-highlight eyes, hatched blush, and a glowing (blurred) halo. This clashes with the flat graphic world.\n• The full-body sprites are not chibi enough (ch_full_stand is about 4.5 heads; ch_walk_side about 6).\n• Each pose is a separate drawing, so the face shape drifts between sprites.\n• Each sprite is one flat image with no separate parts, so lip-sync, blinking and beat bobbing are impossible.\n2. Styles are mixed inside single frames: sticker-style angels with black outlines and white fringe, a grey isometric clip-art bed with fringe, a painterly sky jpg, flat vector UI, and line-art decor.\n3. Type is 0.35–0.6× the original size and never cropped by the frame. It uses a 16-step grey bevel, horizontal-strip glitch with visible hairline seams, a slab Latin face, and a condensed Chinese face.\n4. A permanent Decor layer (CLAUDE outline, 神 outline, circles, wave) and background outline words add clutter the original does not have.\n5. Motion is wrong: sine bobs that ignore the beat, no lip-sync, a whole-frame punch-in, and 30 fps smooth instead of 24 fps.\n6. Transitions are replaced by cuts, a circle wipe, and full-frame colour overlays. There are dead or empty frames at 0.967, about 5.36–5.45 and 6.75–6.85.\n7. Timing: verse-1 lines are about 1 s early (收到 at 14.0 vs sung 15.02; 下凡蓝星 at 16.3 vs 17.24). The second half of the chorus is about 0.35–0.4 s early. The phone and the purple background arrive about 0.5 s early. All cues should be keyed to /tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad/work/orig_syllables_fixed.json, which matches the original MV's cut times. A rough loudness check also suggested our own vocal (vocal_aligned_v2.wav) may come in before 15.0, but the result was inconclusive; the audio side should check this.\n\nE. PERSONA DESIGN ON TOP OF THE ORIGINAL'S CHIBI STYLE\n• Keep the reference-sheet ID markers but draw them in the flat chibi style above: orange long hair, sunflower clip with a black lace ribbon, white blouse with a black bow, white capelet with an orange sunburst, black corset, an asymmetric white/orange/black skirt with black bows and orange tassels, white lace-up boots, and a book.\n• Bring back the sheet's calm, regal, scholarly temperament (half-lidded, serene default face) as the 'neutral' expression. Our sprites drifted into generic moe shouting.\n• A neat equivalent of the original's star pupils would be Claude ✳ spark pupils (cream or orange). If the halo stays, draw it as a flat ring with no glow.\n\nF. FILES\n• Side-by-side sheets (left original, right ours, 4 fps): /tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad/gap_0/sheets/sheet_00 … sheet_17 (.jpg)\n• Full-resolution frames: /tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad/gap_0/orig_full/ (o_*.png original, u_*.png ours)\n• 30 fps strips and face/font comparisons: /tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad/gap_0/crops/. Useful ones: face_1.00.png, face_zoom_7.50.png, neko_vs_kami_1.80.png, kana_check.png, font_check2.png, sprites.png, and orig_/ours_ strips for 0.3–1.1, 5.2–6.6, 12.0–13.0, 19.2–20.6 and 22.7–24.3."
+ }
+}

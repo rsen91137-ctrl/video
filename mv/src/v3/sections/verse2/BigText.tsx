@@ -146,7 +146,7 @@ const COLUMN = [
 
 export const LavenderColumns: React.FC<{ t: number }> = ({ t }) => {
   if (t < 21.47 || t > 24.1) return null;
-  const inP = ramp(t, 21.47, 21.8, 0, 1, easeOut);
+  const inP = ramp(t, 21.47, 21.92, 0, 1);
   const out = ramp(t, 23.7, 24.06, 1, 0);
   // the block slides left a little while the bedroom leaves (23.3-24.1)
   const dx = -110 * ramp(t, 23.3, 24.1, 0, 1);

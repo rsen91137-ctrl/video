@@ -410,10 +410,10 @@ const tree = (ctx: Ctx, cx: number, seed: number, scale = 1) => {
       if (v < 0) continue;
       const vy = (y - (topY - 70)) / 84; // 0 top .. 1 bottom
       const cluster = vnoise(x, y, 9, seed + 7) * 0.65 + vnoise(x, y, 4, seed + 3) * 0.35;
-      let k = 0.6 + vy * 2.6 + (cluster - 0.5) * 2.6;
+      let k = 0.55 + vy * 2.5 + (cluster - 0.5) * 3.3;
       if (v < 3) k += 0.7; // darker rim
       k += 1.1 * Math.max(0, Math.min(1, (y - (topY - 26)) / 26)); // underside in shadow (gradual)
-      k += (BAYER[y & 3][x & 3] / 16 - 0.5) * 0.45;
+      k += (BAYER[y & 3][x & 3] / 16 - 0.5) * 0.36;
       const idx = Math.max(0, Math.min(5, Math.floor(k)));
       px(ctx, x, y, COL.leaf[idx]);
     }

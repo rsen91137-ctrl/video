@@ -44,7 +44,7 @@ const parseMeta = (raw: Record<string, unknown>, files: string[]): Meta => {
     ? (raw.frames as unknown[]).map((f) => (typeof f === "string" ? f : typeof f === "object" && f ? String((f as Record<string, unknown>).file ?? "") : "")).filter(Boolean)
     : [];
   const frames = (listedFrames.length ? listedFrames : runFiles).map((f) => f.split("/").pop() ?? f);
-  const size = raw.size as number[] | undefined;
+  const size = (raw.size ?? raw.native_size ?? raw.frame_size ?? raw.canvas) as number[] | undefined;
   const anchor = (raw.anchor ?? raw.feet_anchor) as number[] | Record<string, number> | undefined;
   let feet: number | undefined = num(raw.feet_y) ?? num(raw.feet);
   let cx: number | undefined = num(raw.center_x) ?? num(raw.cx);
@@ -93,37 +93,44 @@ const useMeta = (enabled: boolean) => {
   return meta;
 };
 
-/** on-screen height of the runner (the original's is ~150 px at 1080p) */
-const TARGET_H = 150;
+/** on-screen height of the runner (the original's is ~150 px at 1080p); the native grid is scaled by an integer */
+const TARGET_H = 140;
 
 export const RunnerSprite: React.FC<{ t: number }> = ({ t }) => {
   const meta = useMeta(true);
   if (!meta || meta.frames.length === 0) return null;
-  if (t >= HIT_T && t < HIT_T + 0.5 && Math.floor((t - HIT_T) * 24) % 2 === 1) return null;
+  const hidden = t >= HIT_T && t < HIT_T + 0.5 && Math.floor((t - HIT_T) * 24) % 2 === 1;
   const jumping = inJump(t) && !!meta.jump;
-  const file = jumping ? (meta.jump as string) : meta.frames[Math.floor(t * meta.fps + 1e-6) % meta.frames.length];
+  const current = jumping ? (meta.jump as string) : meta.frames[Math.floor(t * meta.fps + 1e-6) % meta.frames.length];
   // integer upscale of the native pixel grid when the native height is known
   const nativeH = meta.h ?? 0;
   const k = nativeH > 0 ? Math.max(1, Math.round(TARGET_H / nativeH)) : 0;
   const h = k ? nativeH * k : TARGET_H;
   const w = k && meta.w ? meta.w * k : undefined;
-  const feetPx = meta.feet !== undefined && k ? meta.feet * k : h;
-  const cxPx = meta.cx !== undefined && k ? meta.cx * k : w !== undefined ? w / 2 : h * 0.4;
+  const feetPx = meta.feet !== undefined && k ? (meta.feet + 1) * k : h;
+  const cxPx = meta.cx !== undefined && k ? (meta.cx + 0.5) * k : w !== undefined ? w / 2 : h * 0.4;
   const cam = Math.round(camX(t));
   const x = (Math.round(runnerX(t)) - cam) * PX;
   const y = (FEET_Y + 1 - Math.round(jumpY(t))) * PX;
-  const bob = !jumping && Math.floor(t * meta.fps) % 2 === 1 ? -PX : 0;
+  const files = meta.jump ? [...meta.frames, meta.jump] : meta.frames;
+  // every frame stays mounted (decoded) so frame swaps are instant
   return (
-    <Img
-      src={staticFile(`${DIR}/${file}`)}
-      style={{
-        position: "absolute",
-        left: Math.round(x - cxPx),
-        top: Math.round(y - feetPx + bob),
-        height: h,
-        width: w,
-        imageRendering: "pixelated",
-      }}
-    />
+    <>
+      {files.map((f) => (
+        <Img
+          key={f}
+          src={staticFile(`${DIR}/${f}`)}
+          style={{
+            position: "absolute",
+            left: Math.round(x - cxPx),
+            top: Math.round(y - feetPx),
+            height: h,
+            width: w,
+            imageRendering: "pixelated",
+            opacity: f === current && !hidden ? 1 : 0,
+          }}
+        />
+      ))}
+    </>
   );
 };

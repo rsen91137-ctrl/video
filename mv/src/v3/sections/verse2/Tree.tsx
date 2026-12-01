@@ -5,7 +5,7 @@
 import React from "react";
 import { POSES, Puppet } from "../../Puppet";
 import { AF, cue } from "../../theme";
-import { easeIn, easeOut, hash, pop, ramp } from "./util";
+import { easeOut, hash, pop, ramp } from "./util";
 
 export const TREE = {
   sky: "#57AEB6",
@@ -148,8 +148,9 @@ const Halo: React.FC<{ t: number }> = ({ t }) => {
   const bob = 5 * Math.sin((t - 23.6) * 5.2);
   // yank: a tiny anticipation hop, then pulled straight down into the crown (ease-in), tipping over
   const pre = t >= yank - AF && t < yank ? -10 : 0;
-  const q = ramp(t, yank, yank + 4 * AF, 0, 1, easeIn);
-  const dy = pre + 190 * q;
+  // a sharp pull: most of the drop happens within the first two anim frames
+  const q = Math.pow(ramp(t, yank - 0.5 * AF, yank + 2.5 * AF, 0, 1), 1.4);
+  const dy = pre + 200 * q;
   const tilt = -8 + 30 * q;
   return (
     <g transform={`translate(${HALO.x} ${(HALO.y + bob * (1 - q) + dy).toFixed(1)}) rotate(${tilt.toFixed(1)})`}>
@@ -209,7 +210,7 @@ const Peek: React.FC<{ t: number }> = ({ t }) => {
   const hb = m.anchors.head_box ?? [198, 367, 1005, 1300];
   const fc = m.anchors.face_center ?? [790, 1010];
   const x0 = EDGE_X - edge * PEEK_S;
-  const y0 = 838 - ((hb[1] + hb[3]) / 2) * PEEK_S;
+  const y0 = 800 - ((hb[1] + hb[3]) / 2) * PEEK_S;
   // pop out from behind the edge: fast slide with one small overshoot, then a tiny curious bob on the beat
   const u = t - PEEK_AT;
   const dx = u < 0 ? 260 : u < 3 * AF ? 260 * (1 - easeOut(u / (3 * AF))) - 14 * easeOut(u / (3 * AF)) : -14 * (1 - easeOut(Math.min(1, (u - 3 * AF) / (3 * AF))));
@@ -315,5 +316,5 @@ export const TreeLyrics: React.FC<{ t: number }> = ({ t }) => {
   if (t < swap) {
     return <Line text="收起光环" cx={900} cy={628} size={156} gap={48} opacity={ramp(t, 23.75, 23.95, 0, 1)} />;
   }
-  return <Line text="开始微服私行" cx={905} cy={626} size={150} gap={4} opacity={ramp(t, swap, swap + 2 * AF, 0.3, 1) * ramp(t, 25.84, 25.96, 1, 0)} />;
+  return <Line text="开始微服私行" cx={905} cy={626} size={150} gap={4} opacity={ramp(t, 25.84, 25.96, 1, 0)} />;
 };

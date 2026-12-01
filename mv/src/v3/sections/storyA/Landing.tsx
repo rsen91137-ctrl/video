@@ -17,6 +17,8 @@ const S = 0.8;
 const BX = 960 - (2752 * S) / 2;
 const BY = -260;
 const FG_BOX = { x: 312, y: 1252, w: 2331 - 312, h: 1538 - 1252 };
+/** overlay-local y (px) above which the figures stay behind the subtitle (screen y ~785) */
+const FG_MASK = 785 - (BY + FG_BOX.y * S);
 // saucer: 2649 x 909 at 0.4; its rim line is at y 505 and the hatch at (1325, 807) in its own px
 const SS = 0.4;
 const RIM = 500; // world y of the rim once it has landed
@@ -97,7 +99,20 @@ export const Landing: React.FC<{ t: number }> = ({ t }) => {
           <Art src={BG} style={{ left: BX, top: BY, width: 2752 * S, height: 1536 * S }} fallback="#6E9C6A" />
           <Subtitle t={t} text="这开天辟地的行径" at={79.0} until={81.38} />
           <Subtitle t={t} text="似曾相识" at={81.45} />
-          <Art src={FG} style={{ left: BX + FG_BOX.x * S, top: BY + FG_BOX.y * S, width: FG_BOX.w * S, height: FG_BOX.h * S }} fallback="transparent" />
+          {/* the honour guard stands in front of the subtitle's lower edge only (the painting below still shows them
+              behind the glyphs), so the line stays readable */}
+          <Art
+            src={FG}
+            style={{
+              left: BX + FG_BOX.x * S,
+              top: BY + FG_BOX.y * S,
+              width: FG_BOX.w * S,
+              height: FG_BOX.h * S,
+              WebkitMaskImage: `linear-gradient(180deg, rgba(0,0,0,0) ${FG_MASK - 12}px, #000 ${FG_MASK}px)`,
+              maskImage: `linear-gradient(180deg, rgba(0,0,0,0) ${FG_MASK - 12}px, #000 ${FG_MASK}px)`,
+            }}
+            fallback="transparent"
+          />
         </Layer>
         <Layer style={{ transform: `translateY(${drop + bob}px)` }}>
           <Art src={SAUCER} style={{ left: SX, top: SY, width: 2649 * SS, height: 909 * SS }} fallback="#CFC6B8" />

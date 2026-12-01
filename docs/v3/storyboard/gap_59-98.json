@@ -1,0 +1,254 @@
+{
+ "label": "gap:59-98",
+ "result": {
+  "shots": [
+   {
+    "time_range": "59.00-59.17 (orig cut at 59.17) | ours already whiteboard from 58.20",
+    "original_elements": "Tail of the 实机演示 pixel-game shot: hand-drawn white sketch border around a pixel-art street (brick building, pixel trees, parked car, gold coins), dark HUD top-left 'MULT 1.00' + yellow/green score text, '实机演示' label top-right, tiny running character inside the game, two grey ghost-cat mascots bottom-left, chibi maid bottom-right waving with open mouth. Hard cut to the whiteboard at 59.17 (frame ~1775), 0.13 s before the first bridge syllable 泡@59.30.",
+    "ours": "GameScene ends at 58.20; the cyan whiteboard + SketchFrame is already on screen, first prop (coffee) pops at 58.38.",
+    "missing_or_wrong": [
+     "Cut is ~0.97 s early (58.20 vs 59.17), so the end of the game shot (waving beat) is lost and the whole bridge shifts early",
+     "First bridge cue (咖啡 58.38) lands 0.92 s before the syllable it belongs to (泡/咖 @59.30)"
+    ],
+    "style_differences": "n/a (timing issue)",
+    "fix_recommendation": "Set SCENES.game=[51.5,59.17] and whiteboard=[59.17,72.52]. Keep the game shot's waving pose to the end. Key every whiteboard cue from /tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad/work/orig_syllables_fixed.json (sections bridge1/bridge2), not from hand-typed times.",
+    "severity": "med"
+   },
+   {
+    "time_range": "59.17-62.45 Whiteboard A1 (props 1-3 + 它们本质上就是)",
+    "original_elements": "Cyan board (#56C6DE) with a hand-drawn white marker border: double stroke, bowed lines, overshooting corners, slightly tilted, line boil about every 3 frames. Label word centred in the upper third, very heavy chunky rounded white display font (~170-180 px glyphs, no outline or shadow), shown whole and replaced in place on each beat: 泡面 (59.25, 泡@59.30), 辣条 (~60.0, 辣@60.12), 充电线 (~60.6, 充@60.50). Props are big flat-vector illustrations with NO outlines, muted palette (brick orange, cream, grey) and printed parody labels: 大便面 cup with fork-lifted noodles and a grey steam puff, 辣条 pack tilted about -20 deg, coiled white charging cable. Each is ~550 px tall, at ~25/51/77% x with staggered baselines and tilts. Each rises from below the frame with a fast ease-out (~0.25 s) and they accumulate. At 61.5 (它@61.54) a full-width banner 它们本质上就是 (~70% of frame width) appears with 本质上 in coral red, overlapping the noodle steam. Props stay.",
+    "ours": "Same cyan + SketchFrame (looks static). Coffee cup, moon+alarm clock and keyboard pop in with scale 0.4 to 1 at 58.38/58.75/59.10, in one row on the same baseline, ~360 px tall, as glossy stickers with dark outlines. Labels in ZCOOL KuaiLe ~110 px, typewriter reveal per character. 它们本质上就是 at 59.68 (small, ~39% width, red 本质上). Props then swap in place to gourd/lotus swirl/golden ring at 60.6/60.98/61.35.",
+    "missing_or_wrong": [
+     "Timing is 0.9-1.9 s early vs the sung syllables (咖啡 58.38 vs 59.30; 它们本质上就是 59.68 vs 61.54; swaps 60.6-61.35 vs 62.54-63.74)",
+     "Props scale-pop instead of rising from below; they are not staggered or tilted; they are too small (~360 vs ~550 px) and share one baseline, leaving an empty band between label and props",
+     "Label font too thin and small; typewriter reveal instead of whole-word in-place replacement",
+     "它们本质上就是 is a small line, not a full-width banner overlapping the props",
+     "Props have dark outlines and glossy shading (sticker look) vs flat, outline-free, muted props; icon_cultivate.webp shows a light matte fringe",
+     "Border boil is too faint (±4 px, straight 6-segment polylines) vs bowed marker strokes"
+    ],
+    "style_differences": "Original: heavy rounded type, flat muted vector props, layered accumulating composition. Ours: thin handwritten type, saturated outlined glossy props, sparse static row.",
+    "fix_recommendation": "Re-key to 咖啡 59.30, 熬夜 60.12, 提示词 60.50, 它们本质上就是 61.54 (本质上 coral #E86A62). Use a heavy rounded CJK display face (try 阿里妈妈方圆体 at weight 900, 庞门正道轻松体, 字制区喜脉体 or 站酷酷黑; check licenses) at ~180 px, white, no shadow, with ±2 deg per-glyph rotation and ±4 px baseline jitter. Regenerate props as flat vector, no outline, muted, ~520-560 px tall, at x≈480/980/1480, tilts -8/-18/+6 deg, bottoms y≈930/900/880. Entrance: translateY 260 to 0 + opacity over 7 frames, Easing.out(cubic), ~3% overshoot; keep earlier props on screen. Render the banner (~1350 px wide) above the props. SketchFrame: jitter ±10 px with quadratic (bowed) segments, -0.6 deg rotation, double stroke, redraw every 3 frames.",
+    "severity": "high"
+   },
+   {
+    "time_range": "62.45-65.90 Whiteboard A2 (slot-swap props 4-6 + 无论说得多上流 + fade)",
+    "original_elements": "Each prop is replaced like a slot machine on its syllable: the old prop flies up and out while fading, the new prop rises from below into the same slot, and the label word swaps in place. 罐头 (62.5, 罐@62.54): cat-food can with a cat illustration. 猫条 (63.3, 猫@63.32): tilted cat-treat stick 'KASI'. 毛线球 (63.9, 毛@63.74): cream yarn ball with a trailing thread. 无论说得多上流 at 64.75 (无@64.74) as a full-width banner above the props. From 65.4 to 65.8 the whole board content (text + props) fades out together, leaving the empty board.",
+    "ours": "无论装得多凡俗 types out 61.98-62.5, then the frame is completely static (same three props, same small label) until 65.2; props fade 65.2-65.55.",
+    "missing_or_wrong": [
+     "About 2.7 s of dead static screen (62.5-65.2) where the original has 3 swap beats plus the banner",
+     "The 无论… line is 2.8 s early (61.98 vs 64.74)",
+     "No slot-machine motion (up and out / up and in); ours swaps instantly in place and re-pops",
+     "Banner line is small and thin, not full width"
+    ],
+    "style_differences": "Original keeps rhythmic motion on every syllable; ours front-loads all motion and then freezes.",
+    "fix_recommendation": "Move our three swaps (仙丹/修仙/召唤术) to 62.54/63.32/63.74. Old prop: translateY 0 to -300 + opacity 1 to 0 over 6 frames (ease-in). New prop: translateY +300 to 0 over 7 frames (ease-out, slight overshoot). Crossfade the label word in place. 无论装得多凡俗 banner at 64.74. Fade all board content 65.40-65.80 (12 frames). Regenerate gourd/lotus/array props flat, no outline, muted.",
+    "severity": "high"
+   },
+   {
+    "time_range": "65.90-67.75 Whiteboard B1 (猫咪就是喜欢 / 装模作样 / 大模大样)",
+    "original_elements": "Empty board. Lead-in line 猫咪就是喜欢 (猫@65.92) enters left-aligned in the upper middle, rotated about +8 deg and semi-transparent, straightening to 0 deg and full opacity by ~66.5 (rotate + fade ~0.5 s). At ~66.6 (装@66.54) 装模作样 lands BIG below (~190 px glyphs, ~75% of frame width), the lead-in dims to ~50% and the stack drifts up slightly. At ~67.2 (大@67.14/67.34) ONLY the changed glyphs morph, 装 to 大 and 作 to 大 (new glyph rises from below while the old fades); 模 and 样 stay put. The lead-in fades out around 67.6.",
+    "ours": "人类就是喜欢 typed in the centre (65.58), then cleared. 装模作样 (66.42) slams in with 人类就是喜欢 small above. 大模大样 (67.0) replaces the whole word. The board is EMPTY 67.4-67.6. 装得 appears at 67.6.",
+    "missing_or_wrong": [
+     "Lead-in line is not kept as a dimmed layer above the big word; ours clears or replaces it",
+     "No per-glyph substitution (装→大, 作→大); the whole-word hard replace loses the X模X样 wordplay mechanic",
+     "Blank frames ~67.4-67.6 (dead air)",
+     "No tilt/fade entrance; typewriter instead",
+     "Big word too small (~45% width) and in a thin font"
+    ],
+    "style_differences": "Original kinetic type = persistent layered stack + glyph morphing. Ours = sequential slides.",
+    "fix_recommendation": "Build a <GlyphSwap> component: the big word is 4 fixed slots; on each syllable only differing glyphs change. Old glyph: opacity to 0 + translateY -20 px over 5 frames. New glyph: translateY +40 to 0 + opacity 0 to 1 over 6 frames, ease-out with ~6% overshoot. Lead-in <TiltIn>: rotate 10 to 0 deg + opacity 0 to 1 over 15 frames at 65.92, then dim to 0.5 at 66.54. Drift the whole stack up ~30 px across the shot. Remove the gap: 大模大样 holds until 装得 at 67.74.",
+    "severity": "high"
+   },
+   {
+    "time_range": "67.75-70.75 Whiteboard B2 (装得 像模像样 / 觉得我们多 高尚 / 他们 低档)",
+    "original_elements": "Two-line layout: a medium top line left-aligned at x≈17% (~90 px glyphs) over a big word. 装得 (67.74) over 大模大样; the 大 slots turn into 像 one at a time (first slot on 像@67.94; the second slot stays EMPTY until the second 像 lands around 68.6 with a small drop/overshoot). 觉得 replaces 装得 (68.74); the line grows to 觉得我们多 (68.9-69.1) while 像模像样 dims to ~50% and stays as a backdrop. 高尚 (69.34) appears INLINE at the end of the top line at ~2x its size (~150 px). 我们 swaps to 他们 in place (~70.0); 高尚 swaps to 低档 in place (~70.1-70.4). The backdrop word remains throughout.",
+    "ours": "装得 as a tiny label + 像模像样 slams in as a whole word (67.6/67.95). 觉得神明多 / 觉得自己多 are small labels upper-left over a ghost 像模像样. Punch words 高尚 (69.28) and 平常 (70.1) slam into the CENTRE, on top of the ghost word.",
+    "missing_or_wrong": [
+     "The punch word overlaps the ghost word in the centre, making illegible clutter; the original puts it inline at the end of the top line",
+     "No in-place glyph swaps (神明→自己 should swap like 我们→他们; 高尚→平常 like 高尚→低档)",
+     "像模像样 appears all at once; the original staggers the two 像 on their syllables with a drop",
+     "Top line is too small (~60 px) and thin"
+    ],
+    "style_differences": "Original reads as a clean 2-line typographic poster at every frame; ours stacks overlapping layers.",
+    "fix_recommendation": "Layout constants: top line x=330, y=300, 96 px; inline punch word 180 px placed immediately after the top line; backdrop big word 200 px at y=560, opacity 0.5. Use GlyphSwap for 装得→觉得 (68.74), 神明→自己 (69.80) and 高尚→平常 (70.06). Stagger the 像 slots at 67.94 and 68.30.",
+    "severity": "high"
+   },
+   {
+    "time_range": "70.75-72.08 Whiteboard B3 (到头来还不是 一模一样 + push-in)",
+    "original_elements": "到头来还不是 top line (到@70.34 … 是@71.12) over the dim 像模像样. 像 swaps to 一 in place (一@71.32/71.66) and 一模一样 brightens to full white while the top line dims to 50% (~71.7). From about 66 to 71 s an accelerating centred push-in (scale ≈1.00 to 1.12) pushes the sketch border off screen by ~71 s.",
+    "ours": "到头来还不是 small + 一模一样 slammed over the ghost 像模像样. The thin 一 strokes let the ghost show through, so it reads as garbled text. Static camera; border fixed at a 70 px inset.",
+    "missing_or_wrong": [
+     "Ghost/new overlap makes 一模一样 unreadable; the original swaps glyphs in the same slots",
+     "No push-in camera (our border never leaves the frame)",
+     "Top line is not dimmed when the payoff lands"
+    ],
+    "style_differences": "Original builds momentum into the transition; ours is flat.",
+    "fix_recommendation": "GlyphSwap 像→一 at 71.32 and 71.66; dim the top line to 0.5 at 71.7. Wrap the whole whiteboard, including SketchFrame, in a container with scale = interpolate(t, [66.0, 71.9], [1.0, 1.13], Easing.in(quad)).",
+    "severity": "med"
+   },
+   {
+    "time_range": "72.08-72.52 Transition: VHS glitch, then letterbox zoom-blur",
+    "original_elements": "72.08-72.15: three monochrome grey VHS frames (dark text, horizontal tracking-noise streaks, bright head-switch bar at the bottom, horizontal offset). 72.18: one navy-tinted, inverted-looking frame. 72.22-72.48: letterbox bars slide in (~11% each) while the frame zooms fast toward 模 and slides left, with bloom/glow on the white text, chromatic fringing and growing blur (green tint on the last frame). Hard cut at 72.52 into the HQ shot, which starts zoomed in.",
+    "ours": "Fade to solid #0E2B33 over 72.1-72.4, hard cut, then a single green scanline sweeps down at the start of HQ.",
+    "missing_or_wrong": [
+     "The signature VHS glitch frames",
+     "The letterbox introduction, which defines the whole 72.2-94.6 section as 'cinema mode'",
+     "The zoom-blur / RGB-split whoosh into the next shot"
+    ],
+    "style_differences": "Original: energetic, hand-crafted glitch. Ours: generic fade.",
+    "fix_recommendation": "<GlitchTransition>. Frames 0-2: filter grayscale(1) contrast(1.4) brightness(0.6) + 3-5 horizontal noise bands (random rects with translateX jitter) + a white bar at the bottom. Frame 3: navy tint / invert. Frames 4-12: scale 1.0 to 2.2 (Easing.in(cubic)) with translateX -8%, blur 0 to 6 px, glow, and RGB split from 3 stacked copies offset ±6 px with mix-blend-mode screen. Animate the <Letterbox> bars 0 to 120 px over frames 4-8. Cut at 72.52.",
+    "severity": "high"
+   },
+   {
+    "time_range": "72.52-75.53 HQ / command room (这独来独往的身影 → ours 这无中生有的本领)",
+    "original_elements": "Letterboxed. Dark-teal sci-fi room: a rounded holographic screen with line-art UI (world-map outline, radar circles, stick-figure diagrams, charts), a diagonal volumetric light shaft from top-left, a side wall with a corkboard of photos revealed later, and a long wooden table in front of her. The maid stands full-body, centred, frontal, arms down, star eyes, small open mouth, with Live2D idle and blinks. Foreground: blurred dark bean-shaped alien creatures with white faces and antennae (2 per side, more revealed later). The lyric 这独来独往/的身影 is fully visible from frame 1, huge (~210 px), white with a slight blue transparency, placed IN the world behind her head (her ear occludes 影). Camera: continuous pull-back ~1.35 to 1.0 (ease-out) revealing the table, corkboard and more audience; subtle hologram scanline glitches. 75.1-75.5: the text glitch-dissolves (horizontal slice jitter, stepped fade). Hard cut at 75.53.",
+    "ours": "No letterbox. A generated round sci-fi room with a ceiling light cone and a curved world-map screen. Claude seated, leaning on a table (ch_present), mid-shot. Foreground is flat CSS dark blobs with yellow ellipse halos. Text 这无中生有/的本领 in ZCOOL QingKe, typed per character in screen space top-left (~130 px). Camera 1.06 to 1.0. Text fades over 5 frames.",
+    "missing_or_wrong": [
+     "Letterbox",
+     "Full-body standing pose (ours is a seated bust)",
+     "In-world text layered behind the character; ours is a typed screen overlay",
+     "Large pull-back reveal (table, corkboard, extra audience)",
+     "Foreground audience is crude flat CSS shapes, not blurred drawn creatures",
+     "Hologram UI content/flicker and the diagonal light shaft",
+     "Text glitch-out exit",
+     "Live2D idle/blink"
+    ],
+    "style_differences": "Original: muted teal grade shared by character and BG, soft DOF. Ours: saturated orange character pasted on a cool BG, no DOF on the foreground.",
+    "fix_recommendation": "Layer stack: room BG, hologram layer, lyric layer, character, table, FG audience (blur 8-12 px). Generate a full-body standing Claude in the flat style, and FG mascots (e.g. our little angels as soft blurred silhouettes with rim light). Camera container: scale = interpolate([72.52, 75.5], [1.35, 1.0], Easing.out(cubic)). Show the whole 2-line lyric from 72.52 (or line-by-line at 这@72.80 / 的@73.94) at ~200 px, white at 85% opacity with a soft glow. Exit 75.1-75.5 with sliced horizontal jitter + stepped opacity. Add occasional 1-frame cyan scanline streaks over the hologram.",
+    "severity": "high"
+   },
+   {
+    "time_range": "75.53-78.90 Space (和那目中无人的神情 → ours 和那呼风唤雨的神情)",
+    "original_elements": "Letterboxed black space. A painterly, stylised Earth (gouache-like white cloud strokes, simplified continents, blue rim light), large and cropped at the left, half in deep shadow (terminator), lit from the right, with faint city lights. At the cut, a huge matte grey CG flying saucer with a row of small blue/white rim lights fills the right foreground, then recedes toward the Earth (scale ~1.0 to 0.03, fast at first, ease-in-out) until it is a dot at the Earth's right limb by 78.8. Lyric 和那目中无人 / 的神情 (2nd line indented under 中无人), heavy white font, revealed roughly per syllable, sitting BETWEEN Earth and saucer so the saucer occludes 人/神情 as it passes. Text fades 78.5-78.75. Hard cut at 78.90.",
+    "ours": "No letterbox. A photographic NASA-style Earth (city lights, lens flare) centred. The 'ship' is a glossy, outlined orange 8-ray starburst rotating 1.2 deg per frame, travelling from the right toward the Earth while shrinking. Lyric 和那呼风唤雨/的神情 is centred on the Earth in ZCOOL QingKe and drawn above everything.",
+    "missing_or_wrong": [
+     "The photographic Earth clashes with the anime style",
+     "The 'ship' reads as a sun or flower and spins unnaturally; it has no rim lights or 3D shading",
+     "No depth layering (the ship should pass in front of the text)",
+     "Composition: the Earth should be large, at the left, cropped and half in shadow",
+     "Letterbox"
+    ],
+    "style_differences": "Original: a painterly world plus simple CG props. Ours: a photo plus a cartoon sticker.",
+    "fix_recommendation": "Generate a painterly Earth in the same BG style (or paint-filter/posterize it), placed at x≈-200..900, ~1000 px tall, with a terminator shadow overlay. Design a proper Claude spacecraft (e.g. a white/cream saucer or 'cloud ark' with the orange spark logo and warm rim lights), cel-shaded. Animate it from the foreground (centre x≈1500, scale 1.0, partly off-frame) to (x≈930, y≈560, scale 0.03) with Easing.inOut(cubic); no spin, at most a 2 deg bank. Render order: Earth, lyric, ship. Reveal our characters on the original syllable times: 和74.76 那75.16 呼75.36 风76.16 唤76.48 雨76.76 的76.98 神77.14 情77.54, with the first line clamped to ≥75.53.",
+    "severity": "high"
+   },
+   {
+    "time_range": "78.90-83.93 Landing (这无法无天的行径 / 似曾相识 → ours 这开天辟地的行径 / 似曾相识)",
+    "original_elements": "Letterboxed painterly-anime landscape: flat blue sky with cel-shaded cumulus, layered blue-grey mountain silhouettes, muted green field. A big matte grey saucer (~55% of frame width) drops into place from above at the cut (ease-out, ~3 frames) and hovers with a slight bob. Around 79.9 a blue glowing ring lights its underside and a faint tractor-beam column pulses. On the ground: two converging lines of small dark featureless agents (honour-guard V) leading to a central group of 5 figures, and two black SUVs in the left and right foreground. Slow push-in (~1.0 to 1.08). Subtitles centre-low: 这无法无天的行径 revealed whole by a bottom-up mask (78.9-79.2), then 似曾相识 the same way at ~81.4 (似@81.14), held to the cut.",
+    "ours": "No letterbox. A very saturated, hyper-detailed AI meadow with flowers. A small orange starburst at top centre descends over frames 0-40 and rotates. A translucent cream trapezoid beam from 79.9. Six copies of the same 'suits' clip-art in two straight rows. Subtitle typed per character in ZCOOL QingKe at the bottom; 似曾相识 typed from 82.0.",
+    "missing_or_wrong": [
+     "Ship design and scale (small sun-like starburst vs huge saucer)",
+     "Ground staging: the converging V of agents, central welcome group and black SUVs are replaced by repeated clip-art rows",
+     "BG is over-saturated and over-detailed, not the original's flat painterly grade",
+     "似曾相识 is 0.85 s late (82.0 vs 81.14); the 行径 line is typed ahead of the vocal",
+     "No push-in, no letterbox, no under-glow ring or pulse",
+     "Typewriter instead of a baseline mask reveal"
+    ],
+    "style_differences": "Original: calm, cinematic and muted. Ours: busy, saturated, clip-art.",
+    "fix_recommendation": "Regenerate the BG in a flat anime-painted style (muted greens, layered mountains). Big Claude ship ~1050 px wide at y≈260: entry translateY -180 to 0 over 4 frames (ease-out), bob ±6 px at 0.25 Hz. Under-glow ellipse + beam (warm white/orange to fit Claude) fades in at 79.9 and pulses opacity 0.6-0.9. Ground: 12-16 small faceless agent silhouettes in two converging lines + 2 simple cel-shaded black SUVs. Camera scale 1.0 to 1.08, linear. Subtitles: clipPath inset(100% 0 0 0) to inset(0) over 6 frames at 78.95 and 81.14, ~110 px heavy font, soft shadow.",
+    "severity": "high"
+   },
+   {
+    "time_range": "83.93-85.53 Meet 1 (arrival among the 'humans')",
+    "original_elements": "Letterboxed. Hard cut into a hazy bloom that clears in ~0.5 s while the camera tilts up from her legs/skirt (white stockings, shoes) to her face (~0.6 s, ease-out). The maid is in 3/4 view facing right, knees-up framing in the left third, slight smile. Two tall, pale, featureless humanoids (smooth white-grey 'bean' bodies, faint faces) stand beside/behind her, slightly defocused. Background heavily blurred (fence posts, field, sky) with a cool teal grade. Live2D idle. No lyrics on screen (scat chorus is sung).",
+    "ours": "No letterbox. Bright saturated meadow (blur 5 px). Claude full-body, frontal chibi holding a book (ch_full_stand), small on the left, sliding 140 px. Two grey round angel blobs with halos and wings (2 px blur, white sticker fringe) mid-right. Lots of empty sky.",
+    "missing_or_wrong": [
+     "Tilt-up reveal and bloom open",
+     "3/4 standing pose (ours reuses the frontal book pose that appears in 4 other shots)",
+     "The tall pale faceless figures are replaced by cute angel blobs, losing the 'how the god sees humans' visual",
+     "Weak DOF and no teal grade; angels.webp has a matte halo",
+     "Character too small; framing too wide",
+     "Letterbox; Live2D idle"
+    ],
+    "style_differences": "Original: dreamy, low-contrast, teal and bloomy. Ours: high-saturation daylight.",
+    "fix_recommendation": "New sprite: Claude 3/4 view standing, looking right, gentle smile. Camera: container translateY from -55% (legs) to 0 over 18 frames, Easing.out(cubic). Overlay a white/cyan haze, opacity 0.6 to 0 over 15 frames, with bloom (brightness 1.25 to 1). BG blur 24 px plus a teal grade (saturate(0.75) + slight hue shift, or a LUT). Two tall, pale, flat featureless humanoids at 6 px blur. Fix the angels matte wherever it is reused.",
+    "severity": "high"
+   },
+   {
+    "time_range": "85.53-87.73 Meet 2 (over-the-shoulder: men in black)",
+    "original_elements": "Letterboxed OTS. Foreground left: the back of the maid's head, ear and lace, heavily blurred. Three men in dark navy suits with blue ties, semi-realistic adult proportions, bald/short-haired heads cropped at the top, faces in shadow and featureless. At ~86.7 the centre man's mouth appears in a smile and his right hand rises forward for a handshake (subtle animation). Blurred field BG.",
+    "ours": "No letterbox. The 'suits' clip-art (4 men with huge blank peach circle heads and black outlines, one arm stretched sideways) is large on the right; a blurred frontal ch_full_stand is on the left. Static apart from a 2 px bob.",
+    "missing_or_wrong": [
+     "Round-head clip-art suits look childish and crude next to the original's shaded semi-realistic figures",
+     "No smile or handshake animation (the beat that sets up the next three shots)",
+     "No back-view sprite for a true OTS; a blurred front view reads wrong",
+     "Letterbox"
+    ],
+    "style_differences": "Original: tense 'government reception' tone. Ours: cartoon stickers.",
+    "fix_recommendation": "Generate 3 semi-realistic suited men (cel style, faces shadowed), with separate layers for the centre man's mouth and right forearm/hand. Fade the mouth in at 86.7; animate the forearm rotate -25 to 0 deg + translate up 60 px over 10 frames (ease-out). Generate a back-of-head Claude sprite (hair, sunflower ornament, halo seen from behind), blur 14 px, on the left.",
+    "severity": "high"
+   },
+   {
+    "time_range": "87.73-90.33 Meet 3 (her reaction + giant foreground hand)",
+    "original_elements": "Letterboxed mid-shot (head to thighs) of the maid, frontal, centre-left. Small surprised 'o' mouth that gradually closes (88.3-88.8), eye darts, an auto-blink at ~89.1 (half/closed/half over 3-4 frames), hair physics, slight body drift. A huge pale hand (the man's), extremely defocused (~25-30 px blur), enters from the right edge in the foreground and slowly withdraws right (88.5-90.3). Blurred sky/field BG.",
+    "ours": "No letterbox. Tighter bust framing of ch_front_calm (static calm face). A small, sharp, flat SVG hand with a dark sleeve slides in from the right at chest height and stops.",
+    "missing_or_wrong": [
+     "The SVG hand is crude (flat peach shape, straight sausage fingers, palm down) and in focus; the original is a giant out-of-focus foreground hand",
+     "No expression change (o mouth to closed), no blink, no eye darts",
+     "Framing too tight",
+     "Letterbox"
+    ],
+    "style_differences": "Original: depth and life (DOF + Live2D). Ours: a flat cut-out collage.",
+    "fix_recommendation": "Use a drawn, cel-shaded hand image in handshake orientation at ~900 px, blur 28 px, moving from x=1700 to 1450, then drifting right. Make face variants (eyes open/half/closed, mouth o/closed). Schedule mouth 'o' 87.75-88.8, blink 89.10-89.23, slight head tilt ±2 deg.",
+    "severity": "high"
+   },
+   {
+    "time_range": "90.33-94.63 POV handshake (letterbox tightening)",
+    "original_elements": "Letterboxed POV of an empty, heavily blurred landscape (sky, distant blue mountains, teal field). A man's arm in a navy suit sleeve with a white cuff enters from the bottom right, hand offered for a handshake (thumb up, fingers slightly curled, cel-shaded skin with nail highlights), and keeps extending slowly toward the camera/left. The letterbox bars slowly thicken (~11% to ~15%), building tension.",
+    "ours": "No letterbox. Blurred saturated meadow. The same flat, palm-down SVG hand slides from x=1400 to 900 and stops. At 92.9 a grey laptop pops in above the hand and types '帮我写个周报' with a cursor (93.25-93.75), then everything is static.",
+    "missing_or_wrong": [
+     "Hand drawing quality and handshake orientation",
+     "Slow continuous extension (ours is static after 0.7 s)",
+     "Letterbox tightening build-up",
+     "The laptop floats unattached above the hand and reads as pasted UI"
+    ],
+    "style_differences": "Original: cinematic suspense. Ours: a static UI overlay.",
+    "fix_recommendation": "Use a drawn hand+sleeve image: translate from (2000, 900) to (1100, 620) over 90.33-91.2 (ease-out), then continue 1100 to 980 linearly until 94.6. Letterbox height = interpolate(90.33 to 94.6, 120 to 165 px). Keep the laptop/prompt joke but stage it as the 'bait' in the next shot.",
+    "severity": "high"
+   },
+   {
+    "time_range": "94.63-96.10 Letterbox snap + bait-on-a-stick gag",
+    "original_elements": "At 94.63-94.67 the letterbox bars snap off within 2 frames (a comic fourth-wall beat). A cat-teaser wand swings in diagonally from the bottom left, with a feather toy dangling on a string and swinging like a pendulum next to the still-offered hand.",
+    "ours": "Hard cut at 95.0 straight to the realisation composite (Claude with laptop + suits + '??' + speech bubble). The bait beat does not exist, and there is no letterbox to break.",
+    "missing_or_wrong": [
+     "The fourth-wall 'letterbox snap' comedic beat",
+     "The bait gag (a Claude version could be a stick dangling a sticky note / mini laptop / '周报.docx' as the 'god teaser')",
+     "Our cut is 1.1 s early (95.0 vs 96.10)"
+    ],
+    "style_differences": "n/a (missing beat)",
+    "fix_recommendation": "At 94.63 animate the letterbox to 0 over 2 frames. Add a stick entering diagonally from the bottom left, dangling a prompt card or mini laptop on a string, with pendulum swing rotate = 12°·sin(2π·0.9·t)·e^(-0.4t). Keep the hand. Move our realisation shot to 96.10.",
+    "severity": "high"
+   },
+   {
+    "time_range": "96.10-97.25 Gag wide shot + thought bubble (punchline)",
+    "original_elements": "Wide shot, no letterbox. The maid stands full-body at left (3/4 view), now holding the wand (toy dangling), other hand at her chin, smug half-lidded eyes and smile, whale tail visible. Three suited men at right with open 'o' mouths and an orange-red '??' beside them. Blurred BG. From 96.17 to 96.6 a thought bubble fades in: a large white cloud with a thick orange glow/rim and thought dots, containing a flat minimalist doodle (tan cat with a ':3' mouth swatting at the toy, dashed motion-path arrows for the wand). The punchline is wordless.",
+    "ours": "From 95.0: bust ch_deadpan_laptop (sweat drop) at left; 4 round-head clip-art suits at right with two red '??' popping at 95.2/95.33; a white ellipse speech bubble '原来……/人类才是神' (KuaiLe, orange accent) pops at 95.6; sparkle at 96.2.",
+    "missing_or_wrong": [
+     "The wordless thought-bubble doodle (a simpler insert style with dashed motion lines) is replaced by a text speech bubble",
+     "Full-body smug 'thinking' pose holding the bait; ours is a deadpan bust",
+     "No persona-motif equivalent of the whale tail",
+     "Semi-realistic suits with 'o' mouths",
+     "Bubble style: white cloud + orange glow rim + thought dots"
+    ],
+    "style_differences": "Original tells the joke visually in a contrasting doodle style. Ours explains it in text.",
+    "fix_recommendation": "New pose: Claude full-body 3/4, holding the bait stick, hand on chin, smug half-lidded smile. Thought cloud: SVG cloud path, fill #FFF, ~28 px orange outer stroke with a blur glow, 3 thought dots, fading in 96.17-96.6. Inside, a deliberately simple flat doodle, e.g. a mini human on a throne with a halo commanding a tiny Claude typing (dashed motion lines/arrows). Optionally add a small caption '原来……人类才是神'. Reuse the semi-realistic suits with 'o' mouths, '??' next to the right-hand man.",
+    "severity": "high"
+   },
+   {
+    "time_range": "97.17-98.00 Entry into the next chorus (slam-over transition)",
+    "original_elements": "The slam happens OVER the gag shot: a charcoal rectangular block grows in, then a huge white '人' (~500 px glyph) slams onto it. An orange panel wipes down from the top while the previous shot dissolves underneath (~6-8 frames). By 97.5 'は' has joined on the block. At 97.75 the maid enters from the bottom right, upper body, pointing toward camera-left with a foreshortened arm, star eyes and an open fang mouth, with a flat black offset echo-silhouette behind her.",
+    "ours": "Hard cut at 97.4 to the orange chorus. '人は' in Dela Gothic at ~230 px with a grey 3D extrusion, faint outline 'CLAUDE' decor and thin circles. ch_point pops in at the right. No echo shadow.",
+    "missing_or_wrong": [
+     "Slam-over transition (block + 人 over the previous shot, orange wipe/dissolve)",
+     "Charcoal block behind the text; the original has no extrusion",
+     "Type should be ~2x larger",
+     "Black echo silhouette behind the character; the pointing pose should be more foreshortened and closer"
+    ],
+    "style_differences": "Original: flat graphic blocks plus a silhouette echo. Ours: grey 3D-extruded type.",
+    "fix_recommendation": "Overlay the chorus's first 10 frames on the meet shot with a top-down orange wipe (clipPath inset(0 0 100% 0) to inset(0)) and a 40% dissolve. Draw a #2E2E33 rect behind 人 (scaleX 0 to 1 over 4 frames), then slam 人 (scale 1.4 to 1). Add a flat silhouette shadow behind the character sprite (filter drop-shadow(-18px 10px 0 #111)).",
+    "severity": "med"
+   }
+  ],
+  "global_style_notes": "CONTEXT: the reference MV is the DeepSeek cat-maid fan version by 星落落_oi (watermark): a blue-haired cat-maid with whale motifs. Its look is a flat, Live2D-style Q/SD chibi, and that is the 'original style' the user is comparing us against.\n\nA. ORIGINAL CHARACTER RENDERING (target)\n1) Proportions: ~3 heads tall SD. The head is ~1/3 of full height and ~40% of the visible figure in mid-shots. Short limbs, small hands, wide rounded torso.\n2) Face: very round and wide, soft small chin, puffed cheeks. Eyes are large tall ovals set LOW on the face (eye line ~55% down the head) and wide apart. Dot nose. Tiny mouth (small pink 'o', ':3' cat mouth, a fang when shouting).\n3) Eyes: thick dark-navy upper lash line with a small outer flick and a thin lower line. Flat mid-blue iris with a lighter lower half, dark pupil, a yellow 4-point star highlight plus one small white catchlight. In hype moments the iris becomes a big yellow star. No multi-glint or gradient-iris rendering.\n4) Blush: big soft airbrushed pink ovals; no hatching.\n5) Linework: clean vector, uniform weight (~3 px interior, ~4-5 px silhouette at 1080p). Lines are coloured: dark navy on hair and clothes, warm red-brown on skin. Nothing sketchy.\n6) Shading: flat cel, ONE shadow tone per material, no specular hair bands. Hair has a simple gradient to a lighter tint at the tips. Whites are slightly lavender-grey. Lace is simple scallops with dots.\n7) Hair: big chunky clumps, few strands, a prominent ahoge curl, long S-curved wavy locks, separate side tufts (well suited to physics).\n8) Persona motif: the brand logo appears as a simple flat/pixel icon on the costume (pixel whale on the apron), plus a body motif (whale tail). For Claude: a flat orange spark logo on the apron/capelet, the sunflower-spark hair ornament, and the halo, while keeping the user's costume (white blouse + black bow, white capelet with orange sunburst, black corset, white/orange/black skirt, book).\n9) Palette and grade: pastel, desaturated, cool-leaning. Characters share the scene's grade and a soft bloom, so they never look pasted on.\n\nOURS (ch_*.webp): consistent across poses but in a different art style. It is a glossy 'AI anime' render: multi-band specular hair, many fine strands, saturated #E8792B orange, hatched blush, thin variable brown lines, a narrower face with higher-set eyes, and multi-glint gradient irises. Only ch_full_stand and ch_walk_side are full-body (ch_full_stand is reused in 4+ shots); everything else is a bust crop. There are no eye or mouth variants. angels.webp and icon_cultivate.webp have visible light matte fringes. A regenerated persona sheet should follow points 1-9, with per-pose layers: eyes open/half/closed, mouth closed/o/open, separated hair locks.\n\nNew poses needed for 59-98s: full-body standing frontal (HQ); 3/4 standing looking right (meet 1); back of head (OTS); mid-shot surprised 'o' (meet 3); full-body thinking/smug pose holding the bait (gag); a closer, foreshortened pointing pose with a silhouette echo (chorus).\n\nB. MOTION STYLE\nThe original is Live2D-like. Every frame deforms smoothly: breathing, body sway/drift, head-angle changes of ±2-4 deg, hair physics with follow-through, eye darts, auto-blink every few seconds (3-4 frames: half, closed, half, open), and gradual mouth changes. There is no squash and stretch and no translateY bobbing; characters 'enter' through cuts and camera moves, not pops.\nOurs: static PNGs with a sine bob plus pop/slide entrances.\nRemotion approach: either a layered puppet or rendering a real Live2D Cubism rig to PNG sequences. For the layered puppet:\n- Layers: back hair, body, head, front hair, side locks, eyes, mouth, blush.\n- Head: rotate ±2 deg at ~0.3 Hz around the neck pivot.\n- Torso: scaleY 1.0 to 1.012 at ~0.25 Hz.\n- Hair: rotate ±1.5 deg with a 6-10 frame phase lag, or a low-amplitude SVG feDisplacementMap.\n- Blinks: deterministic random intervals of 2.5-4 s.\n- Mouth: flap on syllable times from orig_syllables_fixed.json.\n\nC. CAMERA AND CINEMATOGRAPHY\nEvery original shot moves:\n- Whiteboard push-in 66-71s, scale ~1.00 to 1.12, ease-in.\n- HQ pull-back 72.5-75.5s, ~1.35 to 1.0, ease-out.\n- Space: a receding foreground saucer.\n- Landing: drop-in, then a ~1.0 to 1.08 push-in.\n- Meet 1: tilt-up reveal (legs to face, ~0.6 s) with a bloom open.\n- POV: slow hand extension.\nDepth of field with blurred foreground elements (audience creatures, OTS head, giant hand), plus a teal grade.\nCinematic letterbox (~11% bars) from 72.2 to 94.63s, thickening during the POV shot, then snapped off for the gag. Ours has no letterbox, no DOF layering and mostly static frames.\n\nD. KINETIC TYPOGRAPHY\nOriginal:\n- A very heavy, chunky, rounded CJK display face with slightly irregular hand-cut glyphs: flat white, no outline or extrusion, coral #E86A62 accent words. It is NOT our ZCOOL KuaiLe/QingKe; Mochiy Pop cannot render 样/说. Candidates to test (check licenses): 阿里妈妈方圆体 at weight 900, 庞门正道轻松体, 字制区喜脉体, 站酷酷黑, plus per-glyph jitter.\n- Words appear whole, not typewriter.\n- Per-glyph in-place substitution: the new glyph rises with a fade and a small overshoot (the X模X样 chain, 我们→他们, 高尚→低档, 像→一).\n- Previous lines dim to ~50% and stay as layers; lead-in lines tilt in.\n- Cinematic subtitles use a baseline mask reveal; exits are glitch-dissolves.\n- Text sits in world depth (behind the character in HQ, behind the saucer in space).\n- Sizes: banners ~170-200 px, punch words ~180-200 px, top lines ~90-100 px.\nOurs: 84-130 px thin fonts, per-character typewriter pops, screen-space overlays, and punch words overlapping ghost words (illegible at 69.3, 70.3 and 71.5-72s).\n\nE. ART-DIRECTION CONSISTENCY (main source of the 粗糙 / crude feeling)\n- Original: one painterly-anime BG style (flat-painted skies, cel-shaded cumulus, layered silhouette mountains), simple cel-shaded CG props (saucer), flat outline-free vector items, semi-realistic shaded humans, and one shared colour grade.\n- Ours mixes a photographic Earth, hyper-detailed saturated AI meadows, glossy outlined stickers (props, starburst 'ship'), clip-art round-head suits, CSS blobs (audience) and SVG hands, with no shared grade, so it reads as a collage.\n- Fix: unify the BG and prop styles, grade every layer, and remove matte fringes.\n\nF. TIMING (affects audio work too)\n- Key all visuals to /tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad/work/orig_syllables_fixed.json.\n- In v2, both the bridge visuals AND the v2 bridge vocal are 0.9-2.8 s early in 59-65s: our vocal onsets are ~58.38/58.76/59.14 vs original 泡59.30/辣60.12/充60.50, and our 无论 is ~61.98 vs 64.74. That leaves 62.5-65.2s static on screen and nearly silent in our vocal. Any v3 vocal must follow the original syllables, and the visuals must be re-keyed with it.\n- 似曾相识 is 0.85 s late (82.0 vs 81.14).\n- The realisation cut should be at 96.10, not 95.0.\n- Original cut points to adopt: 59.17, 72.08 (glitch start), 72.52, 75.53, 78.90, 83.93, 85.53, 87.73, 90.33, 94.63 (letterbox snap), 96.10, 97.17 (slam).\n\nG. EVIDENCE FILES\n- Side-by-side sheets (left original, right ours, 4 fps): /tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad/gap_2/sheets/sheet_00_059.00-060.25.jpg through sheet_25_096.50-097.75.jpg\n- Crops and grids in /tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad/gap_2/crops/ :\n  - orig88_char.png, orig88_face.png, ours88_char.png, ours88_face.png\n  - face_motion.jpg (Live2D evidence)\n  - transition_72.jpg, transitions_75_79.jpg, transitions_84_94_96.jpg\n  - corner_boil.jpg (border boil + push-in)\n  - items_compare.jpg, quad_text_glitch.jpg, sprites_sheet.jpg\n  - pair_59.00.jpg, pair_73.00.jpg, pair_76.25.jpg, pair_79.00.jpg, pair_84.50.jpg, pair_86.90.jpg, pair_96.80.jpg, pair_97.75.jpg\n- Full-resolution frames: /tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad/gap_2/full/"
+ }
+}

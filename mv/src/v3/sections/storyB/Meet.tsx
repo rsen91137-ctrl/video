@@ -71,7 +71,7 @@ export const Meet2: React.FC<{ t: number }> = ({ t }) => {
       ) : null}
       {/* the back of her head, over the shoulder, heavily defocused */}
       <div style={{ position: "absolute", left: 0, top: 0, width: 1920, height: 1080, filter: "blur(14px)", transform: `translateX(${drift}px)` }}>
-        <Puppet pose="back_bust" t={t} pin="face" x={240} y={480} scale={0.62} face={BACK_FACE} />
+        <Puppet pose="back_bust" t={t} pin="face" x={318} y={486} scale={0.62} face={BACK_FACE} />
       </div>
       <Letterbox />
     </Layer>

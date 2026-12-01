@@ -124,7 +124,7 @@ const VhsFrame: React.FC<{ k: number }> = ({ k }) => {
 
 const NavyFrame: React.FC = () => (
   <Layer style={{ background: "#1D4E7B" }}>
-    <Layer style={{ transformOrigin: "960px 540px", transform: "translate(-30px, 10px) scale(1.06)", filter: "grayscale(1) invert(1) brightness(1.2) blur(1.5px)" }}>
+    <Layer style={{ transformOrigin: "960px 540px", transform: "translate(-30px, 10px) scale(1.06)", filter: "grayscale(1) invert(1) brightness(1.02) blur(1.5px)" }}>
       <Board />
     </Layer>
     <div style={{ position: "absolute", left: 0, top: 0, width: W, height: H, background: "#2A6FB0", mixBlendMode: "color" }} />

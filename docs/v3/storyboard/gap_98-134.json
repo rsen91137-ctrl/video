@@ -1,0 +1,276 @@
+{
+ "label": "gap:98-134",
+ "result": {
+  "shots": [
+   {
+    "time_range": "98.00–99.55 (猫/神 title hit, pointing pose)",
+    "original_elements": "Flat, saturated golden-orange bg #EC9B24 with a few thin (≈3px) white angular 'circuit' line doodles behind the character. Hand-off from the previous beat: '人は' plus a large charcoal bar (top-left) slide out to the right 97.93–98.07. At 98.10 a GIANT '猫' builds in with a 2–3-frame horizontal slice glitch (5–6 strips displaced ±60–150px) and settles by 98.17; tiny white zig-zag spark lines flash next to the pointing hand on the hit. 猫 is ≈710px tall (x≈40–950, y≈90–800, cropped by the left frame edge), heavy blocky hanzi, face #F5F4F6, very deep flat grey block extrusion #8A8A8A offset ≈(-90,+40)px; a couple of strips stay slightly offset. Vertical label 'DALA DA DA' (opaque charcoal #2B2B2B box, thin light condensed caps ≈70px cap height, rotated 90°) sits at the glyph's top-right (x≈915–1065), types on 98.45–98.90 and wipes out top→bottom 99.43–99.55. Character: right third, waist-up, head ≈550px tall, arm horizontal at eye level pointing at the middle of the glyph (fingertip ≈(730,430)), star-pupil eyes, open mouth with fang, a solid near-black offset 'sticker' shadow ≈70px to the left; continuous Live2D idle (head tilt/turn, hair sway). Exit 99.43–99.55: the glyph's strips jump up and smear horizontally (motion blur), then cut. No global camera zoom.",
+    "ours": "Duller orange #E0903A; faint outline 'CLAUDE' (18% opacity) drifting, an outline '神' and thin circles/curve at 35%. '神' (Dela Gothic One) is only ≈380px tall at x≈90–530 with a shallow ≈20px extrusion and a scale-slam pop at 97.95. No slice build or exit, no spark lines. The 'DALA DA DA' label is there (good) but about half size. ch_point sprite: glossy AI-anime rendering with a halo, arm pointing downward (fingertip ≈(775,660)), a static image with a 5px sine bob and no offset shadow. The whole frame punches in 3.5% on beats. 神 is replaced by PIKO at 99.20, ≈0.35s before the original's 99.57 cut.",
+    "missing_or_wrong": [
+     "Title glyph is about half the size of the original (380px vs ≈710px); the extrusion is ≈20px vs ≈90px; it is not cropped by the frame edge",
+     "No slice-glitch build-in at 98.10 and no slice+smear exit at 99.43–99.55; ours uses a generic scale pop",
+     "No white zig-zag spark lines on the hit",
+     "No black/charcoal bar hand-off from '人は' (97.93–98.07)",
+     "Character has no hard offset drop-shadow (a signature of every orange shot)",
+     "Character is a static sprite; the original head tilts/turns, hair sways and the body leans continuously",
+     "Pointing hand aims at the lower half of the text instead of horizontally at eye level",
+     "Background orange is desaturated (#E0903A vs #EC9B24); the decor is different (CLAUDE outline text and circles instead of thin angular line doodles)",
+     "Global 3.5% punch-in on beats does not exist in the original; it makes the shot feel cheap",
+     "PIKO cut ≈0.37s early (99.20 vs 99.567)",
+     "Character art style (glossy gradients, heavy brown lineart, almond eyes) does not match the flat, matte Live2D look"
+    ],
+    "fix_recommendation": "Chorus.tsx: set the bg to #EC9B24 and replace Decor with 2–3 static thin white polyline doodles (3px, 90% opacity) behind the character; drop the `cam` beat punch-in. Render 神 in a heavy blocky CJK face (try ZCOOL QingKe HuangYou, already loaded as F_BLOCK), font-size ≈780px, x≈40, y≈60, so it is cropped by the left edge. Replace extrude() with a deep block shadow: 60–90 one-px steps toward (-1,+0.45) in #8A8A8A, or a single offset copy plus a skewed polygon. Write a SliceIn/SliceOut helper: 6 clip-path strips, each translated by rand(±150px) on frames 0–1, then ±20px on frame 2, then 0. For the exit, strips move up 40–120px with a horizontal blur(8px) smear over 3 frames. Add a 2-frame white zig-zag SVG spark near the fingertip at 98.10. Retime: T.piko = t(2.57) (99.57s) and DALA wipe-out 99.43–99.55. Character: add a black offset shadow (the same sprite with filter: brightness(0) opacity(.85), translated (-70px, +10px), drawn behind it) and replace the bob with layered idle motion (see global notes). Re-pose so the arm points horizontally at eye level (fingertip y≈430).",
+    "severity": "high",
+    "style_differences": "Original = flat poster graphics: giant, deeply extruded type that bleeds off-frame, plus a matte, flat-shaded Live2D character with a sticker shadow. Ours = mid-size type with a thin drop extrusion, busy low-contrast decor and a glossy AI-anime sprite; the character and the type do not feel like one design system."
+   },
+   {
+    "time_range": "99.55–102.47 (scat words PIKO → word 2 'BIBO', 3D letters + BALA labels)",
+    "original_elements": "Scat words are real 3D extruded slab letters (geometric heavy caps, ≈500–550px tall, white faces, grey #8C8C8C side walls ≈100px deep). Each letter is rotated individually around Y, so some letters are seen edge-on and read as glyph fragments ('P ▸◂ O', 'Δ ] O'). They are partly cropped by the frame and sit behind the pointing hand. The whole group drifts and rotates slowly in 3D during the hold (camera orbit), so the visible extrusion changes from frame to frame. Behind them is a ghost copy of the word as thin white outline letters (2–3px stroke), larger and cropped at the top. PIKO snaps in at 99.567; the word changes at ≈101.0. Label 'BALA BA BA BA' (opaque charcoal box ≈416×150px, light condensed caps ≈70px cap height, x≈222–638 y≈605–755, overlapping the bottom of the letters) types on letter by letter twice (≈99.95–100.5 and 101.5–101.9). Exit at 102.47: letters split vertically (some up, some down) and vanish in 1–2 frames. The character moves continuously (Live2D): clearly different head tilt/turn, body lean and hair positions at 99.8/100.4/101.0/101.6.",
+    "ours": "GlitchWord: flat 2D 'PIKO'/'BIBO' in Dela Gothic One, ≈245px tall and ≈1060px wide, three horizontal slices that jitter ±26px every 3 frames for the WHOLE hold, a 1.35→1 scale pop, and an offset outline ghost. BALA label in Oswald 44px (≈300×77px box, about half size). PIKO 99.20–100.90, BIBO 100.90–102.35. Static sprite with bob plus a global punch-in.",
+    "missing_or_wrong": [
+     "No 3D extrusion, no per-letter Y rotation and no slow camera orbit, so the 'alien' half-legible look is lost; ours reads as plain flat words",
+     "Letters are less than half the original height and never cropped by the frame",
+     "Constant 3-frame slice jitter for the whole hold looks cheap; the original holds smooth and stable and only glitches on entry/exit",
+     "No depth layering: in the original the letters sit behind the character's hand",
+     "Exit choreography missing (letters split up/down at 102.47)",
+     "Ghost outline is a generic offset copy instead of a large outline copy cropped at the top",
+     "BALA label is about half size, with a heavier font weight than the original's thin light condensed caps",
+     "Character has no Live2D motion (head, hair, body)",
+     "Timing: PIKO 0.37s early; word 2 ≈0.1s early; words end 0.12s early (102.35 vs 102.47)"
+    ],
+    "fix_recommendation": "Write a Text3D component. Option A (pure CSS): perspective 1400px; each letter is a preserve-3d stack: a white face plus 30–40 layers translateZ(-i*3px) in #8C8C8C darkening to #6E6E6E, with per-letter rotateY chosen per word (e.g., P -15°, I 80°, K -78°, O 10°) so 1–2 letters go edge-on. Animate the group's rotateY ±8° and rotateX ±4° across the hold with Easing.inOut, plus a 20–40px drift. Option B: @remotion/three with TextGeometry (depth ≈0.2em, a MeshBasic white face and grey sides, an orthographic-ish camera that orbits slowly). Letter height ≈520px, laid out so letters touch or cross the left/top edges. Z-order: letters above the bg, character above the letters. Entrance: a 0–1-frame snap with 2 frames of directional blur. Exit: alternate letters translate ±150px vertically over 2 frames with blur, then cut. Remove the per-3-frame jitter. Ghost: the same word as 3px white stroke, ×1.3 scale, offset up-right, cropped at the top, static. Label: Oswald 300, ≈76px, padding 18×28, opaque #2B2B2B, typed at 1 char/frame. Retime in Chorus.tsx: T.piko = t(2.57), T.bala1 = t(2.95), T.bibo = t(4.0), T.bala2 = t(4.5), word exit t(5.47).",
+    "severity": "high",
+    "style_differences": "Original: dimensional, kinetic typography with real perspective, the dominant visual energy of the chorus. Ours: flat stamped text with jitter; the type does not move in space and the font differs (a slab-like Dela Gothic vs clean geometric caps)."
+   },
+   {
+    "time_range": "102.47–102.90 (exit to the professor vignette)",
+    "original_elements": "102.47: the words split out. 102.50–102.67: the character is alone on clean orange with a small anticipation (arm lifts a bit, head turns). 102.67: the professor and suit-man begin to cross-dissolve in (semi-transparent, behind her). 102.70–102.83: the character drops straight down out of frame (≈6 frames, ease-in) with a faint ghost/motion trail. 102.83–102.90: the figures reach full opacity. There is never an empty frame.",
+    "ours": "Words end at 102.35. At 102.367 there is one fully BLANK orange frame (no character, no figures, only decor). The scientist_suit sprite then fades/pops in 102.40–102.50. The character simply disappears (hard cut).",
+    "missing_or_wrong": [
+     "Blank-frame blink at 102.367 (visible defect)",
+     "No character drop-out or anticipation move; she is cut away",
+     "No overlap/cross-dissolve between the character and the figures",
+     "Vignette starts ≈0.3s early (102.37 vs 102.67)"
+    ],
+    "fix_recommendation": "Chorus.tsx: keep the pointing character mounted until t(5.83) (102.83). Add a pre-drop lift (translateY 0→-25px over 102.50–102.67), then a drop: translateY → +1100px over 102.70–102.83 with Easing.in(Easing.cubic), plus two trailing copies at 30%/15% opacity lagging 1–2 frames (ghost trail). WideScientist opacity 0→1 over 102.67–102.90, rendered BEHIND the character. Make the showPoint and showWide windows overlap so no frame is empty.",
+    "severity": "med",
+    "style_differences": "Original transitions are character-driven, with overlap and motion trails; ours are hard cuts with a gap."
+   },
+   {
+    "time_range": "102.90–103.70 (professor & suit-man vignette, bubble, 本/本当)",
+    "original_elements": "Plain orange bg with no decor. Two LARGE flat-vector figures with NO outlines, muted soft colors and subtle grain. (1) A short bald professor with grey side tufts, round glasses and a distressed wavy mouth, wearing a white lab coat with lavender-grey shading over a dark grey sweater and black trousers, holding a CAT-TEASER wand (a stick with a feather on a string, the cat gag). x≈540–830, height ≈770px. (2) A taller faceless man with a brown bowl-cut head (no eyes, only an 'o' mouth), navy suit and blue tie, making an open-palm talking gesture. x≈970–1340, height ≈780px. A cream speech bubble (#F5EFE2) with a right-pointing tail sits above the professor; it fades in 102.90–103.0, then alien glyphs type in one at a time: 'Δ' (103.0) → 'Δ ஃ' (103.25) → 'Δ ஃ ◎' (103.5). Two red-orange hand-drawn '??' pop above the professor at ≈103.2 with a slight bob. Lyric text '本' (103.5) → '本当' (103.68): flat WHITE heavy blocky glyphs with no extrusion, ≈190px, centered between the figures, with slice offsets on parts of the glyphs.",
+    "ours": "scientist_suit.webp: black-outlined clip-art figures. The professor has a full neutral face and a pointer stick; the businessman has a full smiling face and a walking/handshake pose. Both are small (≈560px) and crammed together at center (x≈750–1200). The bg keeps the CLAUDE outline and circle decor. Bubble at 102.60 holds a static Claude starburst only, with no glyph typing. No '??'. '本当？' pops all at once at 103.10 in Dela Gothic with grey extrusion.",
+    "missing_or_wrong": [
+     "Figure style is wrong: black outlines and clip-art look instead of soft no-outline flat vector with grain",
+     "Figures are about 0.7× size and badly placed (crammed center, touching) vs the original's two well-separated large figures",
+     "The faceless bowl-head businessman and the dismayed professor expression (the joke) are lost",
+     "The gag prop (cat-teaser wand) is lost; ours is a generic pointer",
+     "Bubble glyphs don't type progressively (Δ → Δஃ → Δஃ◎); ours shows a static logo",
+     "Red '??' marks missing",
+     "Lyric text appears at once instead of per sung syllable (本 → 本当); it has extrusion instead of flat white and no slice glitch",
+     "Busy decor remains in what should be a clean orange stage",
+     "Timing: bubble 0.3s early; text 0.4s early"
+    ],
+    "fix_recommendation": "Regenerate both figures as flat vector with no lineart (fills only, one shade tone, slight noise texture), matching the original sizes and positions (professor ≈770px tall centered x≈685; suit-man ≈780px centered x≈1155, both feet on y≈1000). Keep the faceless bowl-cut head. Give the professor an equivalent gag prop for the Claude version (e.g., dangling a 'prompt' card on a string like a cat teaser, or keep the feather wand as a nod). Bubble: #F5EFE2 ellipse 290×220 at (670–960, 85–305) with a right tail; glyphs typed at t(6.0)/t(6.25)/t(6.5), with the Claude ✳ as the first glyph if desired. Add a '??' SVG (#E0503A, 2px light outline) at (480–580, 300–410), popping at t(6.2) with a ±4px bob. Text: render the sung syllables progressively at t(6.5)/t(6.68)/t(6.88), flat #FFFFFF, no textShadow, ≈190px blocky font, with a SliceIn on each new glyph. Hide Decor during WideScientist.",
+    "severity": "med",
+    "style_differences": "Original vignette = soft, infographic-like flat vector on clean orange. Ours = outlined stock clip-art on a busy background, smaller and less readable as a gag."
+   },
+   {
+    "time_range": "103.68–104.10 (character rises over the vignette; 本当に)",
+    "original_elements": "At 103.68 the character rises from below the bottom-left, head first, eyes closed and singing, and reaches position by 103.88 (≈6 frames, ease-out) while the vignette stays visible. '本当に' completes at 103.88, overlapping her. 103.95–104.3: the figures and bubble fade out (brownish semi-transparent) under the next text.",
+    "ours": "At 103.867 there is a BLANK orange frame (vignette removed, character not yet in). The character slides in horizontally from the left (700px) over 103.85–104.15. '絶対に' (lyric replacement is fine) pops at 103.85 with grey extrusion.",
+    "missing_or_wrong": [
+     "Blank-frame blink at 103.867 (visible defect)",
+     "Entry direction wrong: the original rises vertically from the bottom-left, ours slides horizontally",
+     "No overlap: the original keeps the figures on screen and fades them out under the singer",
+     "Per-syllable text reveal missing; the text uses extrusion instead of flat white"
+    ],
+    "fix_recommendation": "Chorus.tsx: mount ch_sing at t(6.68) with enterFrom='bottom' (translateY +700→0 over 6 frames, Easing.out(cubic)). Keep WideScientist rendered until t(7.3) with opacity 1→0 over t(6.95)–t(7.3). Remove the gap between the windows. Lyric text: progressive syllables, flat white, slice glitch on each new glyph.",
+    "severity": "med",
+    "style_differences": "Original layering is continuous (A over B, then B fades); ours swaps scenes with a blank frame in between."
+   },
+   {
+    "time_range": "104.08–105.65 (そう + black bar + NYA NYA NYA; singing pose)",
+    "original_elements": "Character on the left, waist-up, BOTH fists at the chest ('ganbare/praying' pose). Eyes closed in dreamy downward arcs, small 'o' mouth with a cat fang, big round flat blush, slightly worried brows. The head sways side to side, mouth shapes change with the lyrics, hair has physics, and the black offset shadow is present. 'そう': huge FLAT white heavy rounded kana with no extrusion, ≈405px tall × 1020px wide (x≈830–1850, y≈330–735), slightly skewed. It slides in from the right in ≈3 frames (104.08–104.15) while a charcoal rectangle #2A2A2A behind the lower half of the glyphs expands from a thin vertical bar into a full bar (x≈940–1770, y≈370–705) by 104.18. Slice offset on う. Vertical label 'NYA NYA NYA' types on 104.6–104.9 at the left edge of そう. Thin white outline doodles (rounded rectangles and a big 'S'-like curve, 3px) appear behind the character at the bottom-left from 104.25. Exit: 105.35–105.55 the bar morphs (shrinks horizontally, extends upward) and the label erases; at 105.58 そう exits with a horizontal motion-blur smear; 105.62–105.65 empty.",
+    "ours": "ch_sing_closed: one raised fist, squeezed '>_<' eyes with ANGRY furrowed brows and a wide-open shouting mouth. It reads as yelling, not dreamy singing. Static, with a 7px bob and no shadow. 'そう' in Dela Gothic with a ≈21px grey extrusion, ≈320px tall × 750px wide, NO black bar, popping in at 104.30 (0.22s late). HALLELUJAH vertical label at 104.55 (good concept, but small and brownish while fading). The decor is CLAUDE outline text and circles instead of the doodles.",
+    "missing_or_wrong": [
+     "Signature black rectangle behind そう (and its expand-from-thin-bar animation) is missing",
+     "そう has a grey extrusion instead of the original's flat white; it is ≈75% of the size; no slide-in from the right; no slice offset",
+     "Character pose and expression are wrong: one fist and angry shouting face vs two fists with a soft, dreamy, eyes-closed 'o' mouth and fang",
+     "No head sway, lip-sync mouth shapes or hair physics",
+     "No offset shadow",
+     "White outline doodles behind the character are missing",
+     "Exit choreography missing (bar morph, label erase, motion-blur smear)",
+     "Timing: そう late by 0.22s (T.sou should be ≈t(7.08))"
+    ],
+    "fix_recommendation": "Chorus.tsx: BigText 'そう' with shadow='none', font-size ≈430px, a slight skewX(-4deg), slide-in translateX +500→0 over 3 frames from t(7.08). Behind it, a #2A2A2A rect whose width animates 30px→830px over t(7.08)–t(7.18), anchored at x≈1355 center, spanning y≈370–705. At t(8.35)–t(8.55) morph it to 120×420px going upward, then at t(8.58) exit the word with translateX -200px + blur(12px) over 2 frames. Label NYA→HALLELUJAH: Oswald 300, ≈70px, opaque #2B2B2B. Add static white 3px stroke doodles (two rounded rects + an S-curve) at x≈0–1050, y≈580–960 behind the character from t(7.25). Redraw the singing pose in the new persona style: two fists at the chest, eyes-closed arcs, small 'o'/'a' mouth sprites swapped on syllables, soft worried brows.",
+    "severity": "high",
+    "style_differences": "Original is graphic and high-contrast (white type with a black bar on orange) with a cute, calm singer. Ours has grey-shadowed type and an aggressive-looking glossy sprite."
+   },
+   {
+    "time_range": "105.65–108.10 (3D words #3/#4: mirrored 'O/P', 'X/M' + BALA / NALA labels)",
+    "original_elements": "At 105.68 the 3D letters FLY IN from the top-right with rotation and settle by ≈105.8: an 'O' plus a mirrored 'P' seen from behind (the word reads backwards), huge (≈520px), with deep grey extrusion. Large white outline ghost letters ('O'/'8' shapes) sit behind them. The BALA BA BA BA label (charcoal, large) types on 106.2–106.5, overlapping the bottom of the letters. 107.10–107.17: the letters split apart vertically (O up, P down) and the label slides down, all with motion blur. 107.20–107.23: empty. 107.27: the next word ('X' + edge-on letter + 'M') snaps in. The NALA NA NA NA label types on 107.7–108.25. The character keeps singing with head sway; the doodles stay.",
+    "ours": "Flat BIDO (105.65) and NINO (107.15) in Dela Gothic, ≈290px, with 3-slice jitter for the whole hold and a scale pop. Small labels (BALA at 106.2, NALA at 107.85). No fly-in/fly-out choreography, no outline ghost of the word (only the generic CLAUDE outline).",
+    "missing_or_wrong": [
+     "No 3D letters, no fly-in from the top-right with rotation, no backwards/mirrored letters",
+     "No split-apart exit with blur and no 1–2-frame empty beat between words",
+     "Outline ghost letters behind the word are missing",
+     "Labels about half size; the NALA label starts 0.15s late; NINO starts 0.12s early",
+     "Character static (no sway or lip-sync)"
+    ],
+    "fix_recommendation": "Reuse Text3D. Entrance: translate(+600px,-500px)→0, rotateY 90°→target and rotateZ -20°→0 over 4 frames with Easing.out(cubic) plus directional blur. Choose per-letter rotations that show one letter from behind (rotateY ≈170–190°). Exit: vertical split ±180px over 2 frames, the label translating +60px, followed by an empty frame. Ghost outline copy ×1.3, 3px white stroke, static. Retime: T.bido = t(8.68), T.bala3 = t(9.2), word-3 exit t(10.10)–t(10.17), T.nino = t(10.27), T.nala = t(10.7).",
+    "severity": "high",
+    "style_differences": "Same as shot 2: the original type is dimensional and choreographed; ours is flat and jittery."
+   },
+   {
+    "time_range": "108.10–108.50 (CRT scanlines → white flash)",
+    "original_elements": "108.10–108.33: horizontal CRT stripes (≈25px period, darker-orange bands) over the orange BACKGROUND only (not over the character or letters). 108.37–108.47: the bg flashes to near-white #F2F2F2 for 4 frames; the white letter faces disappear into it so only the grey extrusions show; the label stays.",
+    "ours": "Nothing: continuous orange until 108.60, then black.",
+    "missing_or_wrong": [
+     "No scanline beat",
+     "No white flash beat (the letter faces disappearing into white is a nice touch)"
+    ],
+    "fix_recommendation": "Add a bg-only overlay for t(11.1)–t(11.35): repeating-linear-gradient(0deg, rgba(0,0,0,.10) 0 12px, transparent 12px 25px), drifting 2px/frame. Then set the bg color to #F2F2F2 for t(11.37)–t(11.47) and #000 from t(11.5). Keep the 3D letters with white faces so they vanish into the white bg.",
+    "severity": "med",
+    "style_differences": "Original uses rhythmic bg-color beats; ours has none."
+   },
+   {
+    "time_range": "108.50–109.47 (black break; character sinks)",
+    "original_elements": "108.50: bg black with faint horizontal noise streaks. The 3D letters and label persist 3–4 frames, flying apart (X up-left, M down-right), and are gone by 108.63; faint outline ghosts fade out by 108.67. The character stays on black with her offset shadow, now dark grey #2A2A2A, and keeps idling. 109.10–109.30: she sinks straight down out of frame (ease-in). 109.33–109.47: pure black.",
+    "ours": "Black from 108.60 (≈0.1s late); text cut instantly. ch_sing_closed stays (no shadow, sine bob). An extra ch_peek mini-character pops up at the bottom-right at 109.0; it is not in the original and reads as clutter. Hard cut to the war room at 109.40; no pure-black beat.",
+    "missing_or_wrong": [
+     "Letters should linger and fly apart on black for ≈4 frames",
+     "Character shadow (dark grey on black) missing",
+     "Character should sink out 109.10–109.30; ours never exits",
+     "Extra ch_peek element not in the original",
+     "Pure-black beat 109.33–109.47 missing",
+     "Subtle black noise texture missing",
+     "Timing 0.1s late"
+    ],
+    "fix_recommendation": "Video.tsx: end chorusC at 108.50 and start the singer scene there. Ending.tsx SingerScene pre-roll: letters fly apart (±200px, blur) t=0–4 frames; ch_sing on #050507 with a dark-grey offset shadow, idle until 109.07, then translateY 0→+1100px over 109.10–109.30 (Easing.in). Delete the ch_peek <Img>. Pure black 109.33–109.47. Optional: 6–10 faint 1–2px dark-grey horizontal streaks flickering.",
+    "severity": "med",
+    "style_differences": "Original: a clean dramatic pause. Ours: an extra gag sprite and no exit, which dilutes the beat."
+   },
+   {
+    "time_range": "109.47–109.73 (wave-warp reveal of the war room)",
+    "original_elements": "The war room is revealed through a heavy sinusoidal horizontal wave displacement (amplitude ≈150px, wavelength ≈200px vertically, phase scrolling) with smeared colors. RGB chromatic fringes appear on the last 3 frames (109.63–109.70), and the image resolves to a clean frame at 109.73.",
+    "ours": "Hard cut at 109.40. The cursor bug then starts (see next shot).",
+    "missing_or_wrong": [
+     "Wave-warp transition missing",
+     "RGB-split frames missing",
+     "Cut happens 0.33s early"
+    ],
+    "fix_recommendation": "Wrap the war-room layer in a WaveWarp effect for 109.50–109.73: either an SVG filter (feTurbulence type='turbulence' baseFrequency='0 0.006', feDisplacementMap scale 300→0 with Easing.out), or deterministic strips (60 horizontal slices, translateX = A·sin(y/200·2π + frame·0.9), A: 150→0). Add RGB split (three copies with mix-blend-mode: screen, red/blue offset ±8px) on the last 3 frames.",
+    "severity": "med",
+    "style_differences": "Original has a psychedelic 'melt' transition; ours has a plain cut."
+   },
+   {
+    "time_range": "109.73–114.10 (war room: 'Singer' + persona name)",
+    "original_elements": "Painterly, textured, dark-teal command room. A rounded-rectangle glass hologram board carries thin cyan-white line art (world-map outline, pie chart, two gauges, a two-human schematic, waveforms, formulas) that flickers with chromatic aberration. Top-left: a tilted ceiling panel with an orbit diagram and handwritten notes. Left: a dark rounded porthole/hatch door. Right: a corkboard with pinned papers and a tiny teal twin-tail chibi (Hatsune Miku-like) easter-egg poster. A volumetric spotlight cone falls from top center onto a warm red-brown table in perspective (#885C4D lit, #5A3432 shade), where the character casts a shadow. Four to six foreground 'pawn' committee figures (round heads, two antenna stalks, two dot eyes, warm grey #B09E98, half-lit by the spotlight) sit around the table. Grain, vignette and deep blacks (#0A0F1B). Character: SMALL and full-figure behind the table (head ≈190px), standing with both palms on the table, neutral/curious face, tail visible, subtle breathing and sway. Camera: a slow continuous pull-back (board width shrinks ≈15% over 5.5s) with parallax; pawns move more than the board and extra pawns enter at the frame edges. Text: 'Singer' is typed 110.50–110.77 in a white geometric extra-bold sans (≈60px glyph height, ≈290px wide) at CHEST level (y≈470) with an underscore cursor. A white block cursor blinks on the next line 110.90–111.03. The name is typed in chunks: 'deeps' (111.10) → 'deepseek_' (111.23) → done at 111.30. It is set in a chunky chiseled/cut-paper display face, pale ice-blue #DCE8F2, ≈275px tall and ≈1235px wide, with slightly uneven per-letter baseline and rotation and a soft shadow. A green scan-line glint crosses the table edge 111.23–111.5.",
+    "ours": "bg_hq.jpg: a flat-vector round bunker with riveted panels, windows showing clouds and stars, a ceiling lamp, and a neon-cyan curved screen (world map + bar charts) on the right. Black tombstone-shaped audience blobs with gold halos and no faces. A dark slate table. No grain, vignette, warm light or cast shadow; static camera. Character ch_present is bust-only and LARGE (head ≈300px) with a frowning face. The sprite bottom is a hard horizontal crop that shows as a seam above the table at y≈790. BUG: from 109.40 to 110.0 the blinking typing cursor '_' (Dela Gothic, 230px) is rendered before any letters and sits exactly over the character's EYES like a white censor bar; once 'Singer' appears it moves over her mouth. 'Singer' (Oswald 64px) pops at 110.0 ABOVE her head, on the halo. 'Claude' is typed at 1 letter per 3 frames from 110.4 in Dela Gothic with grey extrusion, ≈200px tall, centered on her face.",
+    "missing_or_wrong": [
+     "Visible defect: cursor bar over the eyes (109.40–110.0) and over the mouth afterwards",
+     "Visible defect: hard crop seam at the bottom of the ch_present sprite above the table",
+     "Background style mismatch: flat neon vector instead of a painterly, textured, moody room with warm/cool contrast",
+     "Missing props: glass hologram board with line art and chromatic flicker, ceiling orbit diagram, porthole door, corkboard + easter-egg poster, volumetric spotlight with the character's cast shadow on a warm table",
+     "Audience: faceless black blobs instead of half-lit pawn figures with antennae and dot eyes (the original's charm)",
+     "Character framing: should be small and full-figure standing behind the table (palms down); ours is a big cropped bust",
+     "No slow pull-back camera with parallax",
+     "No grain or vignette; no deep blacks",
+     "Text placement and fonts: 'Singer' should sit at chest level just above the name, in a geometric extra-bold; the name should be a chunky pale-ice-blue cut-paper style with a soft shadow (no grey extrusion), ≈1.5× wider",
+     "Typing rhythm: original types in chunks with a block cursor that blinks before the second line; ours types 1 char/3 frames from the start",
+     "Green scan-line glints missing",
+     "Timing: room appears 0.33s early; 'Singer' should be typed at 110.50, not popped at 110.0"
+    ],
+    "fix_recommendation": "Ending.tsx SingerScene: (1) Bug fix: render the '_' only after `typed > 0`, or only from SG(110.9) with the block-cursor style; never before. (2) Rebuild the room as layered art for multi-plane parallax: back wall + hologram board (thin line art in an SVG layer so chromatic aberration can be added with mix-blend-mode red/cyan copies ±3px flickering every 6–10 frames), mid layer (table with warm lit oval and a cast-shadow sprite), and front layer (pawn figures; for Claude, swap antennae for tiny halos but keep the round heads and dot eyes and add half-lit shading). Add a spotlight cone (radial/linear gradient, screen blend, 25% opacity). Apply grain (animated noise at 6–8%) and a vignette. Camera: scale the back layer 1.0→0.87 and the front layer 1.0→0.80 over 109.73–115.35, with x-spread on the pawns. (3) Character: a full-figure standing sprite with palms on the table, head ≈190px, centered at x≈960 with feet hidden by the table (table drawn ABOVE the character to hide any crop edge), plus idle breathing and blinks. (4) Text: 'Singer' at y≈440–500 in Montserrat/Poppins 800, ≈80px, white with shadow 0 3px 10px rgba(0,0,0,.5), typed 110.50–110.77 with '_'; block cursor (≈110×40px white) blinking at 110.90–111.03 at the line-2 start; name typed in chunks at 111.10/111.23/111.30. Use a chunky display font (Dela Gothic is acceptable if you remove the extrusion), color #DCE8F2, soft shadow, per-letter rotate ±4° and baseline ±10px, width ≈1100–1250px. (5) Add brief green scan glints (#4CFF6A, 6px plus blur glow) at the table edge at 111.23–111.5.",
+    "severity": "high",
+    "style_differences": "Original: cinematic, painterly, warm-vs-cool lighting, textured, with a small cute full-body character in a big moody room. Ours: flat, evenly lit, neon vector set, a huge cropped bust, and a text bug. This is the scene where the gap in craft is most obvious."
+   },
+   {
+    "time_range": "114.10–115.35 (backspace erase + green laser sweeps)",
+    "original_elements": "114.13–114.33: 'Singer' is backspaced letter by letter. 114.37: cursor at the end of 'deepseek_'. 114.40–114.60: the name is backspaced fast (deepseek → deeps → dee_ → d) with slight ghosting. 114.60–114.67: a bright green laser line (#4CFF6A core plus glow, ≈8px) sweeps across at chest height, with RGB split on the hologram lines and a horizontal double-image ghost on the left side. 114.70–115.00: lines reappear lower (table level) and at the top of the board in several passes. 115.03–115.33: clean room.",
+    "ours": "'Claude' and 'Singer' fade out via opacity 114.3–114.8 (no backspace). No laser. At 114.9 the frame is replaced by a full-screen pastel/beige horizontal-stripe glitch until 115.5.",
+    "missing_or_wrong": [
+     "Backspace deletion with cursor missing (the original treats text as typed and deleted)",
+     "Green laser sweeps, RGB split and ghost double image missing",
+     "Ours replaces the room ≈0.45s too early with an unrelated pastel stripe glitch"
+    ],
+    "fix_recommendation": "Ending.tsx: compute visible chars as a function of frame for the delete phase ('Singer' −1 char/frame from SG(114.13); name −2 chars/frame from SG(114.40)), keeping '_' at the end. Add a Laser component: a 1920×8px #4CFF6A div with box-shadow 0 0 18px 6px rgba(76,255,106,.7), at y≈545 for 114.60–114.67, y≈745 for 114.70–114.83, y≈175 at 114.87 and y≈745 for 114.93–115.0, with chromatic copies (#ff3b3b/#3b8bff at ±4px, 50% opacity). On 114.60–114.70 add a 30%-opacity duplicate of the left third offset +60px (ghost). Keep the room visible until 115.35; delete the stripe-glitch block.",
+    "severity": "med",
+    "style_differences": "Original: diegetic sci-fi scanner and typewriter logic. Ours: a generic opacity fade and a random glitch."
+   },
+   {
+    "time_range": "115.35–116.03 (vintage film transition to Earth)",
+    "original_elements": "115.37: one overexposed, desaturated pinkish frame with film grain and scratches. 115.40–115.50: the room returns, tinted (grain, slight sepia), with the green laser. 115.53: film burn, a white wavy vertical burn band over a sepia-washed frame. 115.57: a bleached white frame with pink/purple light leaks, vertical scratches and dust. 115.60–115.73: a film strip with sprocket holes slides past (brown, motion blur) with a jagged white burn edge. 115.77–115.80: bleached frames. 115.83–116.00: the Earth appears inside a sepia/brown, vignetted, scratched film frame. 116.03: hard cut to the clean Earth on black.",
+    "ours": "114.9–115.5: random pastel horizontal stripes (rgba bars on #CFC6BD). 115.5–116.0: beige #BDB5AC with grey dash bars. The Earth fades in from black 115.9–116.5.",
+    "missing_or_wrong": [
+     "The entire vintage-film language is missing: grain, scratches, dust, overexposure, sepia, light leaks, film-burn edge, sprocket-hole strip, Earth shown 'on film' then a hard cut to clean",
+     "Ours reads as a broken-signal glitch rather than old film; wrong concept",
+     "Earth entrance should be a hard cut at 116.03, not a fade"
+    ],
+    "fix_recommendation": "Build a FilmTransition sequence with this exact frame plan. Layers: grain (an animated noise PNG or SVG feTurbulence re-seeded per frame, overlay at 25–35%); 2–4 vertical scratch lines (1–2px, jittering x); dust specks (random dark dots); vignette; sepia (CSS filter sepia(.8) contrast(.85) brightness(1.25)); light leaks (radial gradients #F2B6C6 and #8E76C8, screen blend); a sprocket-strip SVG (brown #6B4A35 strip with rounded white holes) sliding 400px/frame with blur; and a burn-edge mask (a white wavy SVG path that sweeps). Show the Earth inside the sepia frame 115.83–116.00, then hard-cut to the clean Earth at 116.03. A licensed film-burn overlay clip could be used instead.",
+    "severity": "med",
+    "style_differences": "Original: analog nostalgia. Ours: digital glitch; the mood is wrong."
+   },
+   {
+    "time_range": "116.03–117.30 (Earth + credit typing 'Music & Video / 蒙德砍王')",
+    "original_elements": "A stylized PAINTERLY Earth: soft brush-stroke clouds, muted ocean ≈#3E5F9C, muted green/ochre land, night side on the LEFT with sparse yellow city dots, thin blue rim glow. Big (≈880px diameter), centered ≈(960,530), facing East Asia/Australia, nearly static, no lens flare. Typing: 'Music & Video' is typed 116.50–116.83 with an underscore cursor in a white geometric extra-bold sans (pale #E3EBF3, ≈60px glyph height), indented (starts x≈650). A white block cursor (≈110×40px) blinks at 116.90 on the second line. '蒙德砍王' is typed 117.10–117.23 (the last glyph with a short blur-in) in a HUGE heavy blocky CJK face (≈300px tall, x≈350–1570), pale blue-white #DCE6EF with a soft drop shadow, overlapping the globe. No logo.",
+    "ours": "A photoreal Blue-Marble Earth (Africa/Europe), smaller (≈700px), with an orange sun flare and anamorphic streak (stock-footage look) and the night side on the RIGHT; slow scale-up. 'Music & Video' in Oswald (condensed, light) pops in at 116.4. A Claude starburst plus '人是神' in Dela Gothic with heavy grey extrusion pops at 116.9; a 'Claude ver.' line follows at 117.6. Everything pops or fades; nothing is typed.",
+    "missing_or_wrong": [
+     "Earth style: photoreal plus lens flare clashes with the hand-painted look; it should be painterly and muted",
+     "Earth size ≈80% of the original; night side and region reversed",
+     "Typewriter reveal with underscore and block cursors missing",
+     "Font mismatch: Oswald condensed vs a wide geometric extra-bold; the title uses a hard grey extrusion instead of a flat pale fill with a soft shadow; the name should be ≈300px and span ≈1220px",
+     "Extra elements (logo, third line) break the clean two-line credit layout",
+     "Credit content differs from the original structure (see shot 15–16 notes)"
+    ],
+    "fix_recommendation": "Replace bg_earth.jpg with a painterly globe: paint or generate one, or post-process the current image (desaturate 35%, posterize/oil-paint filter, soften clouds). Remove the flare. Diameter ≈880px centered (960,530); the night side can stay on either side but keep it dark with sparse lights. Credit block: line 1 in Montserrat/Poppins 800 ≈80px, #E3EBF3, starting x≈650, y≈385; line 2 in a heavy blocky CJK face (try F_BLOCK ZCOOL QingKe HuangYou or Dela Gothic without extrusion) ≈300px, #DCE6EF, x≈350–1570, y≈460–760, textShadow 0 6px 18px rgba(0,0,0,.45). Type with '_' for Latin at ≈2 chars/frame and a white block cursor for the CJK line. If you want the logo or 'Claude ver.', put it on a separate card rather than in this one.",
+    "severity": "med",
+    "style_differences": "Original credits feel like part of the MV (typed, painterly). Ours look like a stock motion-graphics template."
+   },
+   {
+    "time_range": "117.30–123.98 (hold → backspace → Earth fade → 0.5s black)",
+    "original_elements": "The credit holds until 122.90. 122.98–123.32: backspace: 'Music & Vid_' → 'Music &_' → 'Music_' → 'Mus' → 'M_', and the name 蒙德砍王 → 蒙 _ with the block cursor. 123.25–123.45: the Earth fades to black. 123.45–123.98: ≈0.5s of pure black. 123.98: hard cut to the first black card.",
+    "ours": "The title card fades out 120.1–120.5. An EXTRA card '原曲 / 张卡斯《人是猫》' (bold Noto Sans, small) fades in on the Earth at 120.6 and stays until 124.0. The Earth fades 123.5–124.0. No backspace and no black beat; the next card crossfades at 124.0.",
+    "missing_or_wrong": [
+     "Backspace exit missing",
+     "Original has ONE credit on the Earth held for ≈6s; ours splits it into two cards with fades",
+     "0.5s pure-black pause before the cards is missing",
+     "Fades instead of hard cuts"
+    ],
+    "fix_recommendation": "Ending.tsx: hold the single Earth card 117.30–122.90; delete with cursors 122.98–123.32 (≈2 chars/frame); Earth opacity 1→0 over 123.25–123.45; pure black until 123.97; move the '原曲/原作' info into the black-card sequence.",
+    "severity": "low",
+    "style_differences": "Original pacing: type → hold → delete → silence → cut. Ours: crossfades."
+   },
+   {
+    "time_range": "123.98–131.23 (black credit cards)",
+    "original_elements": "Hard-cut cards on near-black (#0B0B0B with a faint dark grunge texture and vignette): 原作/张卡斯 (123.98–125.68), 模型来源/@ZipZipPipe (125.68–127.40), 音色参考/ssr大肥鱼音色 (127.40–129.27), 翻唱制作/星落落_oi (129.27–131.23). Two centered lines in white Source Han Sans / Noto Sans SC MEDIUM (not bold), large: line 1 ≈165px font-size (glyph height ≈175px), line 2 ≈135px. The block is centered at ≈(960,490). One role per card. No fades, no motion. The watermark persists.",
+    "ours": "改编参考 (124.0–126.5), 形象·音色参考 (126.5–129.0), 填词·动画·人声合成 (129.0–131.5), each with 8-frame fade in/out, in Noto Sans 800/700 at 92/80px (≈55% of the original size). Long 'A · B' multi-role lines, flat #08080A bg, block top at y=400. The watermark is gone after 115.5.",
+    "missing_or_wrong": [
+     "Hard cuts replaced by fades",
+     "Text about half size and too heavy (800 vs ≈500 weight); multi-role lines are cramped",
+     "Texture and vignette on the black bg missing",
+     "Card count and timing differ (original cuts at 123.98/125.68/127.40/129.27/131.23)",
+     "Structure differs: the original credits the character MODEL source and the VOICE timbre source on separate cards"
+    ],
+    "fix_recommendation": "Ending.tsx CARDS: one role per card, cut times [123.98, 125.68, 127.40, 129.27, 131.23], with no opacity ramp. Style: fontWeight 500, sizes 165px/135px, lineHeight 1.1, centered at (960,490). Add a faint grunge/noise texture (4–6%) and a vignette. Suggested content mirroring the original: 原作/张卡斯; 改编参考 (the cat/dragon fan versions); 形象参考/<the persona design source you settle on>; 音色/<voice model or source used>; 制作/<creator>.",
+    "severity": "low",
+    "style_differences": "Original: big, calm, medium-weight type with hard cuts. Ours: small bold type with fades."
+   },
+   {
+    "time_range": "131.23–134.10 (感谢观看 / 祝您天天好运)",
+    "original_elements": "Hard cut at 131.23 to '感谢观看 / 祝您天天好运' in the same white medium-weight style (≈150px), held to the end with the watermark.",
+    "ours": "Fade-in at 131.5 (0.27s late) with smaller bold text (≈65% size) on flat #08080A.",
+    "missing_or_wrong": [
+     "Late by 0.27s",
+     "Fade instead of a hard cut",
+     "Size and weight wrong; no texture"
+    ],
+    "fix_recommendation": "Hard cut at 131.23; fontWeight 500; ≈150px; the same textured near-black bg as the other cards; keep the watermark on screen to the end.",
+    "severity": "low",
+    "style_differences": "Minor typographic and pacing mismatch."
+   }
+  ],
+  "global_style_notes": "0) What the source is: the 'original' clip is the DeepSeek cat-maid cover (bilibili, uploader 星落落_oi). Its own end credits (123.98–131.23) list: Music & Video 蒙德砍王; 原作 张卡斯; 模型来源 @ZipZipPipe (a rigged character model); 音色参考 ssr大肥鱼音色; 翻唱制作 星落落_oi. The credits suggest the cover kept the original MV's backgrounds, typography and transitions almost 1:1 and swapped only three things: the character model, the singing voice and the name text ('deepseek'). That is the user's '很多东西没有保留' complaint: we should preserve every non-character element exactly and swap only the persona, the name and the voice. VOICE LEAD for the voice task: the cover credits its vocal timbre to 'ssr大肥鱼音色'. Search bilibili for this voice/model and similar 'AI翻唱 音色' sources before choosing the Claude voice.\n\n1) Character rendering (studied at 1080p, frames 98.6/100.5/104.6/106.0/110.25 and face crops):\n- Rig and motion: a Live2D-style rigged 2D model. Across 99.8→101.6 the head turns and tilts (≈±5°) with parallax deformation, long hair strands follow with physics lag, the torso leans, the ears move, and the mouth changes shape with the lyrics ('o'/'a' plus a cat fang). Eyes switch between open star-pupil and closed arcs. Each section uses a different arm pose: pointing at 98–102.8, both fists at the chest at 103.7–109.3, palms on the table in the war room. There is no squash-and-stretch and no bouncing; entrances and exits are straight vertical slides (rise from the bottom at 103.68, drop at 102.70, sink at 109.10) with ease and a faint motion trail, plus a small anticipation lift before the drop. The motion cadence is slightly stepped (duplicate frames every few frames, ≈18–25 unique fps). Measured idle motion in the head region averages ≈7–9 grey levels/frame of real deformation; ours is ≈4–7, and it is ONLY a whole-sprite sine translation. In the war room ours is ≈0.4 (static) vs ≈3.4 in the original.\n- Proportions: chibi-leaning Q版. Waist-up shots show a huge head; full body is ≈3 heads tall. The face is round and wide with a tiny chin; the eyes are very large and set LOW and wide; the nose is a dot; the mouth is small with a fang. Ours has more mature proportions (≈3.5–4 heads, a visible bust shape, a longer face).\n- Eyes: round, deep-blue iris lightening toward the bottom, a big yellow 4-point STAR pupil outlined in dark, and 1–2 small white highlights. A thick dark-navy upper lid line, minimal lower lash. Closed eyes are simple thick downward arcs with 2–3 lash flicks. Brows are thin, short, high and slightly worried. Ours: tall almond eyes with black winged liner, multi-ring gradient amber irises, several glossy highlights and sparkles, and angular angry brows. That reads 'gacha/AI anime', not cute.\n- Blush: big flat soft-edged peach ovals (≈#D58F8A at ~60%), no hatching. Ours: gradient blush with diagonal hatch lines and white sparkle dots.\n- Line art: thin (≈2–3px at 1080p), uniform and COLORED. Lines are dark navy (#2E345D) on hair and costume and a warm light brown on skin, with sparse interior lines. Ours: dark red-brown (#53170C) tapered lines, heavy and numerous. They make up ≈14% of our character's pixels, vs ≈6% for the original's darkest tone, and most of that 6% is the offset shadow, not lines.\n- Shading: flat cel shading with ONE shadow tone per material and no gloss bands, airbrush or rim light. The only gradient is the hair tips fading to a lighter cyan-blue. Original palette (k-means): navy #2E345D, mid-blue #5971A7/#4F608D, deep blue #35447A, warm white #EEE3E2, lavender-grey shade #C7B9CB/#9C99B8, skin #F3DBD8, skin shade #EBC5AD, blush #D58F8A, star #FFE066. It is matte, desaturated and cool, so the figure pops against the warm golden bg #EC9B24. Ours: saturated orange hair with glossy highlight bands, many intermediate tones, and orange on orange, which gives poor figure/ground separation.\n- Hard offset 'sticker' shadow: a solid near-black (#232023) silhouette copy of the character, offset ≈70px left (±20px vertical), on every orange shot. On black it becomes dark grey #2A2A2A. This is a key part of the look and is missing in ours.\n- Silhouette and branding: iconic, readable shapes (big cat ears with white fluff, a lace maid headband, an ahoge loop, ribbon bows, long wavy hair with curled tendrils) and the COMPANY LOGO front and center (the pixel whale on the apron). For Claude: make the halo plus one more bold silhouette element (e.g., the sunflower hair ornament enlarged and flattened) the icons, and put the flat orange Claude spark logo (#D97757) prominently on the chest/capelet like the whale. Simplify the embroidery into 1–2 flat motifs.\n- Recommendation for the persona redraw, keeping the user's reference traits (orange long hair, sunflower ornament, white blouse with black bow, white capelet with sunburst, black corset, book): redraw or regenerate in THIS rendering spec. Flat cel, colored thin lines, round big eyes with star or spark-shaped pupils, round flat blush, an optional fang, a 1:2.5–3 head ratio and no gloss. Use a darker burnt-orange/terracotta hair (#C8643A base, #8E3F2A shadow, lines #6B2E22) so she separates from the #EC9B24 bg, and add the black offset shadow. Deliver her as LAYERS (back hair, body, arms per pose, head, front hair, bangs, eyes open/closed, 3–4 mouth shapes, brows, halo, ornament) so Remotion can do Live2D-like motion: head rotate ±4–6° around the neck pivot, a hair layer lag via spring(), torso breathing scale 1–1.5%, a blink every 2–4s, and mouth shapes driven by the syllable timing we already have.\n\n2) Typography system in this range: (a) the title hanzi '猫' is giant (≈710px), off-frame, with a deep flat grey block extrusion (≈90px) and slice-glitch in/out. (b) Lyric kana and kanji (本当, 本当に, そう) are flat white with NO extrusion, slice offsets, and a charcoal bar behind そう. (c) Scat words are TRUE 3D extruded caps (≈520px) with per-letter rotation, camera drift, fly-in, split-out and a large outline ghost behind. (d) Labels: opaque #2B2B2B boxes with thin light condensed caps (≈70px cap height), typed on and wiped off, some vertical. (e) The war room uses 'Singer' in a geometric extra-bold plus a chunky cut-paper name in pale ice-blue #DCE8F2 with a soft shadow, typed and deleted with underscore and block cursors. (f) The Earth credit is typed and backspaced. (g) The black cards use Noto/Source Han Sans Medium, large, with hard cuts. Ours applies one recipe everywhere (Dela Gothic plus a thin grey extrude, scale-pop, fades), with sizes about 50–75% of the original.\n\n3) Motion and transition vocabulary to restore: slice-glitch builds; motion-blur smears; per-word 3D fly-in and split-out; typed labels; character rise/drop/sink with trails; bg-only CRT scanlines → a 4-frame white flash → black; a wave-warp with RGB split; a slow parallax pull-back; scanner lasers with RGB split; the vintage-film sequence (overexposure, scratches, light leaks, sprocket strip, burn edge, sepia) into a hard cut; typewriter in/out with cursors; and a 0.5s black pause before hard-cut cards. There is NO global beat punch-in; remove ours.\n\n4) Backgrounds and palette: chorus bg #EC9B24 (ours #E0903A is duller) with minimal thin white line doodles. The vignette shot is plain orange. The war room is painterly and textured, deep navy/teal (#0A0F1B–#4A767A), with a warm red-brown table and warm-grey pawns, so warm and cool contrast, plus grain and vignette. The Earth is painterly and muted. Cards are textured near-black. Ours mixes four unrelated styles (glossy AI-anime character, outlined clip-art figures, flat neon vector bunker, photoreal NASA Earth with a lens flare). That mix is the main reason it reads '粗糙'. Unify everything on flat matte vector for the orange scenes and painterly-textured art for the war room and Earth, as in the original.\n\n5) Concrete defects to fix immediately: blank frames at 102.367 and 103.867; a typing cursor rendered over the character's eyes 109.40–110.0 (then over her mouth), caused by the '_' showing while typed = 0 in Ending.tsx; a hard sprite-crop seam above the table (ch_present, 109.4–115); the extra ch_peek sprite at 109.0; the watermark disappearing at 115.5 while the original's stays to the end.\n\n6) Retiming table (original cut points, use in Chorus.tsx/Ending.tsx): 猫 in 98.10 / out 99.43–99.55; PIKO 99.567; word 2 ≈101.0; words out 102.47; vignette in 102.67–102.90 (character drops 102.70–102.83); bubble glyphs 103.0/103.25/103.5; ?? 103.2; 本 103.5; 本当 103.68 (character rises); 本当に 103.88; vignette out 103.95–104.3; そう + bar 104.08; NYA label 104.6; そう out 105.58; word 3 fly-in 105.68; BALA 106.2; word 3 out 107.10–107.17; word 4 107.27; NALA 107.7; scanlines 108.10–108.33; white 108.37–108.47; black 108.50; letters gone 108.63; character sinks 109.10–109.30; black 109.33–109.47; wave 109.50–109.70; war room 109.73; Singer typed 110.50–110.77; block cursor 110.90; name 111.10/111.23/111.30; Singer deleted 114.13–114.33; name deleted 114.37–114.60; lasers 114.60–115.0; film 115.37–116.0; clean Earth 116.03; 'Music & Video' typed 116.50–116.83; name typed 117.10–117.23; delete 122.98–123.32; Earth fade 123.25–123.45; cards 123.98 / 125.68 / 127.40 / 129.27 / 131.23.\n\nWorking files: comparison sheets in /tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad/gap_3/sheets/, 30fps transition strips in /tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad/gap_3/strips/, full-res frames, face crops (faces.jpg) and the pose/motion comparison (motion_compare.jpg) in /tmp/claude-0/-home-user-video/7984b287-e99e-540e-8a90-ff84f52fe86d/scratchpad/gap_3/full/."
+ }
+}

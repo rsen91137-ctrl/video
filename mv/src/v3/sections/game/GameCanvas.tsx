@@ -189,6 +189,29 @@ const drawCoins = (ctx: Ctx, cam: number, t: number) => {
   }
 };
 
+/** collision burst at the runner's front: red/white rays that grow for 4 anim frames */
+const impact = (ctx: Ctx, cam: number, t: number) => {
+  if (t < HIT_T - 1e-6 || t >= HIT_T + 5 / 24) return;
+  const k = Math.floor((t - HIT_T) * 24 + 1e-6);
+  const cx = Math.round(runnerX(HIT_T) - cam) + 8;
+  const cy = FEET_Y - 16;
+  const dirs = [
+    [1, 0],
+    [-1, 0],
+    [0, 1],
+    [0, -1],
+    [1, 1],
+    [-1, -1],
+    [1, -1],
+    [-1, 1],
+  ];
+  dirs.forEach(([dx, dy], i) => {
+    const len = (i < 4 ? 4 : 3) + k * 2;
+    for (let s = 2 + k; s < len + 2; s++) px(ctx, cx + dx * s, cy + dy * s, s % 2 ? "#FF5A47" : "#FFF1E0");
+  });
+  if (k < 2) rect(ctx, cx - 1, cy - 1, 3, 3, "#FFF1E0");
+};
+
 // ---------------------------------------------------------------- the canvas
 export const GameCanvas: React.FC<{ t: number; drawRunnerSprite: boolean }> = ({ t, drawRunnerSprite }) => {
   const ref = useRef<HTMLCanvasElement>(null);
@@ -211,6 +234,7 @@ export const GameCanvas: React.FC<{ t: number; drawRunnerSprite: boolean }> = ({
     drawCoins(ctx, cam, t);
     drawRunner(ctx, cam, t, drawRunnerSprite);
     shieldBubble(ctx, cam, t);
+    impact(ctx, cam, t);
     if (handle !== null && !released.current) {
       released.current = true;
       continueRender(handle);
