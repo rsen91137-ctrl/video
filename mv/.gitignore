@@ -16,3 +16,5 @@ public/audio
 public/fonts/*.ttf
 public/img/ref_sheet.jpg
 public/char
+# generated scene art (backgrounds, props, figures)
+public/gen

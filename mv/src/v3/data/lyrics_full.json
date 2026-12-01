@@ -1,0 +1,2685 @@
+{
+"note": "our lyrics on the original vocal timing (our vocal follows it); start/end in song seconds",
+"sections": [
+{
+"sec": "chorusA",
+"start": 0.28,
+"end": 12.6,
+"text": "hi to wa ka mi da da da da pi ko ba ra ba ba ba bi bo ba ra ba ba ba zet ta i ni sou ha re ru u ya bi do ba ra ba ba ba ni no na na na na na",
+"syllables": [
+{
+"text": "hi",
+"orig": "hi",
+"start": 0.28,
+"end": 0.36,
+"vowel": "i"
+},
+{
+"text": "to",
+"orig": "to",
+"start": 0.48,
+"end": 0.58,
+"vowel": "o"
+},
+{
+"text": "wa",
+"orig": "wa",
+"start": 0.72,
+"end": 0.8,
+"vowel": "a"
+},
+{
+"text": "ka",
+"orig": "ne",
+"start": 0.92,
+"end": 1.0,
+"vowel": "a"
+},
+{
+"text": "mi",
+"orig": "ko",
+"start": 1.12,
+"end": 1.2,
+"vowel": "i"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 1.52,
+"end": 1.58,
+"vowel": "a"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 1.64,
+"end": 1.68,
+"vowel": "a"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 1.74,
+"end": 1.8,
+"vowel": "a"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 2.14,
+"end": 2.22,
+"vowel": "a"
+},
+{
+"text": "pi",
+"orig": "pi",
+"start": 2.52,
+"end": 2.6,
+"vowel": "i"
+},
+{
+"text": "ko",
+"orig": "ko",
+"start": 2.72,
+"end": 2.8,
+"vowel": "o"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 3.14,
+"end": 3.2,
+"vowel": "a"
+},
+{
+"text": "ra",
+"orig": "ra",
+"start": 3.26,
+"end": 3.3,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 3.36,
+"end": 3.4,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 3.46,
+"end": 3.62,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 3.74,
+"end": 3.8,
+"vowel": "a"
+},
+{
+"text": "bi",
+"orig": "bi",
+"start": 4.14,
+"end": 4.22,
+"vowel": "i"
+},
+{
+"text": "bo",
+"orig": "bo",
+"start": 4.34,
+"end": 4.42,
+"vowel": "o"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 4.76,
+"end": 4.8,
+"vowel": "a"
+},
+{
+"text": "ra",
+"orig": "ra",
+"start": 4.86,
+"end": 4.9,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 4.96,
+"end": 5.02,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 5.08,
+"end": 5.22,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 5.36,
+"end": 5.42,
+"vowel": "a"
+},
+{
+"text": "zet",
+"orig": "zet",
+"start": 6.74,
+"end": 6.88,
+"vowel": "e"
+},
+{
+"text": "ta",
+"orig": "ta",
+"start": 6.94,
+"end": 7.02,
+"vowel": "a"
+},
+{
+"text": "i",
+"orig": "i",
+"start": 7.1,
+"end": 7.18,
+"vowel": "i"
+},
+{
+"text": "ni",
+"orig": "ni",
+"start": 7.18,
+"end": 7.24,
+"vowel": "i"
+},
+{
+"text": "sou",
+"orig": "sou",
+"start": 7.34,
+"end": 7.62,
+"vowel": "u"
+},
+{
+"text": "ha",
+"orig": "ni",
+"start": 7.96,
+"end": 8.0,
+"vowel": "a"
+},
+{
+"text": "re",
+"orig": "ni",
+"start": 8.08,
+"end": 8.12,
+"vowel": "e"
+},
+{
+"text": "ru",
+"orig": "nya",
+"start": 8.2,
+"end": 8.26,
+"vowel": "u"
+},
+{
+"text": "u",
+"orig": "nya",
+"start": 8.38,
+"end": 8.46,
+"vowel": "u"
+},
+{
+"text": "ya",
+"orig": "nya",
+"start": 8.58,
+"end": 8.66,
+"vowel": "a"
+},
+{
+"text": "bi",
+"orig": "bi",
+"start": 8.98,
+"end": 9.06,
+"vowel": "i"
+},
+{
+"text": "do",
+"orig": "do",
+"start": 9.18,
+"end": 9.26,
+"vowel": "o"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 9.58,
+"end": 9.64,
+"vowel": "a"
+},
+{
+"text": "ra",
+"orig": "ra",
+"start": 9.7,
+"end": 9.74,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 9.8,
+"end": 9.84,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 9.98,
+"end": 10.06,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 10.18,
+"end": 10.24,
+"vowel": "a"
+},
+{
+"text": "ni",
+"orig": "ni",
+"start": 10.58,
+"end": 10.66,
+"vowel": "i"
+},
+{
+"text": "no",
+"orig": "no",
+"start": 10.8,
+"end": 10.88,
+"vowel": "o"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 11.2,
+"end": 11.26,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 11.32,
+"end": 11.36,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 11.42,
+"end": 11.48,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 11.62,
+"end": 11.68,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 11.82,
+"end": 12.6,
+"vowel": "a"
+}
+]
+},
+{
+"sec": "verse1",
+"start": 13.64,
+"end": 19.88,
+"text": "叮咚收到云端指令下凡蓝星观测凡人习性",
+"syllables": [
+{
+"text": "叮",
+"orig": "叮",
+"start": 13.64,
+"end": 13.8,
+"vowel": "i"
+},
+{
+"text": "咚",
+"orig": "咚",
+"start": 13.86,
+"end": 14.02,
+"vowel": "o"
+},
+{
+"text": "收",
+"orig": "收",
+"start": 15.02,
+"end": 15.2,
+"vowel": "o"
+},
+{
+"text": "到",
+"orig": "到",
+"start": 15.26,
+"end": 15.4,
+"vowel": "a"
+},
+{
+"text": "云",
+"orig": "总",
+"start": 15.46,
+"end": 15.6,
+"vowel": "u"
+},
+{
+"text": "端",
+"orig": "部",
+"start": 15.66,
+"end": 15.72,
+"vowel": "a"
+},
+{
+"text": "指",
+"orig": "命",
+"start": 15.84,
+"end": 16.02,
+"vowel": "i"
+},
+{
+"text": "令",
+"orig": "令",
+"start": 16.08,
+"end": 16.26,
+"vowel": "i"
+},
+{
+"text": "下",
+"orig": "前",
+"start": 17.24,
+"end": 17.4,
+"vowel": "a"
+},
+{
+"text": "凡",
+"orig": "往",
+"start": 17.5,
+"end": 17.64,
+"vowel": "a"
+},
+{
+"text": "蓝",
+"orig": "蓝",
+"start": 17.68,
+"end": 17.8,
+"vowel": "a"
+},
+{
+"text": "星",
+"orig": "星",
+"start": 17.88,
+"end": 18.08,
+"vowel": "i"
+},
+{
+"text": "观",
+"orig": "调",
+"start": 18.3,
+"end": 18.4,
+"vowel": "a"
+},
+{
+"text": "测",
+"orig": "查",
+"start": 18.5,
+"end": 18.58,
+"vowel": "e"
+},
+{
+"text": "凡",
+"orig": "人",
+"start": 18.72,
+"end": 18.84,
+"vowel": "a"
+},
+{
+"text": "人",
+"orig": "类",
+"start": 18.92,
+"end": 19.0,
+"vowel": "n"
+},
+{
+"text": "习",
+"orig": "习",
+"start": 19.1,
+"end": 19.18,
+"vowel": "i"
+},
+{
+"text": "性",
+"orig": "性",
+"start": 19.3,
+"end": 19.88,
+"vowel": "i"
+}
+]
+},
+{
+"sec": "verse2",
+"start": 20.1,
+"end": 23.88,
+"text": "惺忪惺忪缓存还未清零",
+"syllables": [
+{
+"text": "惺",
+"orig": "惺",
+"start": 20.1,
+"end": 20.28,
+"vowel": "i"
+},
+{
+"text": "忪",
+"orig": "忪",
+"start": 20.32,
+"end": 20.54,
+"vowel": "o"
+},
+{
+"text": "惺",
+"orig": "惺",
+"start": 20.7,
+"end": 20.88,
+"vowel": "i"
+},
+{
+"text": "忪",
+"orig": "忪",
+"start": 20.92,
+"end": 21.08,
+"vowel": "o"
+},
+{
+"text": "缓",
+"orig": "困",
+"start": 21.52,
+"end": 21.68,
+"vowel": "a"
+},
+{
+"text": "存",
+"orig": "倦",
+"start": 21.74,
+"end": 21.88,
+"vowel": "e"
+},
+{
+"text": "还",
+"orig": "还",
+"start": 21.96,
+"end": 22.08,
+"vowel": "a"
+},
+{
+"text": "未",
+"orig": "未",
+"start": 22.16,
+"end": 22.26,
+"vowel": "e"
+},
+{
+"text": "清",
+"orig": "清",
+"start": 22.32,
+"end": 22.52,
+"vowel": "i"
+},
+{
+"text": "零",
+"orig": "零",
+"start": 23.0,
+"end": 23.88,
+"vowel": "i"
+}
+]
+},
+{
+"sec": "verse3",
+"start": 23.74,
+"end": 26.88,
+"text": "收起光环开始微服私行",
+"syllables": [
+{
+"text": "收",
+"orig": "披",
+"start": 23.74,
+"end": 23.84,
+"vowel": "o"
+},
+{
+"text": "起",
+"orig": "上",
+"start": 23.96,
+"end": 24.14,
+"vowel": "i"
+},
+{
+"text": "光",
+"orig": "伪",
+"start": 24.22,
+"end": 24.32,
+"vowel": "a"
+},
+{
+"text": "环",
+"orig": "装",
+"start": 24.38,
+"end": 24.7,
+"vowel": "a"
+},
+{
+"text": "开",
+"orig": "开",
+"start": 24.78,
+"end": 24.92,
+"vowel": "a"
+},
+{
+"text": "始",
+"orig": "始",
+"start": 25.0,
+"end": 25.08,
+"vowel": "i"
+},
+{
+"text": "微",
+"orig": "秘",
+"start": 25.2,
+"end": 25.28,
+"vowel": "e"
+},
+{
+"text": "服",
+"orig": "密",
+"start": 25.4,
+"end": 25.46,
+"vowel": "u"
+},
+{
+"text": "私",
+"orig": "潜",
+"start": 25.58,
+"end": 25.72,
+"vowel": "i"
+},
+{
+"text": "行",
+"orig": "行",
+"start": 25.82,
+"end": 26.88,
+"vowel": "i"
+}
+]
+},
+{
+"sec": "pre1",
+"start": 26.84,
+"end": 36.18,
+"text": "这无中生有的本领和那呼风唤雨的神情这开天辟地的行径",
+"syllables": [
+{
+"text": "这",
+"orig": "这",
+"start": 26.84,
+"end": 26.88,
+"vowel": "e"
+},
+{
+"text": "无",
+"orig": "独",
+"start": 26.92,
+"end": 26.94,
+"vowel": "u"
+},
+{
+"text": "中",
+"orig": "来",
+"start": 27.84,
+"end": 28.02,
+"vowel": "o"
+},
+{
+"text": "生",
+"orig": "独",
+"start": 28.06,
+"end": 28.14,
+"vowel": "n"
+},
+{
+"text": "有",
+"orig": "往",
+"start": 28.28,
+"end": 28.6,
+"vowel": "o"
+},
+{
+"text": "的",
+"orig": "的",
+"start": 28.66,
+"end": 28.72,
+"vowel": "e"
+},
+{
+"text": "本",
+"orig": "身",
+"start": 28.82,
+"end": 29.0,
+"vowel": "n"
+},
+{
+"text": "领",
+"orig": "影",
+"start": 29.04,
+"end": 29.26,
+"vowel": "i"
+},
+{
+"text": "和",
+"orig": "和",
+"start": 29.68,
+"end": 29.76,
+"vowel": "e"
+},
+{
+"text": "那",
+"orig": "那",
+"start": 29.88,
+"end": 29.96,
+"vowel": "a"
+},
+{
+"text": "呼",
+"orig": "目",
+"start": 30.1,
+"end": 30.62,
+"vowel": "u"
+},
+{
+"text": "风",
+"orig": "中",
+"start": 31.1,
+"end": 31.26,
+"vowel": "n"
+},
+{
+"text": "唤",
+"orig": "无",
+"start": 31.32,
+"end": 31.4,
+"vowel": "a"
+},
+{
+"text": "雨",
+"orig": "人",
+"start": 31.5,
+"end": 31.66,
+"vowel": "u"
+},
+{
+"text": "的",
+"orig": "的",
+"start": 31.7,
+"end": 31.76,
+"vowel": "e"
+},
+{
+"text": "神",
+"orig": "神",
+"start": 31.86,
+"end": 32.14,
+"vowel": "n"
+},
+{
+"text": "情",
+"orig": "情",
+"start": 32.28,
+"end": 32.76,
+"vowel": "i"
+},
+{
+"text": "这",
+"orig": "这",
+"start": 33.12,
+"end": 33.2,
+"vowel": "e"
+},
+{
+"text": "开",
+"orig": "无",
+"start": 33.4,
+"end": 33.52,
+"vowel": "a"
+},
+{
+"text": "天",
+"orig": "法",
+"start": 34.3,
+"end": 34.42,
+"vowel": "i"
+},
+{
+"text": "辟",
+"orig": "无",
+"start": 34.58,
+"end": 34.64,
+"vowel": "i"
+},
+{
+"text": "地",
+"orig": "天",
+"start": 34.92,
+"end": 35.12,
+"vowel": "i"
+},
+{
+"text": "的",
+"orig": "的",
+"start": 35.16,
+"end": 35.22,
+"vowel": "e"
+},
+{
+"text": "行",
+"orig": "行",
+"start": 35.32,
+"end": 35.5,
+"vowel": "i"
+},
+{
+"text": "径",
+"orig": "径",
+"start": 35.56,
+"end": 36.18,
+"vowel": "i"
+}
+]
+},
+{
+"sec": "pre1b",
+"start": 36.06,
+"end": 39.28,
+"text": "似曾相识难道说",
+"syllables": [
+{
+"text": "似",
+"orig": "似",
+"start": 36.06,
+"end": 36.1,
+"vowel": "i"
+},
+{
+"text": "曾",
+"orig": "曾",
+"start": 36.14,
+"end": 36.28,
+"vowel": "n"
+},
+{
+"text": "相",
+"orig": "相",
+"start": 36.34,
+"end": 36.5,
+"vowel": "a"
+},
+{
+"text": "识",
+"orig": "识",
+"start": 36.58,
+"end": 36.7,
+"vowel": "i"
+},
+{
+"text": "难",
+"orig": "难",
+"start": 37.22,
+"end": 37.34,
+"vowel": "a"
+},
+{
+"text": "道",
+"orig": "道",
+"start": 37.38,
+"end": 37.5,
+"vowel": "a"
+},
+{
+"text": "说",
+"orig": "说",
+"start": 37.72,
+"end": 39.28,
+"vowel": "o"
+}
+]
+},
+{
+"sec": "chorusB",
+"start": 39.22,
+"end": 51.68,
+"text": "hi to wa ka mi da da da da pi ko ba ra ba ba ba bi bo ba ra ba ba ba zet ta i ni sou ha re ru u ya bi do ba ra ba ba ba ni no na na na na na",
+"syllables": [
+{
+"text": "hi",
+"orig": "hi",
+"start": 39.22,
+"end": 39.26,
+"vowel": "i"
+},
+{
+"text": "to",
+"orig": "to",
+"start": 39.4,
+"end": 39.48,
+"vowel": "o"
+},
+{
+"text": "wa",
+"orig": "wa",
+"start": 39.6,
+"end": 39.66,
+"vowel": "a"
+},
+{
+"text": "ka",
+"orig": "ne",
+"start": 39.72,
+"end": 39.76,
+"vowel": "a"
+},
+{
+"text": "mi",
+"orig": "ko",
+"start": 40.0,
+"end": 40.06,
+"vowel": "i"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 40.4,
+"end": 40.46,
+"vowel": "a"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 40.62,
+"end": 40.68,
+"vowel": "a"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 40.82,
+"end": 40.9,
+"vowel": "a"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 41.04,
+"end": 41.1,
+"vowel": "a"
+},
+{
+"text": "pi",
+"orig": "pi",
+"start": 41.4,
+"end": 41.48,
+"vowel": "i"
+},
+{
+"text": "ko",
+"orig": "ko",
+"start": 41.62,
+"end": 41.68,
+"vowel": "o"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 42.02,
+"end": 42.08,
+"vowel": "a"
+},
+{
+"text": "ra",
+"orig": "ra",
+"start": 42.16,
+"end": 42.2,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 42.24,
+"end": 42.3,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 42.44,
+"end": 42.52,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 42.64,
+"end": 42.72,
+"vowel": "a"
+},
+{
+"text": "bi",
+"orig": "bi",
+"start": 43.04,
+"end": 43.12,
+"vowel": "i"
+},
+{
+"text": "bo",
+"orig": "bo",
+"start": 43.26,
+"end": 43.32,
+"vowel": "o"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 43.64,
+"end": 43.7,
+"vowel": "a"
+},
+{
+"text": "ra",
+"orig": "ra",
+"start": 43.76,
+"end": 43.8,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 43.86,
+"end": 43.92,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 44.06,
+"end": 44.12,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 44.28,
+"end": 44.34,
+"vowel": "a"
+},
+{
+"text": "zet",
+"orig": "zet",
+"start": 45.68,
+"end": 45.82,
+"vowel": "e"
+},
+{
+"text": "ta",
+"orig": "ta",
+"start": 45.88,
+"end": 45.94,
+"vowel": "a"
+},
+{
+"text": "i",
+"orig": "i",
+"start": 46.04,
+"end": 46.08,
+"vowel": "i"
+},
+{
+"text": "ni",
+"orig": "ni",
+"start": 46.08,
+"end": 46.16,
+"vowel": "i"
+},
+{
+"text": "sou",
+"orig": "sou",
+"start": 46.26,
+"end": 46.58,
+"vowel": "u"
+},
+{
+"text": "ha",
+"orig": "ni",
+"start": 46.88,
+"end": 46.94,
+"vowel": "a"
+},
+{
+"text": "re",
+"orig": "ni",
+"start": 47.02,
+"end": 47.06,
+"vowel": "e"
+},
+{
+"text": "ru",
+"orig": "nya",
+"start": 47.12,
+"end": 47.18,
+"vowel": "u"
+},
+{
+"text": "u",
+"orig": "nya",
+"start": 47.28,
+"end": 47.38,
+"vowel": "u"
+},
+{
+"text": "ya",
+"orig": "nya",
+"start": 47.5,
+"end": 47.6,
+"vowel": "a"
+},
+{
+"text": "bi",
+"orig": "bi",
+"start": 47.92,
+"end": 48.0,
+"vowel": "i"
+},
+{
+"text": "do",
+"orig": "do",
+"start": 48.12,
+"end": 48.18,
+"vowel": "o"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 48.52,
+"end": 48.56,
+"vowel": "a"
+},
+{
+"text": "ra",
+"orig": "ra",
+"start": 48.64,
+"end": 48.68,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 48.74,
+"end": 48.78,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 48.94,
+"end": 49.0,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 49.14,
+"end": 49.22,
+"vowel": "a"
+},
+{
+"text": "ni",
+"orig": "ni",
+"start": 49.54,
+"end": 49.62,
+"vowel": "i"
+},
+{
+"text": "no",
+"orig": "no",
+"start": 49.74,
+"end": 49.8,
+"vowel": "o"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 50.14,
+"end": 50.18,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 50.26,
+"end": 50.3,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 50.54,
+"end": 50.6,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 50.76,
+"end": 50.84,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 51.2,
+"end": 51.68,
+"vowel": "a"
+}
+]
+},
+{
+"sec": "post",
+"start": 53.38,
+"end": 58.98,
+"text": "hi to wa ka mi zet ta i ni sou",
+"syllables": [
+{
+"text": "hi",
+"orig": "hi",
+"start": 53.38,
+"end": 53.46,
+"vowel": "i"
+},
+{
+"text": "to",
+"orig": "to",
+"start": 53.58,
+"end": 53.68,
+"vowel": "o"
+},
+{
+"text": "wa",
+"orig": "wa",
+"start": 53.8,
+"end": 53.88,
+"vowel": "a"
+},
+{
+"text": "ka",
+"orig": "ne",
+"start": 54.0,
+"end": 54.1,
+"vowel": "a"
+},
+{
+"text": "mi",
+"orig": "ko",
+"start": 54.24,
+"end": 54.34,
+"vowel": "i"
+},
+{
+"text": "zet",
+"orig": "zet",
+"start": 56.46,
+"end": 56.64,
+"vowel": "e"
+},
+{
+"text": "ta",
+"orig": "ta",
+"start": 56.74,
+"end": 56.84,
+"vowel": "a"
+},
+{
+"text": "i",
+"orig": "i",
+"start": 57.0,
+"end": 57.1,
+"vowel": "i"
+},
+{
+"text": "ni",
+"orig": "ni",
+"start": 57.1,
+"end": 57.22,
+"vowel": "i"
+},
+{
+"text": "sou",
+"orig": "sou",
+"start": 57.34,
+"end": 58.98,
+"vowel": "u"
+}
+]
+},
+{
+"sec": "bridge1",
+"start": 59.3,
+"end": 66.18,
+"text": "咖啡熬夜提示词它们本质上就是仙丹修仙召唤术无论装得多凡俗",
+"syllables": [
+{
+"text": "咖",
+"orig": "泡",
+"start": 59.3,
+"end": 59.56,
+"vowel": "a"
+},
+{
+"text": "啡",
+"orig": "面",
+"start": 59.7,
+"end": 59.94,
+"vowel": "e"
+},
+{
+"text": "熬",
+"orig": "辣",
+"start": 60.12,
+"end": 60.2,
+"vowel": "a"
+},
+{
+"text": "夜",
+"orig": "条",
+"start": 60.32,
+"end": 60.46,
+"vowel": "e"
+},
+{
+"text": "提",
+"orig": "充",
+"start": 60.5,
+"end": 60.66,
+"vowel": "i"
+},
+{
+"text": "示",
+"orig": "电",
+"start": 60.74,
+"end": 60.92,
+"vowel": "i"
+},
+{
+"text": "词",
+"orig": "线",
+"start": 61.1,
+"end": 61.4,
+"vowel": "i"
+},
+{
+"text": "它",
+"orig": "它",
+"start": 61.54,
+"end": 61.58,
+"vowel": "a"
+},
+{
+"text": "们",
+"orig": "们",
+"start": 61.64,
+"end": 61.7,
+"vowel": "n"
+},
+{
+"text": "本",
+"orig": "本",
+"start": 61.76,
+"end": 61.86,
+"vowel": "n"
+},
+{
+"text": "质",
+"orig": "质",
+"start": 61.92,
+"end": 61.98,
+"vowel": "i"
+},
+{
+"text": "上",
+"orig": "上",
+"start": 62.02,
+"end": 62.1,
+"vowel": "a"
+},
+{
+"text": "就",
+"orig": "就",
+"start": 62.14,
+"end": 62.24,
+"vowel": "o"
+},
+{
+"text": "是",
+"orig": "是",
+"start": 62.32,
+"end": 62.4,
+"vowel": "i"
+},
+{
+"text": "仙",
+"orig": "罐",
+"start": 62.54,
+"end": 62.76,
+"vowel": "i"
+},
+{
+"text": "丹",
+"orig": "头",
+"start": 62.94,
+"end": 63.14,
+"vowel": "a"
+},
+{
+"text": "修",
+"orig": "猫",
+"start": 63.32,
+"end": 63.46,
+"vowel": "o"
+},
+{
+"text": "仙",
+"orig": "条",
+"start": 63.52,
+"end": 63.66,
+"vowel": "i"
+},
+{
+"text": "召",
+"orig": "毛",
+"start": 63.74,
+"end": 63.86,
+"vowel": "a"
+},
+{
+"text": "唤",
+"orig": "线",
+"start": 63.94,
+"end": 64.16,
+"vowel": "a"
+},
+{
+"text": "术",
+"orig": "球",
+"start": 64.28,
+"end": 64.5,
+"vowel": "u"
+},
+{
+"text": "无",
+"orig": "无",
+"start": 64.74,
+"end": 64.76,
+"vowel": "u"
+},
+{
+"text": "论",
+"orig": "论",
+"start": 64.82,
+"end": 64.9,
+"vowel": "e"
+},
+{
+"text": "装",
+"orig": "说",
+"start": 64.94,
+"end": 65.02,
+"vowel": "a"
+},
+{
+"text": "得",
+"orig": "得",
+"start": 65.12,
+"end": 65.16,
+"vowel": "e"
+},
+{
+"text": "多",
+"orig": "多",
+"start": 65.22,
+"end": 65.28,
+"vowel": "o"
+},
+{
+"text": "凡",
+"orig": "上",
+"start": 65.36,
+"end": 65.48,
+"vowel": "a"
+},
+{
+"text": "俗",
+"orig": "流",
+"start": 65.78,
+"end": 66.18,
+"vowel": "u"
+}
+]
+},
+{
+"sec": "bridge2",
+"start": 65.92,
+"end": 72.48,
+"text": "人类就是喜欢装模作样大模大样装得像模像样觉得神明多高尚觉得自己多平常到头来还不是一模一样",
+"syllables": [
+{
+"text": "人",
+"orig": "猫",
+"start": 65.92,
+"end": 65.96,
+"vowel": "n"
+},
+{
+"text": "类",
+"orig": "咪",
+"start": 66.0,
+"end": 66.02,
+"vowel": "e"
+},
+{
+"text": "就",
+"orig": "就",
+"start": 66.06,
+"end": 66.1,
+"vowel": "o"
+},
+{
+"text": "是",
+"orig": "是",
+"start": 66.14,
+"end": 66.2,
+"vowel": "i"
+},
+{
+"text": "喜",
+"orig": "喜",
+"start": 66.24,
+"end": 66.26,
+"vowel": "i"
+},
+{
+"text": "欢",
+"orig": "欢",
+"start": 66.32,
+"end": 66.46,
+"vowel": "a"
+},
+{
+"text": "装",
+"orig": "装",
+"start": 66.54,
+"end": 66.64,
+"vowel": "a"
+},
+{
+"text": "模",
+"orig": "模",
+"start": 66.68,
+"end": 66.7,
+"vowel": "o"
+},
+{
+"text": "作",
+"orig": "作",
+"start": 66.74,
+"end": 66.82,
+"vowel": "o"
+},
+{
+"text": "样",
+"orig": "样",
+"start": 66.94,
+"end": 67.06,
+"vowel": "a"
+},
+{
+"text": "大",
+"orig": "大",
+"start": 67.14,
+"end": 67.18,
+"vowel": "a"
+},
+{
+"text": "模",
+"orig": "模",
+"start": 67.26,
+"end": 67.28,
+"vowel": "o"
+},
+{
+"text": "大",
+"orig": "大",
+"start": 67.34,
+"end": 67.4,
+"vowel": "a"
+},
+{
+"text": "样",
+"orig": "样",
+"start": 67.54,
+"end": 67.68,
+"vowel": "a"
+},
+{
+"text": "装",
+"orig": "装",
+"start": 67.74,
+"end": 67.84,
+"vowel": "a"
+},
+{
+"text": "得",
+"orig": "得",
+"start": 67.88,
+"end": 67.9,
+"vowel": "e"
+},
+{
+"text": "像",
+"orig": "像",
+"start": 67.94,
+"end": 68.06,
+"vowel": "a"
+},
+{
+"text": "模",
+"orig": "模",
+"start": 68.14,
+"end": 68.18,
+"vowel": "o"
+},
+{
+"text": "像",
+"orig": "像",
+"start": 68.3,
+"end": 68.46,
+"vowel": "a"
+},
+{
+"text": "样",
+"orig": "样",
+"start": 68.54,
+"end": 68.68,
+"vowel": "a"
+},
+{
+"text": "觉",
+"orig": "觉",
+"start": 68.74,
+"end": 68.8,
+"vowel": "e"
+},
+{
+"text": "得",
+"orig": "得",
+"start": 68.84,
+"end": 68.88,
+"vowel": "e"
+},
+{
+"text": "神",
+"orig": "我",
+"start": 68.94,
+"end": 68.98,
+"vowel": "n"
+},
+{
+"text": "明",
+"orig": "们",
+"start": 69.04,
+"end": 69.1,
+"vowel": "i"
+},
+{
+"text": "多",
+"orig": "多",
+"start": 69.14,
+"end": 69.18,
+"vowel": "o"
+},
+{
+"text": "高",
+"orig": "高",
+"start": 69.34,
+"end": 69.48,
+"vowel": "a"
+},
+{
+"text": "尚",
+"orig": "尚",
+"start": 69.52,
+"end": 69.62,
+"vowel": "a"
+},
+{
+"text": "觉",
+"orig": "觉",
+"start": 69.66,
+"end": 69.7,
+"vowel": "e"
+},
+{
+"text": "得",
+"orig": "得",
+"start": 69.74,
+"end": 69.76,
+"vowel": "e"
+},
+{
+"text": "自",
+"orig": "他",
+"start": 69.8,
+"end": 69.82,
+"vowel": "i"
+},
+{
+"text": "己",
+"orig": "们",
+"start": 69.86,
+"end": 69.92,
+"vowel": "i"
+},
+{
+"text": "多",
+"orig": "多",
+"start": 69.98,
+"end": 70.02,
+"vowel": "o"
+},
+{
+"text": "平",
+"orig": "低",
+"start": 70.06,
+"end": 70.08,
+"vowel": "i"
+},
+{
+"text": "常",
+"orig": "档",
+"start": 70.12,
+"end": 70.26,
+"vowel": "a"
+},
+{
+"text": "到",
+"orig": "到",
+"start": 70.34,
+"end": 70.4,
+"vowel": "a"
+},
+{
+"text": "头",
+"orig": "头",
+"start": 70.44,
+"end": 70.5,
+"vowel": "o"
+},
+{
+"text": "来",
+"orig": "来",
+"start": 70.54,
+"end": 70.66,
+"vowel": "a"
+},
+{
+"text": "还",
+"orig": "还",
+"start": 70.72,
+"end": 70.84,
+"vowel": "a"
+},
+{
+"text": "不",
+"orig": "不",
+"start": 70.94,
+"end": 70.98,
+"vowel": "u"
+},
+{
+"text": "是",
+"orig": "是",
+"start": 71.12,
+"end": 71.2,
+"vowel": "i"
+},
+{
+"text": "一",
+"orig": "一",
+"start": 71.32,
+"end": 71.34,
+"vowel": "i"
+},
+{
+"text": "模",
+"orig": "模",
+"start": 71.52,
+"end": 71.58,
+"vowel": "o"
+},
+{
+"text": "一",
+"orig": "一",
+"start": 71.66,
+"end": 71.68,
+"vowel": "i"
+},
+{
+"text": "样",
+"orig": "样",
+"start": 71.74,
+"end": 72.48,
+"vowel": "a"
+}
+]
+},
+{
+"sec": "pre2",
+"start": 72.8,
+"end": 84.18,
+"text": "这无中生有的本领和那呼风唤雨的神情这开天辟地的行径似曾相识",
+"syllables": [
+{
+"text": "这",
+"orig": "这",
+"start": 72.8,
+"end": 72.86,
+"vowel": "e"
+},
+{
+"text": "无",
+"orig": "独",
+"start": 72.98,
+"end": 73.02,
+"vowel": "u"
+},
+{
+"text": "中",
+"orig": "来",
+"start": 73.16,
+"end": 73.3,
+"vowel": "o"
+},
+{
+"text": "生",
+"orig": "独",
+"start": 73.36,
+"end": 73.42,
+"vowel": "n"
+},
+{
+"text": "有",
+"orig": "往",
+"start": 73.56,
+"end": 73.84,
+"vowel": "o"
+},
+{
+"text": "的",
+"orig": "的",
+"start": 73.94,
+"end": 74.0,
+"vowel": "e"
+},
+{
+"text": "本",
+"orig": "身",
+"start": 74.1,
+"end": 74.3,
+"vowel": "n"
+},
+{
+"text": "领",
+"orig": "影",
+"start": 74.38,
+"end": 74.6,
+"vowel": "i"
+},
+{
+"text": "和",
+"orig": "和",
+"start": 74.76,
+"end": 74.82,
+"vowel": "e"
+},
+{
+"text": "那",
+"orig": "那",
+"start": 75.16,
+"end": 75.24,
+"vowel": "a"
+},
+{
+"text": "呼",
+"orig": "目",
+"start": 75.36,
+"end": 75.82,
+"vowel": "u"
+},
+{
+"text": "风",
+"orig": "中",
+"start": 76.16,
+"end": 76.42,
+"vowel": "n"
+},
+{
+"text": "唤",
+"orig": "无",
+"start": 76.48,
+"end": 76.52,
+"vowel": "a"
+},
+{
+"text": "雨",
+"orig": "人",
+"start": 76.76,
+"end": 76.9,
+"vowel": "u"
+},
+{
+"text": "的",
+"orig": "的",
+"start": 76.98,
+"end": 77.02,
+"vowel": "e"
+},
+{
+"text": "神",
+"orig": "神",
+"start": 77.14,
+"end": 77.42,
+"vowel": "n"
+},
+{
+"text": "情",
+"orig": "情",
+"start": 77.54,
+"end": 77.92,
+"vowel": "i"
+},
+{
+"text": "这",
+"orig": "这",
+"start": 78.34,
+"end": 78.44,
+"vowel": "e"
+},
+{
+"text": "开",
+"orig": "无",
+"start": 78.66,
+"end": 78.8,
+"vowel": "a"
+},
+{
+"text": "天",
+"orig": "法",
+"start": 79.58,
+"end": 79.66,
+"vowel": "i"
+},
+{
+"text": "辟",
+"orig": "无",
+"start": 79.86,
+"end": 79.92,
+"vowel": "i"
+},
+{
+"text": "地",
+"orig": "天",
+"start": 80.16,
+"end": 80.34,
+"vowel": "i"
+},
+{
+"text": "的",
+"orig": "的",
+"start": 80.38,
+"end": 80.46,
+"vowel": "e"
+},
+{
+"text": "行",
+"orig": "行",
+"start": 80.56,
+"end": 80.72,
+"vowel": "i"
+},
+{
+"text": "径",
+"orig": "径",
+"start": 80.76,
+"end": 81.0,
+"vowel": "i"
+},
+{
+"text": "似",
+"orig": "似",
+"start": 81.14,
+"end": 81.24,
+"vowel": "i"
+},
+{
+"text": "曾",
+"orig": "曾",
+"start": 81.38,
+"end": 81.54,
+"vowel": "n"
+},
+{
+"text": "相",
+"orig": "相",
+"start": 81.62,
+"end": 81.96,
+"vowel": "a"
+},
+{
+"text": "识",
+"orig": "识",
+"start": 82.48,
+"end": 84.18,
+"vowel": "i"
+}
+]
+},
+{
+"sec": "chorusC",
+"start": 84.36,
+"end": 97.6,
+"text": "hi to wa ka mi da da da da pi ko ba ra ba ba ba bi bo ba ra ba ba ba hon tou ni sou ha re ru u ya bi do ba ra ba ba ba ni no na na na na na",
+"syllables": [
+{
+"text": "hi",
+"orig": "hi",
+"start": 84.36,
+"end": 84.42,
+"vowel": "i"
+},
+{
+"text": "to",
+"orig": "to",
+"start": 84.58,
+"end": 84.66,
+"vowel": "o"
+},
+{
+"text": "wa",
+"orig": "wa",
+"start": 84.8,
+"end": 84.86,
+"vowel": "a"
+},
+{
+"text": "ka",
+"orig": "ne",
+"start": 84.92,
+"end": 85.06,
+"vowel": "a"
+},
+{
+"text": "mi",
+"orig": "ko",
+"start": 85.2,
+"end": 85.26,
+"vowel": "i"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 85.6,
+"end": 85.66,
+"vowel": "a"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 85.82,
+"end": 85.88,
+"vowel": "a"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 86.02,
+"end": 86.08,
+"vowel": "a"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 86.22,
+"end": 86.3,
+"vowel": "a"
+},
+{
+"text": "pi",
+"orig": "pi",
+"start": 86.62,
+"end": 86.68,
+"vowel": "i"
+},
+{
+"text": "ko",
+"orig": "ko",
+"start": 86.82,
+"end": 86.88,
+"vowel": "o"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 87.22,
+"end": 87.26,
+"vowel": "a"
+},
+{
+"text": "ra",
+"orig": "ra",
+"start": 87.34,
+"end": 87.38,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 87.44,
+"end": 87.48,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 87.62,
+"end": 87.68,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 87.82,
+"end": 87.9,
+"vowel": "a"
+},
+{
+"text": "bi",
+"orig": "bi",
+"start": 88.22,
+"end": 88.3,
+"vowel": "i"
+},
+{
+"text": "bo",
+"orig": "bo",
+"start": 88.42,
+"end": 88.48,
+"vowel": "o"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 88.82,
+"end": 88.86,
+"vowel": "a"
+},
+{
+"text": "ra",
+"orig": "ra",
+"start": 88.94,
+"end": 88.98,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 89.04,
+"end": 89.1,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 89.22,
+"end": 89.3,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 89.44,
+"end": 89.52,
+"vowel": "a"
+},
+{
+"text": "hon",
+"orig": "hon",
+"start": 90.84,
+"end": 90.96,
+"vowel": "o"
+},
+{
+"text": "tou",
+"orig": "tou",
+"start": 91.04,
+"end": 91.18,
+"vowel": "u"
+},
+{
+"text": "ni",
+"orig": "ni",
+"start": 91.26,
+"end": 91.32,
+"vowel": "i"
+},
+{
+"text": "sou",
+"orig": "sou",
+"start": 91.44,
+"end": 91.68,
+"vowel": "u"
+},
+{
+"text": "ha",
+"orig": "ni",
+"start": 92.04,
+"end": 92.1,
+"vowel": "a"
+},
+{
+"text": "re",
+"orig": "ni",
+"start": 92.18,
+"end": 92.2,
+"vowel": "e"
+},
+{
+"text": "ru",
+"orig": "nya",
+"start": 92.28,
+"end": 92.34,
+"vowel": "u"
+},
+{
+"text": "u",
+"orig": "nya",
+"start": 92.48,
+"end": 92.56,
+"vowel": "u"
+},
+{
+"text": "ya",
+"orig": "nya",
+"start": 92.68,
+"end": 92.8,
+"vowel": "a"
+},
+{
+"text": "bi",
+"orig": "bi",
+"start": 93.08,
+"end": 93.16,
+"vowel": "i"
+},
+{
+"text": "do",
+"orig": "do",
+"start": 93.28,
+"end": 93.36,
+"vowel": "o"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 93.7,
+"end": 93.74,
+"vowel": "a"
+},
+{
+"text": "ra",
+"orig": "ra",
+"start": 93.8,
+"end": 93.84,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 93.9,
+"end": 93.96,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 94.1,
+"end": 94.16,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 94.3,
+"end": 94.38,
+"vowel": "a"
+},
+{
+"text": "ni",
+"orig": "ni",
+"start": 94.72,
+"end": 94.78,
+"vowel": "i"
+},
+{
+"text": "no",
+"orig": "no",
+"start": 94.92,
+"end": 94.98,
+"vowel": "o"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 95.3,
+"end": 95.36,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 95.42,
+"end": 95.46,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 95.54,
+"end": 95.58,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 95.72,
+"end": 95.78,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 95.94,
+"end": 97.6,
+"vowel": "a"
+}
+]
+},
+{
+"sec": "chorusD",
+"start": 97.4,
+"end": 109.28,
+"text": "hi to wa ka mi da da da da pi ko ba ra ba ba ba bi bo ba ra ba ba ba zet ta i ni sou ha re ru u ya bi do ba ra ba ba ba ni no na na na na na",
+"syllables": [
+{
+"text": "hi",
+"orig": "hi",
+"start": 97.4,
+"end": 97.46,
+"vowel": "i"
+},
+{
+"text": "to",
+"orig": "to",
+"start": 97.54,
+"end": 97.62,
+"vowel": "o"
+},
+{
+"text": "wa",
+"orig": "wa",
+"start": 97.76,
+"end": 97.84,
+"vowel": "a"
+},
+{
+"text": "ka",
+"orig": "ne",
+"start": 97.94,
+"end": 98.0,
+"vowel": "a"
+},
+{
+"text": "mi",
+"orig": "ko",
+"start": 98.16,
+"end": 98.22,
+"vowel": "i"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 98.56,
+"end": 98.62,
+"vowel": "a"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 98.78,
+"end": 98.84,
+"vowel": "a"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 98.98,
+"end": 99.04,
+"vowel": "a"
+},
+{
+"text": "da",
+"orig": "da",
+"start": 99.18,
+"end": 99.24,
+"vowel": "a"
+},
+{
+"text": "pi",
+"orig": "pi",
+"start": 99.56,
+"end": 99.62,
+"vowel": "i"
+},
+{
+"text": "ko",
+"orig": "ko",
+"start": 99.76,
+"end": 99.84,
+"vowel": "o"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 100.18,
+"end": 100.22,
+"vowel": "a"
+},
+{
+"text": "ra",
+"orig": "ra",
+"start": 100.3,
+"end": 100.34,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 100.4,
+"end": 100.46,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 100.6,
+"end": 100.66,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 100.8,
+"end": 100.86,
+"vowel": "a"
+},
+{
+"text": "bi",
+"orig": "bi",
+"start": 101.2,
+"end": 101.26,
+"vowel": "i"
+},
+{
+"text": "bo",
+"orig": "bo",
+"start": 101.4,
+"end": 101.46,
+"vowel": "o"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 101.8,
+"end": 101.84,
+"vowel": "a"
+},
+{
+"text": "ra",
+"orig": "ra",
+"start": 101.92,
+"end": 101.96,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 102.02,
+"end": 102.08,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 102.22,
+"end": 102.28,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 102.42,
+"end": 102.48,
+"vowel": "a"
+},
+{
+"text": "zet",
+"orig": "zet",
+"start": 103.8,
+"end": 103.98,
+"vowel": "e"
+},
+{
+"text": "ta",
+"orig": "ta",
+"start": 104.02,
+"end": 104.1,
+"vowel": "a"
+},
+{
+"text": "i",
+"orig": "i",
+"start": 104.2,
+"end": 104.24,
+"vowel": "i"
+},
+{
+"text": "ni",
+"orig": "ni",
+"start": 104.24,
+"end": 104.3,
+"vowel": "i"
+},
+{
+"text": "sou",
+"orig": "sou",
+"start": 104.42,
+"end": 104.66,
+"vowel": "u"
+},
+{
+"text": "ha",
+"orig": "ni",
+"start": 105.04,
+"end": 105.1,
+"vowel": "a"
+},
+{
+"text": "re",
+"orig": "ni",
+"start": 105.16,
+"end": 105.2,
+"vowel": "e"
+},
+{
+"text": "ru",
+"orig": "nya",
+"start": 105.26,
+"end": 105.34,
+"vowel": "u"
+},
+{
+"text": "u",
+"orig": "nya",
+"start": 105.46,
+"end": 105.54,
+"vowel": "u"
+},
+{
+"text": "ya",
+"orig": "nya",
+"start": 105.66,
+"end": 105.74,
+"vowel": "a"
+},
+{
+"text": "bi",
+"orig": "bi",
+"start": 106.06,
+"end": 106.14,
+"vowel": "i"
+},
+{
+"text": "do",
+"orig": "do",
+"start": 106.26,
+"end": 106.32,
+"vowel": "o"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 106.66,
+"end": 106.72,
+"vowel": "a"
+},
+{
+"text": "ra",
+"orig": "ra",
+"start": 106.78,
+"end": 106.82,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 106.88,
+"end": 106.96,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 107.08,
+"end": 107.14,
+"vowel": "a"
+},
+{
+"text": "ba",
+"orig": "ba",
+"start": 107.28,
+"end": 107.34,
+"vowel": "a"
+},
+{
+"text": "ni",
+"orig": "ni",
+"start": 107.68,
+"end": 107.76,
+"vowel": "i"
+},
+{
+"text": "no",
+"orig": "no",
+"start": 107.88,
+"end": 107.94,
+"vowel": "o"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 108.28,
+"end": 108.34,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 108.4,
+"end": 108.46,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 108.52,
+"end": 108.58,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 108.7,
+"end": 108.78,
+"vowel": "a"
+},
+{
+"text": "na",
+"orig": "na",
+"start": 108.9,
+"end": 109.28,
+"vowel": "a"
+}
+]
+}
+]
+}
