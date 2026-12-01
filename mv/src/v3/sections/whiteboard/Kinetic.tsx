@@ -22,8 +22,8 @@ const LABELS: Label[] = [
   { at: cue(A.banner1), text: "它们本质上就是", colors: [undefined, undefined, C_, C_, C_] },
   { at: cue(A.sylSwap[0] + DF), text: "仙丹" },
   { at: cue(A.sylSwap[1] + DF), text: "修仙" },
-  { at: cue(A.sylSwap[2] + DF), text: "召唤术" },
-  { at: cue(A.banner2), text: "无论装得多凡俗" },
+  { at: cue(A.sylSwap[2] + DF), text: "请神词" },
+  { at: cue(A.banner2), text: "无论装得多务实" },
 ];
 
 export const LabelRow: React.FC<{ t: number }> = ({ t }) => {

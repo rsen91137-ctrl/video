@@ -1,7 +1,7 @@
 // Whiteboard (bridge, song 59.17-72.08 s), rebuilt shot by shot from the original (storyboard gap_59-98, shots
 // A1/A2/B1/B2/B3) with our bridge lyrics (lyrics_full.json bridge1/bridge2, cues on our syllables).
 //  A: cyan board with a boiling hand-drawn border; 说白了 flash; label word + prop per syllable (咖啡 / 熬夜 / 提示词);
-//     它们本质上就是 banner (本质上 coral); slot-machine swaps to 仙丹 / 修仙 / 召唤术; 无论装得多凡俗; fade to the
+//     它们本质上就是 banner (本质上 coral); slot-machine swaps to 仙丹 / 修仙 / 请神词; 无论装得多务实; fade to the
 //     empty board.
 //  B: 人类就是喜欢 tilts in; 装模作样 -> 大模大样 -> 像模像样 (only the changed glyphs morph, one slot empty until the
 //     second 像); 装得 -> 觉得神明多 + inline 高尚 -> 自己 / 平常; 到头来还不是 -> 一模一样; dims; the border is

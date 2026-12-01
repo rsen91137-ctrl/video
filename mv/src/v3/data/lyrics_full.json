@@ -1287,7 +1287,7 @@
 "sec": "bridge1",
 "start": 59.3,
 "end": 66.18,
-"text": "咖啡熬夜提示词它们本质上就是仙丹修仙召唤术无论装得多凡俗",
+"text": "咖啡熬夜提示词它们本质上就是仙丹修仙请神词无论装得多务实",
 "syllables": [
 {
 "text": "咖",
@@ -1416,25 +1416,25 @@
 "vowel": "i"
 },
 {
-"text": "召",
+"text": "请",
 "orig": "毛",
 "start": 63.74,
 "end": 63.86,
-"vowel": "a"
+"vowel": "i"
 },
 {
-"text": "唤",
+"text": "神",
 "orig": "线",
 "start": 63.94,
 "end": 64.16,
-"vowel": "a"
+"vowel": "n"
 },
 {
-"text": "术",
+"text": "词",
 "orig": "球",
 "start": 64.28,
 "end": 64.5,
-"vowel": "u"
+"vowel": "i"
 },
 {
 "text": "无",
@@ -1472,18 +1472,18 @@
 "vowel": "o"
 },
 {
-"text": "凡",
+"text": "务",
 "orig": "上",
 "start": 65.36,
 "end": 65.48,
-"vowel": "a"
+"vowel": "u"
 },
 {
-"text": "俗",
+"text": "实",
 "orig": "流",
 "start": 65.78,
 "end": 66.18,
-"vowel": "u"
+"vowel": "i"
 }
 ]
 },
