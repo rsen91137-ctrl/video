@@ -85,6 +85,15 @@ out/人是神_Claude_ver_v6.mp4 (not in git). Audio: mv/public/audio/full_v3.wav
 - Credits: Earth "Lyrics & Video / Claude" -> 原曲 -> 形象设计 -> 感谢观看 / 祝你们永远幸福.
 - Still open (the user has not asked for these yet): tone-matched rewrites of 缓存, 觉得自己多平常, 人类就是…, 觉得神明多高尚.
 
+
+## Delivered v7 (2026-12-01)
+out/人是神_Claude_ver_v7.mp4. Audio = scratchpad work/full/voice/full_v8c.wav (dry vocal vocal_full_v8b.wav).
+- The 神 smoothing is limited to the wa->ka gaps of choruses A-D. Onsets were checked: no extra attack, so no doubled 神.
+- The outro 109.25-122.2 s is our own chorus-D V3 vocal shifted by +12.98 s (the original outro repeats chorus D) with
+  the original's outro EQ (low shelf -6 dB @ 350 Hz, high shelf -4 dB @ 7 kHz).
+- The extra tag at 115.35-116.7 s and the だらららら tag at 120.85-122.95 s come from the earlier conversions. The tags
+  are levelled to the vocal stem -3 dB (mix_full.py --outro-stem).
+
 ## To resume
 1. Re-create the scratch tools if the container was reset. The scripts are saved in tools/. The original video
    (user upload) and the separated stems are NOT in git (copyright): ask the user to upload the video again, then
