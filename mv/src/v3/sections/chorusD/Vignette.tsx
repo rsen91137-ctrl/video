@@ -8,8 +8,8 @@ import { abs, steps } from "./kit";
 
 // sprite sizes (public/gen/chorusD/*.png, 8 px margin): professor 751x1171, suit man 732x1282
 const SCALE = 0.611;
-const PROF = { x: 452, y: 292, w: 751, h: 1171 };
-const SUIT = { x: 990, y: 223, w: 732, h: 1282 };
+const PROF = { x: 490, y: 292, w: 751, h: 1171 };
+const SUIT = { x: 952, y: 223, w: 732, h: 1282 };
 /** the stick's upper-right end in professor sprite px */
 const STICK_TIP: [number, number] = [736, 244];
 export const tipXY = (): [number, number] => [PROF.x + STICK_TIP[0] * SCALE, PROF.y + STICK_TIP[1] * SCALE];
@@ -132,8 +132,8 @@ export const Vignette: React.FC<{ t: number }> = ({ t }) => {
       {fig("gen/chorusD/suitman.png", SUIT)}
       {fig("gen/chorusD/professor.png", PROF)}
       <PeachOnString t={t} />
-      {t >= cue(102.933) ? <Bubble t={t} cx={850} cy={196} whiteAt={103.367} times={[103.133, 103.367, 103.6]} /> : null}
-      {t >= cue(103.2) ? <Quest t={t} x={470} y={232 + 10 * (1 - prog(t, 103.2, 3 * AF))} /> : null}
+      {t >= cue(102.933) ? <Bubble t={t} cx={862} cy={196} whiteAt={103.367} times={[103.133, 103.367, 103.6]} /> : null}
+      {t >= cue(103.2) ? <Quest t={t} x={505} y={232 + 10 * (1 - prog(t, 103.2, 3 * AF))} /> : null}
     </div>
   );
 };

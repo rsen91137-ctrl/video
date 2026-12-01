@@ -1,18 +1,10 @@
 // Typewriter credits: a small geometric extra-bold line ('Singer' / 'Lyrics & Video') with an underscore cursor,
 // a block cursor that blinks on the next line, then the big name typed in chunks and later backspaced.
 import React from "react";
-import { C, F, cue } from "../../theme";
+import { C, F } from "../../theme";
 import { CUT_ASCENT, CUT_GLYPHS, CUT_UPM } from "./cutGlyphs";
 
 const abs: React.CSSProperties = { position: "absolute", left: 0, top: 0 };
-
-/** the visible text at t: [time, text] keys sampled on the original's display frames */
-export const typed = (t: number, keys: [number, string][]) => {
-  let v = "";
-  for (const [s, txt] of keys) if (t >= cue(s) - 1e-6) v = txt;
-  return v;
-};
-export const within = (t: number, a: number, b: number) => t >= cue(a) - 1e-6 && t < cue(b) - 1e-6;
 
 /** small line, centred on cx; baseline at y; optional underscore cursor after the text */
 export const SmallLine: React.FC<{ text: string; full: string; cx: number; baseline: number; size?: number; color?: string; underscore?: boolean }> = ({

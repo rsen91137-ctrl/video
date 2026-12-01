@@ -17,7 +17,17 @@ export const EarthPlate: React.FC<{ t: number; style?: React.CSSProperties }> = 
     <div style={{ ...abs, width: 1920, height: 1080, background: "#000", overflow: "hidden", ...style }}>
       <Img
         src={staticFile(EARTH)}
-        style={{ ...abs, left: X0, top: -18, width: 2752 * K, height: 1080, transformOrigin: "960px 544px", transform: `scale(${z})` }}
+        style={{
+          ...abs,
+          left: X0,
+          top: -18,
+          width: 2752 * K,
+          height: 1080,
+          transformOrigin: "960px 544px",
+          transform: `scale(${z})`,
+          // muted toward the original's soft painterly globe
+          filter: "saturate(0.8) brightness(0.95) contrast(0.96)",
+        }}
       />
     </div>
   );
@@ -47,9 +57,8 @@ export const CARDS: CardSpec[] = [
   {
     at: 127.4,
     lines: [
-      { text: "音色", size: 200, top: 262 },
-      { text: "AI 合成", size: 132, top: 502 },
-      { text: "（Qwen3-TTS 音色设计 + RVC）", size: 118, top: 668 },
+      { text: "音色", size: 200, top: 308 },
+      { text: "AI 合成（Qwen3-TTS 音色设计 + RVC）", size: 96, top: 556 },
     ],
   },
   {
@@ -90,7 +99,13 @@ export const Card: React.FC<{ spec: CardSpec }> = ({ spec }) => (
           whiteSpace: "pre",
         }}
       >
-        {l.text}
+        {/* a CJK font sets "·" full width: pull the spaces around it in so "填词 · 动画" reads as one role */}
+        {l.text.split(" · ").map((part, k) => (
+          <React.Fragment key={k}>
+            {k > 0 ? <span style={{ margin: "0 -0.28em" }}> · </span> : null}
+            {part}
+          </React.Fragment>
+        ))}
       </div>
     ))}
   </div>

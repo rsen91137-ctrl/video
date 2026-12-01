@@ -54,21 +54,21 @@ export const Meet1: React.FC<{ t: number }> = ({ t }) => {
 const BACK_FACE: FaceKey[] = [{ at: 0, rest: "back" }];
 
 export const Meet2: React.FC<{ t: number }> = ({ t }) => {
-  const smile = t >= cue(86.7);
-  // the middle man's hand rises for a handshake (10 anim frames, ease-out)
-  const hq = easeOutCubic(prog(t, cue(86.7), 10 * AF));
+  const shake = t >= cue(86.7);
+  // at 86.7 the middle man smiles and raises his right arm (from the shoulder) to offer a handshake: 10 anim frames
+  const rise = 1 - easeOutCubic(prog(t, cue(86.7), 10 * AF));
   const drift = 6 * Math.sin(2 * Math.PI * 0.3 * (t - MEET2_START));
   return (
     <Layer style={{ background: "#8DB9B8", overflow: "hidden" }}>
       <Field s={1.25} cx={1150} cy={1076} blur={26} />
       <Man who="r" x={1810} y={146} s={0.7} />
-      <Man who="l" x={620} y={160} s={0.7} />
-      <Man who="c" x={1205} y={152} s={0.7} mouth={smile ? "smile" : "none"} />
-      {hq > 0 ? (
-        <div style={{ position: "absolute", left: 0, top: 0, width: 1920, height: 1080, clipPath: "polygon(0 0, 1920px 0, 1920px 1080px, 0 1080px)" }}>
-          <Arm x={lerp(1140, 1112, hq)} y={lerp(960, 850, hq)} s={0.13} rot={lerp(-48, -26, hq)} extend={false} />
-        </div>
-      ) : null}
+      {/* the left man keeps the painting's spacing to the middle one (the offered hand passes in front of him) */}
+      <Man who="l" x={646} y={142} s={0.7} />
+      {shake ? (
+        <Man who="c_shake" x={1205} y={153} s={0.7} mouth="smile" armRot={-12 * rise} />
+      ) : (
+        <Man who="c" x={1205} y={152} s={0.7} />
+      )}
       {/* the back of her head, over the shoulder, heavily defocused */}
       <div style={{ position: "absolute", left: 0, top: 0, width: 1920, height: 1080, filter: "blur(14px)", transform: `translateX(${drift}px)` }}>
         <Puppet pose="back_bust" t={t} pin="face" x={318} y={486} scale={0.62} face={BACK_FACE} />

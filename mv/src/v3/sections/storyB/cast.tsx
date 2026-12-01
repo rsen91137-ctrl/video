@@ -67,11 +67,40 @@ export const Field: React.FC<{
 );
 
 // ---------------------------------------------------------------- men in black
-type ManKey = "l" | "c" | "r";
-const MEN: Record<ManKey, { src: string; w: number; h: number; mouth: [number, number]; skin: string }> = {
+type ManKey = "l" | "c" | "r" | "c_shake";
+type ManArt = {
+  src: string;
+  w: number;
+  h: number;
+  /** mouth centre (sprite px) = the face's centre line */
+  mouth: [number, number];
+  skin: string;
+  /** separately animated arm: polygon (sprite px) and its pivot (shoulder) */
+  arm?: { poly: number[][]; pivot: [number, number] };
+  /** the arm polygon's seam with the torso (pivot side): the body keeps a few px more there so no gap shows */
+};
+const MEN: Record<ManKey, ManArt> = {
   l: { src: "gen/story/man_l.webp", w: 705, h: 1385, mouth: [349, 257], skin: "#E9BFA0" },
   c: { src: "gen/story/man_c.webp", w: 704, h: 1371, mouth: [349, 257], skin: "#EDC6A6" },
   r: { src: "gen/story/man_r.webp", w: 704, h: 1385, mouth: [349, 270], skin: "#8A5B43" },
+  // the middle man offering his right hand (a nano-banana-2 edit of the same painting): the whole arm, from the
+  // shoulder seam to the fingertips, is a separate layer so it can rise into place
+  c_shake: {
+    src: "gen/story/man_c_shake.webp",
+    w: 1162,
+    h: 1371,
+    mouth: [778, 255],
+    skin: "#EDC6A6",
+    arm: {
+      pivot: [522, 430],
+      poly: [
+        [500, 425], [470, 518], [443, 550], [404, 655], [388, 685], [330, 713], [280, 719], [228, 727], [218, 717], [202, 701],
+        [188, 675], [172, 650], [158, 641], [142, 650], [142, 670], [155, 695], [170, 717], [150, 735], [100, 750], [40, 770],
+        [25, 783], [20, 810], [28, 835], [48, 851], [80, 859], [170, 855], [225, 861], [252, 875], [310, 863], [380, 848],
+        [460, 832], [492, 817], [522, 777], [568, 673], [542, 525], [527, 425],
+      ],
+    },
+  },
 };
 export type Mouth = "none" | "o" | "smile";
 
@@ -95,39 +124,69 @@ const MouthShape: React.FC<{ kind: Mouth; x: number; y: number; skin: string }> 
   );
 };
 
-/** one man: (x, y) = his face centre x and the top of his head */
-export const Man: React.FC<{ who: ManKey; x: number; y: number; s: number; mouth?: Mouth; style?: React.CSSProperties }> = ({
+/**
+ * One man: (x, y) = his face centre x and the top of his sprite (sprite y 0). Everything is laid out in sprite px
+ * inside a box scaled by s. armRot (deg) rotates the separate arm layer about the shoulder (c_shake only).
+ */
+export const Man: React.FC<{ who: ManKey; x: number; y: number; s: number; mouth?: Mouth; armRot?: number; style?: React.CSSProperties }> = ({
   who,
   x,
   y,
   s,
   mouth = "none",
+  armRot = 0,
   style,
 }) => {
   const m = MEN[who];
   const left = x - m.mouth[0] * s;
+  const box: React.CSSProperties = { left: 0, top: 0, width: m.w, height: m.h };
+  const has = hasStatic(m.src);
+  const armPath = m.arm ? `M${m.arm.poly.map(([a, b]) => `${a} ${b}`).join(" L")} Z` : "";
+  // the body's hole is the arm polygon with its torso seam (points right of the elbow) pulled 5 px toward the arm, so
+  // the body overlaps under the arm's anti-aliased edge (no hairline at the shoulder)
+  const holePath = m.arm ? `M${m.arm.poly.map(([a, b]) => `${a >= 500 && b <= 700 ? a - 5 : a} ${b}`).join(" L")} Z` : "";
+  const shade = `radial-gradient(ellipse 130px 150px at ${m.mouth[0]}px ${m.mouth[1] - 115}px, #000 45%, rgba(0,0,0,0) 100%)`;
   return (
-    <div style={{ position: "absolute", left, top: y, width: m.w * s, height: m.h * s, ...style }}>
-      <Art src={m.src} style={{ left: 0, top: 0, width: m.w * s, height: m.h * s }} fallback="#1E2433" />
-      {hasStatic(m.src) ? (
-        <svg width={m.w * s} height={m.h * s} viewBox={`0 0 ${m.w} ${m.h}`} style={{ position: "absolute", left: 0, top: 0 }}>
+    <div style={{ position: "absolute", left, top: y, width: m.w, height: m.h, transformOrigin: "0 0", transform: `scale(${s})`, ...style }}>
+      {m.arm && has && Math.abs(armRot) > 0.01 ? (
+        <>
+          {/* body without the arm, then the arm on its own (rotating about the shoulder); settled = one plain image */}
+          <Art src={m.src} style={{ ...box, clipPath: `path(evenodd, "M-10 -10 H${m.w + 10} V${m.h + 10} H-10 Z ${holePath}")` }} />
+          {/* jacket fill under the shoulder joint, so the rotating arm never opens a gap there */}
+          <svg width={m.w} height={m.h} style={{ position: "absolute", left: 0, top: 0 }}>
+            <circle cx={m.arm.pivot[0]} cy={m.arm.pivot[1] + 22} r={26} fill="#2B2F42" />
+            <path d={`M${m.arm.pivot[0] - 22} ${m.arm.pivot[1] - 9} H${m.arm.pivot[0] + 13} V${m.arm.pivot[1] + 40} H${m.arm.pivot[0] - 34} Z`} fill="#2B2F42" />
+          </svg>
+          <div
+            style={{
+              position: "absolute",
+              ...box,
+              transformOrigin: `${m.arm.pivot[0]}px ${m.arm.pivot[1]}px`,
+              transform: `rotate(${armRot}deg)`,
+            }}
+          >
+            <Art src={m.src} style={{ ...box, clipPath: `path("${armPath}")` }} />
+          </div>
+        </>
+      ) : (
+        <Art src={m.src} style={box} fallback="#1E2433" />
+      )}
+      {has ? (
+        <svg width={m.w} height={m.h} style={{ position: "absolute", left: 0, top: 0 }}>
           <MouthShape kind={mouth} x={m.mouth[0]} y={m.mouth[1]} skin={m.skin} />
         </svg>
       ) : null}
       {/* faces in shadow (the original's men are featureless and back-lit): a darkened copy of the sprite, masked to
           the head, so the shade never spills past the silhouette */}
-      {hasStatic(m.src) ? (
+      {has ? (
         <Art
           src={m.src}
           style={{
-            left: 0,
-            top: 0,
-            width: m.w * s,
-            height: m.h * s,
+            ...box,
             filter: "brightness(0.22) sepia(0.4) hue-rotate(-20deg)",
             opacity: 0.5,
-            WebkitMaskImage: `radial-gradient(ellipse ${130 * s}px ${150 * s}px at ${m.mouth[0] * s}px ${(m.mouth[1] - 115) * s}px, #000 45%, rgba(0,0,0,0) 100%)`,
-            maskImage: `radial-gradient(ellipse ${130 * s}px ${150 * s}px at ${m.mouth[0] * s}px ${(m.mouth[1] - 115) * s}px, #000 45%, rgba(0,0,0,0) 100%)`,
+            WebkitMaskImage: shade,
+            maskImage: shade,
           }}
         />
       ) : null}

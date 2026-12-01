@@ -24,9 +24,14 @@ export const TABLE_POLY: [number, number][] = [
 ];
 export const TABLE_EDGE_Y = py(1015);
 
-/** camera pull-back: zoom 1.16 -> 1.0 (ease-out) from the reveal to the film transition */
-export const roomZoom = (t: number) => 1 + 0.16 * (1 - easeOutQuad(clamp01((t - 109.5) / 5.85)));
-const ORIGIN = { x: 960, y: 600 };
+/** camera pull-back: zoom 1.46 -> 1.24 (ease-out) from the reveal to the film transition (board width -15 %) */
+export const roomZoom = (t: number) => 1.24 + 0.22 * (1 - easeOutQuad(clamp01((t - 109.5) / 5.85)));
+const ORIGIN = { x: 960, y: 532 };
+/** the whole room sits 18 px lower so the table edge lands at y 815 -> 775 (original) */
+const ROOM_DY = 18;
+/** pawns (closer to the camera) shrink more than the room: 1.25 -> 1.0 */
+const pawnZoom = (t: number) => 1 + 0.25 * (1 - easeOutQuad(clamp01((t - 109.5) / 5.85)));
+const PAWN_ORIGIN = { x: 960, y: 600 };
 
 const Plate: React.FC<{ clip?: string; style?: React.CSSProperties }> = ({ clip, style }) => (
   <Img
@@ -39,12 +44,12 @@ const Plate: React.FC<{ clip?: string; style?: React.CSSProperties }> = ({ clip,
 type PawnSpec = { x: number; y: number; r: number; side: 1 | -1 };
 // at zoom 1 (end of the pull-back); side = which way they face (1 = toward the right)
 const PAWNS: PawnSpec[] = [
-  { x: 515, y: 606, r: 60, side: 1 },
-  { x: 1405, y: 606, r: 60, side: -1 },
-  { x: 205, y: 690, r: 108, side: 1 },
-  { x: 1715, y: 690, r: 108, side: -1 },
-  { x: -95, y: 760, r: 150, side: 1 },
-  { x: 2015, y: 760, r: 150, side: -1 },
+  { x: 569, y: 554, r: 62, side: 1 },
+  { x: 1358, y: 554, r: 62, side: -1 },
+  { x: 296, y: 720, r: 112, side: 1 },
+  { x: 1632, y: 712, r: 112, side: -1 },
+  { x: -60, y: 800, r: 150, side: 1 },
+  { x: 1980, y: 800, r: 150, side: -1 },
 ];
 
 const Pawn: React.FC<{ p: PawnSpec; id: number; glow: number }> = ({ p, id, glow }) => {
@@ -140,37 +145,48 @@ const BLINKS = [110.62, 112.3, 113.55, 114.9];
 
 export const WarRoom: React.FC<{ t: number; lasers?: Laser[]; ghost?: { y0: number; y1: number; dx: number } | null }> = ({ t, lasers = [], ghost }) => {
   const z = roomZoom(t);
-  const zp = 1 + (z - 1) * 1.9;
+  const zp = pawnZoom(t);
   // subtle idle: slow sway of the whole figure
   const sway = 3 * Math.sin((2 * Math.PI * (t - 109.5)) / 3.1);
   const tableClip = `polygon(${TABLE_POLY.map(([x, y]) => `${x.toFixed(1)}px ${y.toFixed(1)}px`).join(", ")})`;
+  const cam: React.CSSProperties = {
+    ...abs,
+    width: 1920,
+    height: 1080,
+    transformOrigin: `${ORIGIN.x}px ${ORIGIN.y}px`,
+    transform: `translateY(${ROOM_DY}px) scale(${z})`,
+  };
   const scene = (
     <>
-      <div style={{ ...abs, width: 1920, height: 1080, transformOrigin: `${ORIGIN.x}px ${ORIGIN.y}px`, transform: `scale(${z})` }}>
+      <div style={cam}>
         <Plate />
         <BoardFlicker t={t} />
-        {lasers.map((l, i) => (
-          <LaserLine key={i} l={l} />
-        ))}
+      </div>
+      {/* scanner lasers sweep the board plane (screen px), behind her */}
+      {lasers.map((l, i) => (
+        <LaserLine key={i} l={l} />
+      ))}
+      <div style={cam}>
+        {/* small and full figure behind the table (head top ≈290, eyes ≈415 on screen at the start, like the
+            original's), the table edge cuts her below the hands (sprite y ≈1510) */}
         <div style={{ ...abs, width: 1920, height: 1080, transform: `translateX(${sway}px)` }}>
-          <Puppet pose="full_front" t={t} pin="eyes" x={960} y={347} scale={0.39} face={FACE} blinks={BLINKS} breathe />
+          <Puppet pose="full_front" t={t} pin="eyes" x={953.6} y={439.3} scale={0.2466} face={FACE} blinks={BLINKS} breathe />
         </div>
         {/* the table is drawn over her lower body; her shadow falls on it under the spotlight */}
         <Plate clip={tableClip} />
         <div
           style={{
             ...abs,
-            left: 960 - 190 + sway,
-            top: TABLE_EDGE_Y + 2,
-            width: 380,
-            height: 120,
-            clipPath: `polygon(0 0, 380px 0, 380px 120px, 0 120px)`,
-            background: "radial-gradient(ellipse 50% 60% at 50% 0%, rgba(40,14,10,0.55) 0%, rgba(40,14,10,0.32) 55%, rgba(40,14,10,0) 100%)",
+            left: 960 - 130 + sway,
+            top: TABLE_EDGE_Y + 1,
+            width: 260,
+            height: 90,
+            background: "radial-gradient(ellipse 50% 62% at 50% 0%, rgba(40,14,10,0.6) 0%, rgba(40,14,10,0.34) 55%, rgba(40,14,10,0) 100%)",
           }}
         />
       </div>
       <svg width={1920} height={1080} style={{ ...abs, overflow: "visible" }}>
-        <g transform={`translate(${ORIGIN.x} ${ORIGIN.y}) scale(${zp}) translate(${-ORIGIN.x} ${-ORIGIN.y})`}>
+        <g transform={`translate(${PAWN_ORIGIN.x} ${PAWN_ORIGIN.y}) scale(${zp}) translate(${-PAWN_ORIGIN.x} ${-PAWN_ORIGIN.y})`}>
           {PAWNS.map((p, i) => (
             <Pawn key={i} p={p} id={i} glow={0.8 + 0.2 * Math.sin(t * 5 + i)} />
           ))}
@@ -188,9 +204,11 @@ export const WarRoom: React.FC<{ t: number; lasers?: Laser[]; ghost?: { y0: numb
             ...abs,
             width: 1920,
             height: 1080,
-            opacity: 0.45,
+            opacity: 0.32,
             transform: `translateX(${ghost.dx}px)`,
-            clipPath: `polygon(0 ${ghost.y0}px, 1920px ${ghost.y0}px, 1920px ${ghost.y1}px, 0 ${ghost.y1}px)`,
+            clipPath: `polygon(0 ${ghost.y0}px, 980px ${ghost.y0}px, 980px ${ghost.y1}px, 0 ${ghost.y1}px)`,
+            WebkitMaskImage: `linear-gradient(90deg, #000 0px, #000 700px, rgba(0,0,0,0) 980px)`,
+            maskImage: `linear-gradient(90deg, #000 0px, #000 700px, rgba(0,0,0,0) 980px)`,
           }}
         >
           {scene}

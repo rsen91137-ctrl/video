@@ -31,9 +31,9 @@ export const Scratches: React.FC<{ t: number; n?: number; light?: boolean; opaci
 /** white wavy vertical burn band */
 export const BurnBand: React.FC<{ x: number }> = ({ x }) => {
   const pts: string[] = [];
-  for (let y = -20; y <= 1100; y += 40) pts.push(`${x + Math.sin(y / 140) * 70 + Math.sin(y / 37) * 6},${y}`);
+  for (let y = -20; y <= 1100; y += 30) pts.push(`${x + Math.sin(y / 150) * 105 + Math.sin(y / 37) * 6},${y}`);
   const back: string[] = [];
-  for (let y = 1100; y >= -20; y -= 40) back.push(`${x + 95 + Math.sin(y / 140 + 0.4) * 70 + Math.sin(y / 29) * 7},${y}`);
+  for (let y = 1100; y >= -20; y -= 30) back.push(`${x + 120 + Math.sin(y / 150 + 0.25) * 105 + Math.sin(y / 29) * 8},${y}`);
   return (
     <svg width={1920} height={1080} style={{ ...abs }}>
       <polygon points={[...pts, ...back].join(" ")} fill="#F4EEE2" style={{ filter: "blur(2px)" }} />
@@ -41,22 +41,26 @@ export const BurnBand: React.FC<{ x: number }> = ({ x }) => {
   );
 };
 
-/** brown film strip with sprocket holes and a jagged white burn edge, sliding up */
+/**
+ * Brown film strip with big sprocket holes and a jagged white burn edge (measured on the original at 115.60:
+ * holes ≈ 450 x 110 px every 258 px, dark strip to x≈1500, burnt white film beyond).
+ */
 export const FilmStrip: React.FC<{ x: number; w: number; scroll: number; blur?: number }> = ({ x, w, scroll, blur = 6 }) => {
+  const pitch = 258;
+  const span = pitch * 6;
   const holes: React.ReactNode[] = [];
-  const pitch = 150;
-  for (let k = -2; k < 10; k++) {
-    const y = ((k * pitch - scroll) % (pitch * 9)) + pitch;
-    holes.push(<rect key={k} x={x + 40} y={y} width={w * 0.38} height={70} rx={10} fill="#F6EFE4" />);
+  for (let k = 0; k < 6; k++) {
+    const y = ((((k * pitch - scroll) % span) + span) % span) - pitch;
+    holes.push(<rect key={k} x={x + w * 0.1} y={y} width={w * 0.48} height={110} rx={14} fill="#F6EFE4" />);
   }
   const edge: string[] = [];
-  for (let y = -20; y <= 1100; y += 18) edge.push(`${x + w + 40 + rand(y * 0.37) * 34 + Math.sin(y / 90) * 18},${y}`);
+  for (let y = -20; y <= 1100; y += 14) edge.push(`${x + w + 40 + Math.abs(Math.sin(y / 46)) * 46 + rand(y * 0.37) * 14},${y}`);
   return (
     <svg width={1920} height={1080} style={{ ...abs, filter: `blur(${blur}px)` }}>
       <rect x={x} y={-20} width={w} height={1120} fill="#6E5140" />
-      <rect x={x + w} y={-20} width={60} height={1120} fill="#86644E" />
+      <rect x={x + w * 0.66} y={-20} width={w * 0.34 + 40} height={1120} fill="#5B4033" />
       {holes}
-      <polygon points={[`${x + w + 20},-20`, ...edge, `${x + w + 20},1100`, `${x + w + 320},1100`, `${x + w + 320},-20`].join(" ")} fill="#F2ECE2" />
+      <polygon points={[`${x + w + 20},-20`, ...edge, `${x + w + 20},1100`, `2000,1100`, `2000,-20`].join(" ")} fill="#F2ECE2" />
     </svg>
   );
 };

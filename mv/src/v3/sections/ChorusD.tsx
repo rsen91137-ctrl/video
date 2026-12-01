@@ -158,7 +158,7 @@ const Kami: React.FC<{ t: number }> = ({ t }) => {
       <GrowTag
         t={t}
         x={916}
-        y={76}
+        y={ramp(t, [[98.5, 70], [98.7, 84], [99.0, 150], [99.3, 172], [99.45, 205]])}
         h={147}
         size={79}
         pad={21}
@@ -334,6 +334,7 @@ const Sou: React.FC<{ t: number }> = ({ t }) => {
     [1330, 1380, 371, 704],
   );
   const tagTop = t < 105.333 ? ramp(t, [[104.633, 97], [105.0, 173], [105.3, 193]]) : steps(t, [[105.433, 209], [105.5, 260], [105.6, 366], [105.633, 450]], 193);
+  const tagClip = t >= cue(105.6) - 1e-6 ? "polygon(0 0, 1920px 0, 1920px 666px, 0 666px)" : undefined;
   return (
     <Fill>
       <Doodles t={t} opacity={clamp01((t - 104.25) / 0.1) * 0.95} />
@@ -350,18 +351,19 @@ const Sou: React.FC<{ t: number }> = ({ t }) => {
           </SliceGlitch>
         </div>
       ) : null}
-      <GrowTag
-        t={t}
-        x={916}
-        y={tagTop}
-        h={146}
-        size={79}
-        pad={20}
-        vertical
-        showAt={104.633}
-        chunks={chunks(["HA", " LE", " LU", " YA"], [104.767, 104.8, 104.833, 104.9])}
-        wipe={t >= cue(105.4) ? prog(t, cue(105.4), 0.2) : 0}
-      />
+      <div style={{ ...abs, width: 1920, height: 1080, clipPath: tagClip }}>
+        <GrowTag
+          t={t}
+          x={916}
+          y={tagTop}
+          h={146}
+          size={79}
+          pad={20}
+          vertical
+          showAt={104.633}
+          chunks={chunks(["HA", " LE", " LU", " YA"], [104.767, 104.8, 104.833, 104.9])}
+        />
+      </div>
     </Fill>
   );
 };
@@ -388,22 +390,22 @@ const Bido: React.FC<{ t: number }> = ({ t }) => {
     <Fill>
       <Ghost text="BO" x={-120 + 30 * prog(t, 105.7, 1.5)} y={470} size={820} opacity={0.6} />
       <Ghost text="8" x={1180} y={560} size={700} opacity={0.45} />
-      {/* the tag starts hidden behind the letters and slides down below them */}
-      <GrowTag
-        t={t}
-        x={876}
-        y={tagTop}
-        h={140}
-        size={82}
-        pad={20}
-        showAt={106.233}
-        chunks={chunks(["BA", "LA", " BA", " BA", " BA"], [106.3, 106.4, 106.433, 106.5, 106.633])}
-      />
       <div style={{ ...abs, width: 1920, height: 1080, opacity: fade }}>
         <XGlyph ch="O" x={O.x} y={O.y} size={640} rotate={O.r} scale={O.s} cuts={[70]} angle={30} gap={6} shifts={[[0, 0], [10, 0]]} depth={dv} />
         {t >= cue(105.833) ? <Wedges x={1300 + 38 * prog(t, 105.83, 1.2)} y={300 + (O.y - 115) * 0.3} depth={[dv[0] * 0.9, dv[1] * 0.9]} /> : null}
         <XGlyph ch="P" mirror x={Pm.x} y={Pm.y} size={680} rotate={Pm.r} scale={Pm.s} cuts={[36]} angle={115} gap={6} shifts={[[-6, 6], [0, 0]]} depth={dv} />
       </div>
+      {/* the tag overlaps the bottom of the letters and slides down with them at the split */}
+      <GrowTag
+        t={t}
+        x={876}
+        y={tagTop}
+        h={142}
+        size={82}
+        pad={20}
+        showAt={106.233}
+        chunks={chunks(["BA", "LA", " BA", " BA", " BA"], [106.3, 106.4, 106.433, 106.5, 106.567])}
+      />
     </Fill>
   );
 };
@@ -432,18 +434,18 @@ const Nino: React.FC<{ t: number }> = ({ t }) => {
       <Ghost text="O" x={730 + 20 * prog(t, 107.27, 1.5)} y={560} size={760} opacity={ghostO} />
       {lettersOn ? (
         <>
+          <XGlyph ch="X" x={X.x} y={X.y} size={700} rotate={X.r} scale={X.s} cuts={[48]} angle={160} gap={5} shifts={[[0, 0], [0, 10]]} depth={dv} />
+          <XGlyph ch="M" x={M.x} y={M.y} size={700} scale={M.s} cuts={[14, 52]} angle={110} gap={6} shifts={[[-14, 0], [0, 0], [8, 8]]} depth={dv} />
           <GrowTag
             t={t}
             x={872}
             y={tagTop}
-            h={140}
+            h={142}
             size={82}
             pad={20}
             showAt={107.7}
-            chunks={chunks(["NA", "LA", " NA", " NA", " NA"], [107.733, 107.8, 107.9, 108.0, 108.133])}
+            chunks={chunks(["NA", "LA", " NA", " NA", " NA"], [107.7, 107.733, 107.767, 107.833, 108.0])}
           />
-          <XGlyph ch="X" x={X.x} y={X.y} size={700} rotate={X.r} scale={X.s} cuts={[48]} angle={160} gap={5} shifts={[[0, 0], [0, 10]]} depth={dv} />
-          <XGlyph ch="M" x={M.x} y={M.y} size={700} scale={M.s} cuts={[14, 52]} angle={110} gap={6} shifts={[[-14, 0], [0, 0], [8, 8]]} depth={dv} />
         </>
       ) : null}
     </Fill>
