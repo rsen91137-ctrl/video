@@ -43,8 +43,8 @@ export const A = {
   /** syllables 咖 熬 提 */
   sylIn: [on(B1, 0, "咖"), on(B1, 2, "熬"), on(B1, 4, "提")] as const,
   banner1: on(B1, 7, "它"),
-  /** syllables 仙 修 召 (the reel swaps) */
-  sylSwap: [on(B1, 14, "仙"), on(B1, 16, "修"), on(B1, 18, "召")] as const,
+  /** syllables 仙 修 造 (the reel swaps) */
+  sylSwap: [on(B1, 14, "仙"), on(B1, 16, "修"), on(B1, 18, "造")] as const,
   banner2: on(B1, 21, "无"),
   fadeFrom: 65.45,
   fadeTo: 65.9,

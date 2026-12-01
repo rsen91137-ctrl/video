@@ -58,7 +58,7 @@ export const CARDS: CardSpec[] = [
     at: 127.4,
     lines: [
       { text: "音色", size: 200, top: 308 },
-      { text: "AI 合成（Qwen3-TTS 音色设计 + RVC）", size: 96, top: 556 },
+      { text: "AI 合成", size: 170, top: 540 },
     ],
   },
   {
@@ -72,7 +72,7 @@ export const CARDS: CardSpec[] = [
     at: 131.23,
     lines: [
       { text: "感谢观看", size: 196, top: 314 },
-      { text: "祝您天天好运", size: 188, top: 532 },
+      { text: "祝你们永远幸福", size: 188, top: 532 },
     ],
   },
 ];

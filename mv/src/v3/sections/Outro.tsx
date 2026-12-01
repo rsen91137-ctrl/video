@@ -1,7 +1,7 @@
 // Outro (song 109.50-134.10), rebuilt from the original's ending (storyboard gap_98-134):
 // wave-warp reveal of the war room -> 'Singer' / "Claude" typed and backspaced -> green scanner lasers ->
 // vintage film transition -> painterly Earth with the typed credit "Lyrics & Video" / "Claude" -> backspace,
-// fade, 0.5 s black -> hard-cut black credit cards -> 感谢观看 / 祝您天天好运.
+// fade, 0.5 s black -> hard-cut black credit cards -> 感谢观看 / 祝你们永远幸福.
 // Motion runs on the 24 fps anim clock (t); the one-display-frame events (film frames, typed characters,
 // lasers, card cuts) are keyed to the display frame (ts), because several of them last a single 30 fps frame
 // and a 24 fps cue would drop them.
